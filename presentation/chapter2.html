@@ -1,0 +1,1070 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>第二章 臺灣技術及職業訓練 - 當代職業教育與訓練簡報 (國立體育大學師培中心專用)</title>
+    <link rel="stylesheet" href="style.css?v=1.0.2">
+</head>
+<body>
+    <!-- Background Glows -->
+    <div class="glow-orb orb-1"></div>
+    <div class="glow-orb orb-2"></div>
+    <div class="glow-orb orb-3"></div>
+
+    <!-- Section Navigation Bar (快速分頁與節切換導覽) -->
+    <header class="section-nav">
+        <!-- Chapter Switcher -->
+        <div class="chapter-switch">
+            <a href="index.html" class="chapter-switch-btn"><span class="color-emoji">📕</span> 第一章：技職導論</a>
+            <a href="chapter2.html" class="chapter-switch-btn active"><span class="color-emoji">📙</span> 第二章：技術訓練</a>
+            <a href="chapter3.html" class="chapter-switch-btn"><span class="color-emoji">📘</span> 第三章：產業人資</a>
+            <a href="chapter4.html" class="chapter-switch-btn"><span class="color-emoji">📗</span> 第四章：技術高中</a>
+            <a href="chapter5.html" class="chapter-switch-btn"><span class="color-emoji">📔</span> 第五章：課程與變革</a>
+        </div>
+        <button class="section-nav-btn active" data-target-slide="0"><span class="color-emoji">📌</span> 第一節：職訓政策</button>
+        <button class="section-nav-btn" data-target-slide="13"><span class="color-emoji">📊</span> 第二節：職能基準</button>
+        <button class="section-nav-btn" data-target-slide="25"><span class="color-emoji">⚖</span>️ 第三節：證照檢定</button>
+        <button class="section-nav-btn" data-target-slide="31"><span class="color-emoji">🏫</span> 教學與總結</button>
+    </header>
+
+    <!-- Dynamic Secondary Slide Paging Navigation (依照節快速分頁) -->
+    <div class="sub-nav-container" id="sub-nav-container"></div>
+
+    <div class="presentation-container">
+        
+        <!-- Slide 1: Cover -->
+        <section class="slide active" id="slide-1">
+            <div class="cover-layout">
+                <div class="cover-badge">國立體育大學 師資培育中心</div>
+                <h1 class="cover-title" style="font-size: 3.1rem;">當代職業教育與訓練<br><span style="font-size: 2.1rem; color: var(--accent-indigo);">第二章：臺灣技術及職業訓練</span></h1>
+                <p class="cover-desc">專為健康與體育領域教師、專任運動教練及體育班生涯導師設計的技術訓練、職能基準與國家證照全景簡報</p>
+                <div class="cover-meta">
+                    <div class="cover-meta-item">授課學科：<strong>生涯規劃及職業教育與訓練</strong></div>
+                    <div class="cover-meta-item">簡報規格：<strong>33 頁全新教科書實踐導向版</strong></div>
+                    <div class="cover-meta-item">核心關懷：<strong>勞動部四類職訓、iCAP職能導向與三類證照效用</strong></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 2: Educational Context & NTSU Pedagogy -->
+        <section class="slide" id="slide-2">
+            <div class="slide-header">
+                <span class="chapter-tag">師培專題導論</span>
+                <h2 class="slide-title">技術訓練、職能基準與體育選手的第二曲線</h2>
+                <p class="slide-subtitle">為什麼國立體大師培生必須深刻掌握「勞動部職訓政策、OCS職能基準與證照制度」？</p>
+            </div>
+            <div class="slide-body">
+                <div class="col-half">
+                    <div style="background: rgba(15, 23, 42, 0.02); border: 1px solid rgba(15,23,42,0.05); padding: 1.5rem; border-radius: 16px;">
+                        <h4 style="color: var(--accent-indigo); font-weight: 700; margin-bottom: 0.5rem;"><span class="color-emoji">🏫</span> 生涯規劃與適性輔導的第二國道</h4>
+                        <p style="font-size: 1.25rem; color: var(--text-secondary); line-height: 1.6;">
+                            作為未來中等體育教師或教練，除了帶領代表隊爭取榮譽，您更會面臨受傷、生理限制而需要被迫「退役轉型」的選手。如果對臺灣勞動部的<strong class="highlight-yellow">青年就業學程</strong>、<strong class="highlight-yellow">轉業訓練計畫</strong>與<strong class="highlight-yellow">國家職業證照制度</strong>一無所知，將難以在生涯規劃科中給予適性輔導，更無法指引選手將賽場天賦成功轉化為健康產業的即戰力。
+                        </p>
+                    </div>
+                </div>
+                <div class="col-half">
+                    <ul class="point-list" style="gap: 0.5rem;">
+                        <li><strong>主動爭取政府職訓紅利：</strong> 熟知大專就業學程與雙軌計畫，為運動員在校期間爭取健體實習與學術融合，降低學用落差。</li>
+                        <li><strong>導入國家職能基準思維：</strong> 掌握 OCS 與 iCAP 技術，能自行 DIY 設計符合健康指導市場需求的系統化做中學教案。</li>
+                        <li><strong>護航學生證照法治防線：</strong> 洞悉專技人員與技術士證效用，引導體育班學子考取中餐、防護等證照，打造多元職涯防波堤。</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 3: Chapter Roadmap -->
+        <section class="slide" id="slide-3">
+            <div class="slide-header">
+                <span class="chapter-tag">章節架構地圖</span>
+                <h2 class="slide-title">第二章 核心知識地圖與導讀說明</h2>
+                <p class="slide-subtitle">本章依據教科書脈絡，分為四大核心板塊：政策、基準、證照與競賽。</p>
+            </div>
+            <div class="slide-body">
+                <div class="concept-grid" style="grid-template-columns: repeat(3, 1fr);">
+                    <div class="concept-card" style="--accent-color: var(--accent-indigo);">
+                        <div class="concept-icon"><span class="color-emoji">📌</span></div>
+                        <h3 class="concept-name">第一節：勞動部職業訓練政策</h3>
+                        <p class="concept-desc">從職業訓練法範疇出發，剖析養成、技術生、進修及轉業四大法定類型，追溯勞動力發展署及五大分署，解密青年與失業者職訓方案。</p>
+                    </div>
+                    <div class="concept-card" style="--accent-color: var(--accent-emerald);">
+                        <div class="concept-icon"><span class="color-emoji">📊</span></div>
+                        <h3 class="concept-name">第二節：勞動部職能基準發展</h3>
+                        <p class="concept-desc">探討國家職能基準 (OCS) 定義與 KSA 要素，詳解 iCAP 品質認證與 ADDIE 教學設計，提供課程規劃及能力自評 DIY 之實踐指南。</p>
+                    </div>
+                    <div class="concept-card" style="--accent-color: var(--accent-purple);">
+                        <div class="concept-icon"><span class="color-emoji">⚖</span>️</div>
+                        <h3 class="concept-name">第三節：職業證照檢定與技能競賽</h3>
+                        <p class="concept-desc">分析證照維護公共安全精神，剖析考試院、勞動部及部會三大證照效用，解讀全國技能競賽與身心障礙者展能節之拼搏與激勵。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 4: Section 1 - TVET Training Scope -->
+        <section class="slide" id="slide-4">
+            <div class="slide-header">
+                <span class="chapter-tag">01 / 第一節</span>
+                <h2 class="slide-title">第一節：職業訓練法之範疇、主管機關與意義</h2>
+                <p class="slide-subtitle">奠定國家建設技術人力、提高工作技能與促進國民就業的法治防線。</p>
+            </div>
+            <div class="slide-body">
+                <div class="col-half">
+                    <div class="quote-card" style="border-left-color: var(--accent-indigo); margin-bottom: 1rem;">
+                        <p class="quote-text">「政府為實施職業訓練，以培養國家建設技術人力，提高工作技能，促進國民就業，特制定本法。」</p>
+                        <p class="quote-author">— 《職業訓練法》第 1 條 (1983年制定，2015年修正)</p>
+                    </div>
+                    <div style="background: rgba(15, 23, 42, 0.02); border: 1px solid rgba(15,23,42,0.05); padding: 1.25rem; border-radius: 12px; font-size: 1.25rem; line-height: 1.5; color: var(--text-secondary);">
+                        <span class="color-emoji">💡</span> <strong>主管機關分工：</strong> 在中央為<strong>勞動部</strong>；在直轄市為直轄市政府；在縣（市）為縣（市）政府。其訓練應與職業教育、補習教育及就業服務配合實施。
+                    </div>
+                </div>
+                <div class="col-half">
+                    <ul class="point-list">
+                        <li><strong>多元施訓對象：</strong> 依丁文生（2001）研究，職訓對象涵蓋未就業者之就業準備、在職員工之工作調適與職務輪調，以及失業者之職業指導與轉業輔導。</li>
+                        <li><strong>四大法定類型：</strong> 法律明定職訓分為養成訓練、技術生訓練、進修訓練與轉業訓練，全方位覆蓋生涯的各個發展節點。</li>
+                        <li><strong>體育班適性分流：</strong> 教導體育生理解，除了體育署的運動教練與裁判培訓，勞動部的職訓也是體育選手轉換職場的重要底氣。</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 5: Slide 5: TVET training types (Interactive) -->
+        <section class="slide" id="slide-5">
+            <div class="slide-header">
+                <span class="chapter-tag">01 / 第一節</span>
+                <h2 class="slide-title">《職業訓練法》四大職訓類型與體育實務對接</h2>
+                <p class="slide-subtitle">點擊下方按鈕，探索四類法定訓練的核心任務、對象與健體產業實踐！</p>
+            </div>
+            <div class="slide-body">
+                <div class="holland-container">
+                    <div class="holland-tabs">
+                        <button class="holland-tab active" onclick="selectTraining('p1'); this.parentNode.querySelectorAll('.holland-tab').forEach(b => b.classList.remove('active')); this.classList.add('active');" style="--accent-active: var(--accent-indigo);">
+                            <span class="holland-tab-abbr"><span class="color-emoji">🌱</span></span>
+                            <span class="holland-tab-name">1. 養成訓練</span>
+                        </button>
+                        <button class="holland-tab" onclick="selectTraining('p2'); this.parentNode.querySelectorAll('.holland-tab').forEach(b => b.classList.remove('active')); this.classList.add('active');" style="--accent-active: var(--accent-purple);">
+                            <span class="holland-tab-abbr"><span class="color-emoji">⚙</span>️</span>
+                            <span class="holland-tab-name">2. 技術生訓練</span>
+                        </button>
+                        <button class="holland-tab" onclick="selectTraining('p3'); this.parentNode.querySelectorAll('.holland-tab').forEach(b => b.classList.remove('active')); this.classList.add('active');" style="--accent-active: var(--accent-emerald);">
+                            <span class="holland-tab-abbr"><span class="color-emoji">📈</span></span>
+                            <span class="holland-tab-name">3. 進修訓練</span>
+                        </button>
+                        <button class="holland-tab" onclick="selectTraining('p4'); this.parentNode.querySelectorAll('.holland-tab').forEach(b => b.classList.remove('active')); this.classList.add('active');" style="--accent-active: var(--accent-rose);">
+                            <span class="holland-tab-abbr"><span class="color-emoji">🔄</span></span>
+                            <span class="holland-tab-name">4. 轉業訓練</span>
+                        </button>
+                    </div>
+
+                    <!-- Details Box -->
+                    <div class="holland-content active" id="train-details-box" style="display: block; border-left: 5px solid var(--accent-indigo);">
+                        <h3 id="train-title" style="font-size: 1.8rem; font-weight: 700; margin-bottom: 1rem; color: var(--accent-indigo);"><span class="color-emoji">🌱</span> 1. 養成訓練 (Introductory Training)</h3>
+                        <p id="train-desc" style="font-size: 1.35rem; line-height: 1.6; color: var(--text-secondary);">
+                            <strong>培訓對象：</strong> 對年滿 15 歲以上或國民中學畢業之國民，所實施之有系統之<strong>職前訓練</strong>。<br><br>
+                            <strong>培訓意義：</strong> 提供沒有工作經驗或欲打下基礎專業知能的社會新鮮人、國中分流生。著重從零開始的基礎術科操作與工作安全灌輸。<br><br>
+                            <strong>體育實務連結：</strong> 連鎖健身房或救生聯盟開辦的「基礎體適能指導員」養成培訓班。招收年滿 15 歲有志投入運動指導的青年，進行解剖學、基本心肺與阻力指導的基礎養成，結訓即對接初階證照考照。
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 6: TVET Historical Changes -->
+        <section class="slide" id="slide-6">
+            <div class="slide-header">
+                <span class="chapter-tag">01 / 第一節</span>
+                <h2 class="slide-title">臺灣經濟變遷與職業訓練的轉變</h2>
+                <p class="slide-subtitle">從傳統的傳統計畫導向，逐步調整為市場與智慧科技導向的精進發展。</p>
+            </div>
+            <div class="slide-body">
+                <div class="col-half">
+                    <div style="background: rgba(16, 185, 129, 0.03); border: 1px solid rgba(16, 185, 129, 0.1); padding: 1.5rem; border-radius: 16px;">
+                        <h4 style="color: var(--accent-emerald); font-weight: 700; margin-bottom: 0.5rem;"><span class="color-emoji">⚙</span>️ 工業4.0智慧製造與新興科技衝擊</h4>
+                        <p style="font-size: 1.25rem; color: var(--text-secondary); line-height: 1.6; text-align: left;">
+                            - <strong>虛實整合變革：</strong> 結合物聯網、大數據分析與雲端服務，製造商轉向高客製、少量多樣的生產。<br>
+                            - <strong>區域產業據點：</strong> 政府推動國家重點產業，成立自行車、智慧機械、電子資訊等 11 個區域培訓據點。<br>
+                            - <span class="highlight-red-bg">【最新更新】</span> 因應精準運動科技爆發，政府引進<strong>智慧健身器材製造與感測技術</strong>，輔導傳統體育人才跨足數位運動科技檢測與服務。
+                        </p>
+                    </div>
+                </div>
+                <div class="col-half">
+                    <ul class="point-list" style="gap: 0.5rem;">
+                        <li><strong>由計畫導向轉為市場導向：</strong> 早期職訓重視重工業、製造業，現代更強調數位、AI智慧與文創行銷，提供待業者適性選訓。</li>
+                        <li><strong>卓越就業成效：</strong> 每年培育近萬名專業技術人才，平均訓後就業率達 <strong class="highlight-yellow">9 成以上</strong>，對接產業急需。</li>
+                        <li><strong>體育班生源彈性：</strong> 當體育選手面臨運動傷害時，能透過重點產業據點，轉型智慧運動器材研發助理或跨足文創廣告設計。</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 7: Taiwan Jobs Brand -->
+        <section class="slide" id="slide-7">
+            <div class="slide-header">
+                <span class="chapter-tag">01 / 第一節</span>
+                <h2 class="slide-title">虛實整合一站式品牌：「臺灣就業通」系統</h2>
+                <p class="slide-subtitle">2014年創立，整合實體與虛擬網路，成為民眾求職與職涯規劃的黃金樞紐。</p>
+            </div>
+            <div class="slide-body">
+                <div class="col-half">
+                    <div style="background: rgba(15, 23, 42, 0.02); border: 1px solid rgba(15,23,42,0.05); padding: 1.5rem; border-radius: 16px;">
+                        <h4 style="color: var(--accent-indigo); font-weight: 700; margin-bottom: 0.5rem;"><span class="color-emoji">🌐</span> 整合 1 萬個超商門市的無縫服務</h4>
+                        <p style="font-size: 1.25rem; color: var(--text-secondary); line-height: 1.6;">
+                            「臺灣就業通」整合全國 300 多個實體就業服務中心，更首度與超商通路合作，讓求職者可以在全台超過 <strong class="highlight-yellow">1 萬個超商門市</strong> 使用觸控螢幕查詢工作與職訓開班訊息，徹底打通就業服務的最後一哩路。
+                        </p>
+                    </div>
+                </div>
+                <div class="col-half">
+                    <h3 style="font-size: 1.45rem; font-weight: 700; color: var(--accent-cyan); margin-bottom: 0.5rem;"><span class="color-emoji">📋</span> 臺灣就業通五大核心功能板塊</h3>
+                    <ul class="point-list" style="gap: 0.3rem;">
+                        <li><strong>1. 自我評估：</strong> 進行性向與興趣分析，協助找出核心職涯傾向。</li>
+                        <li><strong>2. 職業探索：</strong> 深入瞭解各行各業的工作環境與技能期待。</li>
+                        <li><strong>3. 技能檢定：</strong> 提供全國技術士證照檢定簡章與考照日程。</li>
+                        <li><strong>4. 求職求才：</strong> 雲端即時職缺精準配對，防範履歷欺詐與剝削。</li>
+                        <li><strong>5. 創業協助：</strong> 結合鳳凰貸款等資源，提供一條龍式創業輔導。</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 8: Workforce Development Agency History -->
+        <section class="slide" id="slide-8">
+            <div class="slide-header">
+                <span class="chapter-tag">01 / 第一節</span>
+                <h2 class="slide-title">統合國家勞動力：勞動力發展署之組改沿革</h2>
+                <p class="slide-subtitle">2014年2月17日正式掛牌，肩負國家勞動力開發、提升與運用之時代使命。</p>
+            </div>
+            <div class="slide-body">
+                <div class="col-half">
+                    <div style="background: rgba(15, 23, 42, 0.02); border: 1px solid rgba(15,23,42,0.06); padding: 1.5rem; border-radius: 16px;">
+                        <h4 style="color: var(--accent-indigo); font-weight: 700; margin-bottom: 0.5rem; font-size: 1.35rem;"><span class="color-emoji">📜</span> 國家職訓機構的歷史演進脈絡</h4>
+                        <p style="font-size: 1.2rem; color: var(--text-secondary); line-height: 1.6; text-align: left;">
+                            - <strong>1960年代奠基：</strong> 於聯合國基金支助下成立「工業職業訓練協會」。<br>
+                            - <strong>1980年代法制化：</strong> 1981年內政部設立職業訓練局，1987年改隸勞委會。<br>
+                            - <strong>2013年業務整合：</strong> 原青輔會之青年就業與職訓業務併入，統合國家青年育才體系。<br>
+                            - <strong>2014年組改升格：</strong> 2014年2月17日隨勞動部正式成立，改制升格為<strong>勞動部勞動力發展署</strong>。
+                        </p>
+                    </div>
+                </div>
+                <div class="col-half">
+                    <h3 style="font-size: 1.35rem; font-weight: 700; color: var(--accent-purple); margin-bottom: 0.5rem;"><span class="color-emoji">🎯</span> 發展署五大核心企劃業務</h3>
+                    <ul class="point-list" style="gap: 0.3rem;">
+                        <li><strong>職能標準及技能檢定組：</strong> 建構國家職能標準平臺，縮短學用落差。</li>
+                        <li><strong>跨國勞動力事務中心：</strong> 掌理跨國勞工工作許可與就業安定費。</li>
+                        <li><strong>勞動力發展創新中心：</strong> 研發創新教學、數位平臺及創業鳳凰。</li>
+                        <li><strong>技能檢定中心：</strong> 主政全國技能檢定及技術士證核發管理。</li>
+                        <li><strong>五大分署四級機關：</strong> 執行在地化就業、職訓及創業諮詢服務。</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 9: Five Branches & Training Facilities -->
+        <section class="slide" id="slide-9">
+            <div class="slide-header">
+                <span class="chapter-tag">01 / 第一節</span>
+                <h2 class="slide-title">五大分署與十二座職業訓練場在地特色</h2>
+                <p class="slide-subtitle">發展署轄下整併五大分署，因應區域產業與在地市場辦理客製化訓練。</p>
+            </div>
+            <div class="slide-body">
+                <table class="psycho-table" style="font-size: 1.25rem;">
+                    <thead>
+                        <tr>
+                            <th>分署名稱</th>
+                            <th>轄區範疇</th>
+                            <th>主力培育產業與在地特色</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td style="color: var(--accent-indigo); font-weight: bold;">北基宜花金馬分署</td>
+                            <td>基隆、台北、新北、宜蘭、花蓮、金門、馬祖</td>
+                            <td>重點發展文創產業、廣告設計、觀光服務與民宿經營，滿足大都市與觀光區之人才需求。</td>
+                        </tr>
+                        <tr>
+                            <td style="color: var(--accent-purple); font-weight: bold;">桃竹苗分署</td>
+                            <td>桃園、新竹市、新竹縣、苗栗</td>
+                            <td>配合竹科半導體與精密機械，主力培植微晶片控制、自動化、精密加工與智慧通訊技術。</td>
+                        </tr>
+                        <tr>
+                            <td style="color: var(--accent-emerald); font-weight: bold;">中彰投分署</td>
+                            <td>台中、彰化、南投</td>
+                            <td>大肚山精密機械聚落核心。主力辦理智慧機械、精密切削、冷凍空調與模具開發。</td>
+                        </tr>
+                        <tr>
+                            <td style="color: var(--accent-cyan); font-weight: bold;">雲嘉南分署</td>
+                            <td>雲林、嘉義市、嘉義縣、台南</td>
+                            <td>對接南科數位製造、綠能通訊工程與智慧農業、觀光休閒運營。</td>
+                        </tr>
+                        <tr>
+                            <td style="color: var(--accent-rose); font-weight: bold;">高屏澎東分署</td>
+                            <td>高雄、屏東、澎湖、台東</td>
+                            <td>對接國際物流、金屬加工、遊艇製造與海洋休閒觀光實務。</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Slide 10: Youth Vocational Training Programs -->
+        <section class="slide" id="slide-10">
+            <div class="slide-header">
+                <span class="chapter-tag">01 / 第一節</span>
+                <h2 class="slide-title">提升青年就業力：四大青年專門職業訓練計畫</h2>
+                <p class="slide-subtitle">面對青年專長技能不合與就業困境，政府結合產業界資源推動多元培訓。</p>
+            </div>
+            <div class="slide-body">
+                <div class="concept-grid" style="grid-template-columns: repeat(4, 1fr); gap: 0.75rem;">
+                    <div class="concept-card" style="--accent-color: var(--accent-indigo); padding: 1.1rem;">
+                        <h3 class="concept-name" style="font-size: 1.25rem; color: var(--accent-indigo);">大專就業學程</h3>
+                        <p class="concept-desc" style="font-size: 1.1rem;">
+                            針對大專畢業前 2 年在校生，引進業界專業師資，開設實務專精與共通核心課程，輔以職場體驗，協助順利就業。
+                        </p>
+                    </div>
+                    <div class="concept-card" style="--accent-color: var(--accent-purple); padding: 1.1rem;">
+                        <h3 class="concept-name" style="font-size: 1.25rem; color: var(--accent-purple);">青年就業旗艦</h3>
+                        <p class="concept-desc" style="font-size: 1.1rem;">
+                            採「先僱後訓」模式，補助企業自行辦理最長 9 個月的做中學訓練，並安排職場導師，提升僱用經歷不足青年之意願。
+                        </p>
+                    </div>
+                    <div class="concept-card" style="--accent-color: var(--accent-emerald); padding: 1.1rem;">
+                        <h3 class="concept-name" style="font-size: 1.25rem; color: var(--accent-emerald);">青年職訓專班</h3>
+                        <p class="concept-desc" style="font-size: 1.1rem;">
+                            採自辦或委託訓練方式，規劃符合重點產業及青年先備職能的實用課程，協助結訓後即可對接職場。
+                        </p>
+                    </div>
+                    <div class="concept-card" style="--accent-color: var(--accent-cyan); padding: 1.1rem;">
+                        <h3 class="concept-name" style="font-size: 1.25rem; color: var(--accent-cyan);">產業新尖兵</h3>
+                        <p class="concept-desc" style="font-size: 1.1rem;">
+                            2019年底開辦，結合公協會、捐助法人與大專院校，全額補助青年參加「5+2」產業創新相關前瞻性數位課程。
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 11: Dual-Track & Co-op Systems -->
+        <section class="slide" id="slide-11">
+            <div class="slide-header">
+                <span class="chapter-tag">01 / 第一節</span>
+                <h2 class="slide-title">縮短學用落差：雙軌訓練與產學訓合一</h2>
+                <p class="slide-subtitle">引進德國雙軌學徒精神，讓學生在學校接受學術教育、在企業進行實務培訓。</p>
+            </div>
+            <div class="slide-body">
+                <div class="col-half">
+                    <div style="background: rgba(15, 23, 42, 0.02); border: 1px solid rgba(15,23,42,0.06); padding: 1.5rem; border-radius: 16px;">
+                        <h4 style="color: var(--accent-indigo); font-weight: 700; margin-bottom: 0.5rem; font-size: 1.35rem;"><span class="color-emoji">🤝</span> 雙軌訓練旗艦計畫 (Dual-Track)</h4>
+                        <p style="font-size: 1.2rem; color: var(--text-secondary); line-height: 1.6;">
+                            - <strong>機制運作：</strong> 由學校與事業單位合作，學員每週 2-3 日接受專業學科教育，3-4 日赴企業進行高強度實務訓練，學科與實習輪流交替。<br>
+                            - <strong>保障升級：</strong> 由企業支付學員固定生活津貼，享有勞基法保障，畢業後留任率高，直接解決企業基層技術人才荒。
+                        </p>
+                    </div>
+                </div>
+                <div class="col-half">
+                    <div style="background: rgba(16, 185, 129, 0.03); border: 1px solid rgba(16, 185, 129, 0.1); padding: 1.5rem; border-radius: 16px;">
+                        <h4 style="color: var(--accent-emerald); font-weight: 700; margin-bottom: 0.5rem; font-size: 1.35rem;"><span class="color-emoji">🎓</span> 產學訓合作訓練與體育應用</h4>
+                        <p style="font-size: 1.2rem; color: var(--text-secondary); line-height: 1.6; text-align: left;">
+                            - <strong>產學訓三合一：</strong> 政府提供最長 1 年的職訓機構養成培訓，結訓後日間在企業實務訓練 4-7 年，夜間與假日修讀學校學位課程。<br>
+                            - <strong>體育產業雙軌實踐：</strong> 規劃「運動教練與場館運營雙軌專班」。體育生在連鎖健身機構實習，修習運動生理學與健身房營運，學歷、技能與就業一次滿足！
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 12: Unemployed & Caregivers自訓自用 -->
+        <section class="slide" id="slide-12">
+            <div class="slide-header">
+                <span class="chapter-tag">01 / 第一節</span>
+                <h2 class="slide-title">就業安全與福利：失業者職前培訓與照服自訓自用</h2>
+                <p class="slide-subtitle">落實訓用合一，針對 15 歲以上待業者規劃就業導向職訓與長照人力培育。</p>
+            </div>
+            <div class="slide-body">
+                <div class="col-half">
+                    <div style="background: rgba(244, 63, 94, 0.05); border: 1px dashed rgba(244, 63, 94, 0.2); padding: 1.5rem; border-radius: 16px;">
+                        <h4 style="color: var(--accent-rose); font-weight: 700; margin-bottom: 0.5rem; font-size: 1.45rem;"><span class="color-emoji">👵</span> 長照2.0與照服員「自訓自用」模式</h4>
+                        <p style="font-size: 1.25rem; color: var(--text-secondary); line-height: 1.6; text-align: left;">
+                            - <strong>照服自訓自用：</strong> 補助居家服務、日照中心等用人單位，就其自身人力需求自行辦理照顧服務員訓練，大幅提升結訓後的留任率。<br>
+                            - <span class="highlight-red-bg">【最新更新】</span> 因應超高齡社會需求，融入<strong>「銀髮族功能性運動重建」</strong>與主動防跌運動處方，突破傳統僅被動拍背翻身的長照盲點，升級專業身價。
+                        </p>
+                    </div>
+                </div>
+                <div class="col-half">
+                    <h3 style="font-size: 1.45rem; font-weight: 700; color: var(--accent-cyan); margin-bottom: 0.5rem;"><span class="color-emoji">🏃</span> 健體專門選手在長照產業的藍海</h3>
+                    <p style="font-size: 1.25rem; color: var(--text-secondary); line-height: 1.6;">
+                        體育選手擁有強大的運動生理學、肌群與解剖學基礎。引導退役選手參加「照顧服務員+銀髮運動處方」雙軌訓練，培育高規格的<strong>「金牌健康重建防護指導員」</strong>，直接對接高齡住宅與銀髮俱樂部的高薪人才荒。
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 13: Section 1 Summary -->
+        <section class="slide" id="slide-13">
+            <div class="slide-header">
+                <span class="chapter-tag">01 / 第一節小結</span>
+                <h2 class="slide-title">第一節小結：以就業安全為依歸的職訓棋局</h2>
+                <p class="slide-subtitle">臺灣職業訓練由初期的「純經濟性」支援，邁向結合社會福利與就業安全的共榮制度。</p>
+            </div>
+            <div class="slide-body">
+                <div class="col-half">
+                    <div class="quote-card" style="border-left-color: var(--accent-indigo); margin-bottom: 1rem;">
+                        <p class="quote-text">「職業訓練的價值不在於發給了多少合格證書，而在於讓多少迷惘的青年、退役選手與失業者，重新在職場上找到安身立命、展現專業的尊嚴。」</p>
+                        <p class="quote-author">— 施信華 等《當代職業教育與訓練》</p>
+                    </div>
+                </div>
+                <div class="col-half">
+                    <div style="background: rgba(15, 23, 42, 0.02); border: 1px solid rgba(15,23,42,0.05); padding: 1.25rem; border-radius: 16px;">
+                        <h4 style="font-size: 1.3rem; color: var(--text-primary); margin-bottom: 0.5rem;"><span class="color-emoji">📌</span> 師培生必備的生涯引路思維：</h4>
+                        <ul class="point-list" style="gap: 0.25rem; font-size: 1.2rem;">
+                            <li><strong>打破單一普通大學窄門：</strong> 輔導中學體育班學生理解「大專就業學程」與「雙軌旗艦」，邊讀書邊磨練業界技術。</li>
+                            <li><strong>建立實用的職訓後盾：</strong> 熟記勞動部五大分署的在地特色與臺灣就業通平臺，為選手在受傷或被迫轉型時，提供安心安頓的避風港。</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 14: Section 2 - Competency Standards (OCS) -->
+        <section class="slide" id="slide-14">
+            <div class="slide-header">
+                <span class="chapter-tag">02 / 第二節</span>
+                <h2 class="slide-title">第二節：勞動部職能基準 (OCS) 與 iCAP 的願景</h2>
+                <p class="slide-subtitle">為了消除「學校教的沒用，業界要的沒教」之嚴重學用落差所建立之國家平臺。</p>
+            </div>
+            <div class="slide-body">
+                <div class="col-half">
+                    <div style="background: rgba(15, 23, 42, 0.02); border: 1px solid rgba(15,23,42,0.06); padding: 1.5rem; border-radius: 16px;">
+                        <h4 style="color: var(--accent-indigo); font-weight: 700; margin-bottom: 0.5rem; font-size: 1.35rem;"><span class="color-emoji">📊</span> 職能基準 (OCS) 國家指引定位</h4>
+                        <p style="font-size: 1.2rem; color: var(--text-secondary); line-height: 1.6;">
+                            - <strong>職能基準的定義：</strong> Occupational Competency Standards，指為完成某一職業或工作任務，所必需具備的<strong>知識、技能及態度</strong>之國家公信力標準。<br>
+                            - <strong>降低學用落差：</strong> 作為學校系所課程發展及教育訓練的最高指引，降低育才與用才之間的嚴重斷層。<br>
+                            - <strong>iCAP國家職能平臺：</strong> 由勞動力發展署建置，統合各部會開發之基準，提供產業與學界免費下載底稿應用。
+                        </p>
+                    </div>
+                </div>
+                <div class="col-half" style="display: flex; flex-direction: column; justify-content: center;">
+                    <div style="background: rgba(16, 185, 129, 0.03); border: 1px solid rgba(16, 185, 129, 0.1); padding: 1.5rem; border-radius: 16px;">
+                        <h4 style="color: var(--accent-emerald); font-weight: 700; margin-bottom: 0.5rem; font-size: 1.35rem;"><span class="color-emoji">🏟</span>️ 體能指導與防護的國家標準對接</h4>
+                        <p style="font-size: 1.25rem; color: var(--text-secondary); line-height: 1.6;">
+                            以體育署與勞動部合作開辦之「體適能指導員」與「運動傷害防護員」國家職能基準為例，精準界定其主要工作任務、工作產出與行為指標，使體育班在規劃實習課時，有具體合規的實作標準可依循。
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 15: Competency Elements (KSA) -->
+        <section class="slide" id="slide-15">
+            <div class="slide-header">
+                <span class="chapter-tag">02 / 第二節</span>
+                <h2 class="slide-title">職能核心三要素 (KSA) 與行為指標內涵</h2>
+                <p class="slide-subtitle">职能標準不能含糊籠統，必須透過可觀測、可評量的指標來精密描述。</p>
+            </div>
+            <div class="slide-body">
+                <div class="concept-grid" style="grid-template-columns: repeat(3, 1fr); gap: 1rem;">
+                    <div class="concept-card" style="--accent-color: var(--accent-indigo); padding: 1.25rem;">
+                        <div class="concept-icon"><span class="color-emoji">📚</span></div>
+                        <h3 class="concept-name" style="font-size: 1.3rem; color: var(--accent-indigo);">K (Knowledge) 知識</h3>
+                        <p class="concept-desc" style="font-size: 1.15rem;">
+                            執行工作所必需具備的專業理論、事實或法規概念。<br><br>
+                            <strong>體育實務：</strong> 掌握人體運動生理學、肌力訓練機制、運動貼紮原理及緊急安全防護法規。
+                        </p>
+                    </div>
+                    <div class="concept-card" style="--accent-color: var(--accent-emerald); padding: 1.25rem;">
+                        <div class="concept-icon"><span class="color-emoji">⚙</span>️</div>
+                        <h3 class="concept-name" style="font-size: 1.3rem; color: var(--accent-emerald);">S (Skills) 技能</h3>
+                        <p class="concept-desc" style="font-size: 1.15rem;">
+                            實際動手操作的技術、儀器熟練度與認知程序能力。<br><br>
+                            <strong>體育實務：</strong> 能夠在 3 分鐘內完成踝關節標準預防貼紮、熟練操作阻力訓練槓鈴，並能分析學員體能大數據。
+                        </p>
+                    </div>
+                    <div class="concept-card" style="--accent-color: var(--accent-purple); padding: 1.25rem;">
+                        <div class="concept-icon"><span class="color-emoji">🤝</span></div>
+                        <h3 class="concept-name" style="font-size: 1.3rem; color: var(--accent-purple);">A (Attitude) 態度</h3>
+                        <p class="concept-desc" style="font-size: 1.15rem;">
+                            執行任務時所展現的核心特質、人際應變力與職業倫理。<br><br>
+                            <strong>體育實務：</strong> 具備守護隱私之倫理、謹慎細心巡視器材安全、面對學員情緒表現出同理心，以及勇於接受新科技挑戰。
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 16: Competency Policy & Framework -->
+        <section class="slide" id="slide-16">
+            <div class="slide-header">
+                <span class="chapter-tag">02 / 第二節</span>
+                <h2 class="slide-title">職能推動要點與專家會議的法規條件</h2>
+                <p class="slide-subtitle">勞動部依法統合各部會推動職能發展，並對基準修訂設下極嚴格的品質控制。</p>
+            </div>
+            <div class="slide-body">
+                <div class="col-half">
+                    <div style="background: rgba(15, 23, 42, 0.02); border: 1px solid rgba(15,23,42,0.06); padding: 1.5rem; border-radius: 16px;">
+                        <h4 style="color: var(--accent-indigo); font-weight: 700; margin-bottom: 0.5rem; font-size: 1.35rem;"><span class="color-emoji">⚖</span>️ 職能推動要點的核心法規</h4>
+                        <p style="font-size: 1.25rem; color: var(--text-secondary); line-height: 1.6; text-align: left;">
+                            - <strong>跨部會統合：</strong> 勞動部負責推動及協同經濟部、衛福部、教育部等中央主管機關，共同開發合規職能基準。<br>
+                            - <strong>嚴格把關程序：</strong> 審議著重提案之迫切性（如科技變革、缺工成長大）、分析方法工具合理性及產出項目完備性。
+                        </p>
+                    </div>
+                </div>
+                <div class="col-half">
+                    <div style="background: rgba(139, 92, 246, 0.04); border: 1px solid rgba(139, 92, 246, 0.15); padding: 1.5rem; border-radius: 16px;">
+                        <h4 style="color: var(--accent-purple); font-weight: 700; margin-bottom: 0.5rem; font-size: 1.35rem;"><span class="color-emoji">👥</span> 拒絕象牙塔：資深實務專家占 6 成</h4>
+                        <p style="font-size: 1.2rem; color: var(--text-secondary); line-height: 1.6; text-align: left;">
+                            法規明定：職能基準開發時，必須有利益關係人群體參與。其中<strong class="highlight-yellow">具備 3 年以上實務經驗之資深業界人員必須占專家成員 60% 以上</strong>，且來源必須兼顧不同規模之企業組織，防範學術象牙塔與職場真實脫節。
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 17: iCAP Quality Certification -->
+        <section class="slide" id="slide-17">
+            <div class="slide-header">
+                <span class="chapter-tag">02 / 第二節</span>
+                <h2 class="slide-title">職能導向課程品質認證 (iCAP標章) 之價值</h2>
+                <p class="slide-subtitle">通過發展署嚴格品質認證審查之課程，其訓練成效與就業力具國家級公信力。</p>
+            </div>
+            <div class="slide-body">
+                <div class="col-half">
+                    <div class="quote-card" style="border-left-color: var(--accent-emerald); margin-bottom: 1rem;">
+                        <p class="quote-text">「各訓練單位可運用職能基準，設計職能導向課程及相關教育訓練。通過認證者獲頒 iCAP 品質標章，可印製於結訓證書上，大幅提升訓練之產業可信度。」</p>
+                        <p class="quote-author">— 勞動部發展署 2016a</p>
+                    </div>
+                </div>
+                <div class="col-half">
+                    <div style="background: rgba(15, 23, 42, 0.02); border: 1px solid rgba(15,23,42,0.05); padding: 1.25rem; border-radius: 16px;">
+                        <h4 style="font-size: 1.3rem; color: var(--text-primary); margin-bottom: 0.5rem;"><span class="color-emoji">🏆</span> iCAP 品質認證對體育師資的啟發</h4>
+                        <p style="font-size: 1.2rem; color: var(--text-secondary); line-height: 1.6; text-align: left;">
+                            體專院校未來若能將「運動休閒管理」或「高齡健康促進指導」學程提報並通過 iCAP 認證，我們的畢業生在考取教師證之外，更能持有一張具備<strong>國家職能標章</strong>的結訓證書。這不僅是就業保障，更是個人具備運動科學與市場實務兼備的鋼鐵招牌！
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 18: ADDIE Interactive Widget -->
+        <section class="slide" id="slide-18">
+            <div class="slide-header">
+                <span class="chapter-tag">02 / 第二節</span>
+                <h2 class="slide-title">職能導向課程設計與 ADDIE 系統化教學模型</h2>
+                <p class="slide-subtitle">ISD 系統化教學設計的核心精髓：結合職能基準之五大步驟閉環。</p>
+            </div>
+            <div class="slide-body">
+                <div class="holland-container">
+                    <div class="holland-tabs">
+                        <button class="holland-tab active" onclick="selectAddie('analysis'); this.parentNode.querySelectorAll('.holland-tab').forEach(b => b.classList.remove('active')); this.classList.add('active');" style="--accent-active: var(--accent-indigo);">
+                            <span class="holland-tab-abbr"><span class="color-emoji">🔍</span></span>
+                            <span class="holland-tab-name">A. 分析階段</span>
+                        </button>
+                        <button class="holland-tab" onclick="selectAddie('design'); this.parentNode.querySelectorAll('.holland-tab').forEach(b => b.classList.remove('active')); this.classList.add('active');" style="--accent-active: var(--accent-purple);">
+                            <span class="holland-tab-abbr"><span class="color-emoji">📐</span></span>
+                            <span class="holland-tab-name">D. 設計階段</span>
+                        </button>
+                        <button class="holland-tab" onclick="selectAddie('development'); this.parentNode.querySelectorAll('.holland-tab').forEach(b => b.classList.remove('active')); this.classList.add('active');" style="--accent-active: var(--accent-emerald);">
+                            <span class="holland-tab-abbr"><span class="color-emoji">⚙</span>️</span>
+                            <span class="holland-tab-name">D. 發展階段</span>
+                        </button>
+                        <button class="holland-tab" onclick="selectAddie('implementation'); this.parentNode.querySelectorAll('.holland-tab').forEach(b => b.classList.remove('active')); this.classList.add('active');" style="--accent-active: var(--accent-rose);">
+                            <span class="holland-tab-abbr"><span class="color-emoji">🚀</span></span>
+                            <span class="holland-tab-name">I. 實施階段</span>
+                        </button>
+                        <button class="holland-tab" onclick="selectAddie('evaluation'); this.parentNode.querySelectorAll('.holland-tab').forEach(b => b.classList.remove('active')); this.classList.add('active');" style="--accent-active: var(--accent-cyan);">
+                            <span class="holland-tab-abbr"><span class="color-emoji">🏆</span></span>
+                            <span class="holland-tab-name">E. 評估階段</span>
+                        </button>
+                    </div>
+
+                    <!-- Details Box -->
+                    <div class="holland-content active" id="addie-details-box" style="display: block; border-left: 5px solid var(--accent-indigo);">
+                        <h3 id="addie-title" style="font-size: 1.8rem; font-weight: 700; margin-bottom: 1rem; color: var(--accent-indigo);"><span class="color-emoji">🔍</span> A. 分析階段 (Analysis) - 職能依據與需求</h3>
+                        <p id="addie-desc" style="font-size: 1.35rem; line-height: 1.6; color: var(--text-secondary);">
+                            <strong>核心任務：</strong> 進行產業與勞動力市場需求分析，確立關鍵人才缺口，並引用勞動部 iCAP 職能平臺之職能基準（OCS）作為課程地圖開發之法定底稿依據。<br><br>
+                            <strong>體育課程開發：</strong> 規劃「運動防護員助理」學程前，先分析全台物理治療所與運動訓練中心之助理職缺，確認核心工作任務（如貼紮包紮、儀器清潔、患者掛號登記）。
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 19: Competency Draft (Marketing Case) -->
+        <section class="slide" id="slide-19">
+            <div class="slide-header">
+                <span class="chapter-tag">02 / 第二節</span>
+                <h2 class="slide-title">職能實務落地第一步：行銷專員職能底稿建立</h2>
+                <p class="slide-subtitle">企業建立職務職能時，首先下載平臺底稿並對應組織現況進行任務修訂。</p>
+            </div>
+            <div class="slide-body">
+                <div class="col-half">
+                    <div style="background: rgba(15, 23, 42, 0.02); border: 1px solid rgba(15,23,42,0.06); padding: 1.5rem; border-radius: 16px;">
+                        <h4 style="color: var(--accent-indigo); font-weight: 700; margin-bottom: 0.5rem; font-size: 1.35rem;"><span class="color-emoji">📋</span> 行銷專員 (KMM2431-002) 底稿範例</h4>
+                        <p style="font-size: 1.2rem; color: var(--text-secondary); line-height: 1.6; text-align: left;">
+                            - <strong>選定職務：</strong> 和建資訊有限公司為了建立行銷專員職能模型，選定 iCAP 上的國家代碼底稿 KMM2431-002 作為基礎參考。<br>
+                            - <strong>主要工作描述：</strong> 入門水準大專畢業（或1年以上經歷），負責分析市場與消費者行為，進行產品與服務定位、客戶業務行銷文件處理與歸檔，以達成公司訂定之目標。
+                        </p>
+                    </div>
+                </div>
+                <div class="col-half">
+                    <h3 style="font-size: 1.45rem; font-weight: 700; color: var(--accent-cyan); margin-bottom: 0.5rem;"><span class="color-emoji">🎯</span> 體育班學生的職責遷移</h3>
+                    <p style="font-size: 1.25rem; color: var(--text-secondary); line-height: 1.6;">
+                        許多體育班學生在校修讀「運動行銷與贊助招募」專題。對照「行銷專員」的國家職能底稿，能引導選手將賽場上優秀的團隊協同能力、對競爭對手的敏銳觀察力，精準轉化為行銷實務中的<strong>市場背景資訊蒐集與市調方法提案</strong>，實現職涯跨界無縫軌接。
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 20: Focus Group & Expert Consensus -->
+        <section class="slide" id="slide-20">
+            <div class="slide-header">
+                <span class="chapter-tag">02 / 第二節</span>
+                <h2 class="slide-title">焦點團體專家會議討論與四大職責定稿</h2>
+                <p class="slide-subtitle">依據職能底稿，由產學專家與高階主管召開專家審查會，敲定四大工作任務。</p>
+            </div>
+            <div class="slide-body">
+                <div class="col-half">
+                    <div style="background: rgba(139, 92, 246, 0.04); border: 1px solid rgba(139, 92, 246, 0.15); padding: 1.5rem; border-radius: 16px;">
+                        <h4 style="color: var(--accent-purple); font-weight: 700; margin-bottom: 0.5rem; font-size: 1.35rem;"><span class="color-emoji">🎓</span> 行銷專員專家共識定稿職責</h4>
+                        <ol class="point-list" style="list-style: decimal; padding-left: 1.5rem; gap: 0.25rem; font-size: 1.2rem;">
+                            <li><strong>進行市場調查研究：</strong> 蒐集市場背景資訊、選定市調方法並執行。</li>
+                            <li><strong>概述並分析消費市場狀況：</strong> 分析消費群體特質與產品缺口。</li>
+                            <li><strong>目標市場消費行為分析與簡報：</strong> 向決策層提出具說服力的市調簡報。</li>
+                            <li><strong>規劃與執行產品行銷推廣活動：</strong> 擬定行銷專案並落實推廣。</li>
+                        </ol>
+                    </div>
+                </div>
+                <div class="col-half">
+                    <h3 style="font-size: 1.45rem; font-weight: 700; color: var(--accent-cyan); margin-bottom: 0.5rem;"><span class="color-emoji">⚙</span>️ DACUM 法的體育教案省思</h3>
+                    <p style="font-size: 1.25rem; color: var(--text-secondary); line-height: 1.6;">
+                        DACUM (Developing A Curriculum) 強調「由資深專家定義實務，再由教育單位落實培育」。體育教師在規劃學校術科教材前，亦可仿照此焦點會議精神，召開「體適能實務研討會」，邀請健身房店長與防護中心主任，共同確定體育班畢業生必須具備之真實工作能力，防止與市場脫軌。
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 21: Work Description Revision -->
+        <section class="slide" id="slide-21">
+            <div class="slide-header">
+                <span class="chapter-tag">02 / 第二節</span>
+                <h2 class="slide-title">職務工作說明書之修訂：和建資訊案例</h2>
+                <p class="slide-subtitle">將專家確定的能力基準（KSA），完美融入企業的日常經營與績效管理系統。</p>
+            </div>
+            <div class="slide-body">
+                <table class="psycho-table" style="font-size: 1.25rem;">
+                    <thead>
+                        <tr>
+                            <th>職務名稱</th>
+                            <th>職能標準級別</th>
+                            <th>主要職責描述</th>
+                            <th>核心專業能力要素 (KSA)</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td style="color: var(--accent-indigo); font-weight: bold;">行銷專員 (總經理室 / 行銷管理整合小組)</td>
+                            <td style="text-align: center; font-weight: bold; color: var(--accent-rose);">級別 4</td>
+                            <td>負責消費市場分析與開發：<br>
+                            1. 善用資訊工具快速完成市場分析。<br>
+                            2. 主動察覺商業機會開拓商機。<br>
+                            3. 利用案例研究有效蒐集背景資料。</td>
+                            <td>- <strong>知識 (K)：</strong> 電腦文書處理、ERP操作知識、市調質化量化理論。<br>
+                            - <strong>技能 (S)：</strong> 數據統計與分析、產品銷售力、問題解決力。<br>
+                            - <strong>個性特質 (A)：</strong> 勇敢面對、謹慎細心、接受挑戰。</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Slide 22: School Curriculum DIY -->
+        <section class="slide" id="slide-22">
+            <div class="slide-header">
+                <span class="chapter-tag">02 / 第二節</span>
+                <h2 class="slide-title">學校應用實踐：課程規劃 DIY 應用與課程地圖</h2>
+                <p class="slide-subtitle">系所教師如何利用國家職能基準，自主開發出「做中學」的高就業率學程？</p>
+            </div>
+            <div class="slide-body">
+                <div class="col-half">
+                    <div style="background: rgba(15, 23, 42, 0.02); border: 1px solid rgba(15,23,42,0.06); padding: 1.5rem; border-radius: 16px;">
+                        <h4 style="color: var(--accent-indigo); font-weight: 700; margin-bottom: 0.5rem; font-size: 1.35rem;"><span class="color-emoji">📋</span> 課程規劃 DIY 標準三步流程</h4>
+                        <ol class="point-list" style="list-style: decimal; padding-left: 1.5rem; gap: 0.25rem; font-size: 1.2rem;">
+                            <li><strong>挑選職能基準：</strong> 上 iCAP 網站挑選對應職能，明確特定職務的 KSA 標準與級別。</li>
+                            <li><strong>開發課程地圖：</strong> 將職能工作任務（Tasks）轉化為課程科目與學分，確保每門課都有實務產出。</li>
+                            <li><strong>實踐做中學教學：</strong> 設定客觀可量化的實作教學目標，配合業界師資共同協同授課。</li>
+                        </ol>
+                    </div>
+                </div>
+                <div class="col-half">
+                    <div style="background: rgba(16, 185, 129, 0.03); border: 1px solid rgba(16, 185, 129, 0.1); padding: 1.5rem; border-radius: 16px;">
+                        <h4 style="color: var(--accent-emerald); font-weight: 700; margin-bottom: 0.5rem; font-size: 1.35rem;"><span class="color-emoji">🏃</span> 「適性體育運動指導學程」設計範例</h4>
+                        <p style="font-size: 1.2rem; color: var(--text-secondary); line-height: 1.6; text-align: left;">
+                            系所教師參考「特殊族群體能指導員」職能基準，設計「高齡者功能防跌運動」單元。學生不只在教室背課本，更必須前往社區關懷據點，親自帶領社區長者操作 40 分鐘的椅子伸展與阻力訓練，完整實踐「做中學」理念！
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 23: Student Competency Assessment DIY -->
+        <section class="slide" id="slide-23">
+            <div class="slide-header">
+                <span class="chapter-tag">02 / 第二節</span>
+                <h2 class="slide-title">學生就業能力評估 DIY 與真實表現評量</h2>
+                <p class="slide-subtitle">協助學生利用職能基準自評能力是否達產業水準，建立真實就業的自信心。</p>
+            </div>
+            <div class="slide-body">
+                <div class="col-half">
+                    <div style="background: rgba(15, 23, 42, 0.02); border: 1px solid rgba(15,23,42,0.06); padding: 1.5rem; border-radius: 16px;">
+                        <h4 style="color: var(--accent-indigo); font-weight: 700; margin-bottom: 0.5rem; font-size: 1.35rem;"><span class="color-emoji">🎯</span> 學生就業能力自評三部曲</h4>
+                        <ul class="point-list" style="gap: 0.4rem; font-size: 1.2rem;">
+                            <li><strong>選定標的職業：</strong> 學生明確自身志向（如運動防護員），上網了解對應的職場能力期待。</li>
+                            <li><strong>KSA真實自我診斷：</strong> 評估自己是否具備執行工作的能力，找出自己的強項與短板。</li>
+                            <li><strong>對焦市場修訂學習進程：</strong> 針對短板選修相關實習課，精準累積職場即戰力。</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-half">
+                    <div style="background: rgba(245, 158, 11, 0.05); border: 1px solid rgba(245, 158, 11, 0.15); padding: 1.5rem; border-radius: 16px;">
+                        <h4 style="color: var(--accent-amber); font-weight: 700; margin-bottom: 0.5rem; font-size: 1.35rem;"><span class="color-emoji">📋</span> 表現評量與學習歷程檔案</h4>
+                        <p style="font-size: 1.2rem; color: var(--text-secondary); line-height: 1.6; text-align: left;">
+                            告別死板紙筆測驗！採用真實情境實作考核（如情境模擬受傷包紮並使用 Rubrics 檢核表評分）。鼓勵學生將專題作品與實務影片集結成「學習歷程檔案」，作為具備國家標準能力之客觀證據，就業信心倍增！
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 24: Tech University Co-op Programs -->
+        <section class="slide" id="slide-24">
+            <div class="slide-header">
+                <span class="chapter-tag">02 / 第二節</span>
+                <h2 class="slide-title">以職能基準為導向的科大產學學程設計</h2>
+                <p class="slide-subtitle">學校、學生與企業的三方共贏：實踐「最後一哩」產學銜接學程。</p>
+            </div>
+            <div class="slide-body">
+                <div class="col-half">
+                    <div class="quote-card" style="border-left-color: var(--accent-indigo); margin-bottom: 1rem;">
+                        <p class="quote-text">「科技大學系所依循職能基準規劃產學合作學程。結合理論學分與一整年的企業實習，培育業界所需即戰力人才，提升學生之真實就業率。」</p>
+                        <p class="quote-author">— 勞動部發展署 2016b</p>
+                    </div>
+                </div>
+                <div class="col-half">
+                    <div style="background: rgba(99, 102, 241, 0.05); border: 1px dashed rgba(99, 102, 241, 0.2); padding: 1.5rem; border-radius: 16px;">
+                        <h4 style="color: var(--accent-indigo); font-weight: 700; margin-bottom: 0.5rem;"><span class="color-emoji">🏫</span> 體大產學攜手之未來藍圖</h4>
+                        <p style="font-size: 1.2rem; color: var(--text-secondary); line-height: 1.6; text-align: left;">
+                            國立體大可積極與大型運動健身集團、醫療防護中心合作，設計「運動俱樂部營運與防護產學學程」。讓學生在大四直接進入產業實習，並依據「運動設施經營管理」國家基準考核，畢業即無縫留任為健身主管。
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 25: Section 2 Summary -->
+        <section class="slide" id="slide-25">
+            <div class="slide-header">
+                <span class="chapter-tag">02 / 第二節小結</span>
+                <h2 class="slide-title">第二節小結：職能基準是學用合一的核心橋樑</h2>
+                <p class="slide-subtitle">告別傳統死板教學，以務實、標準、可量化的國家職能重構教育品質。</p>
+            </div>
+            <div class="slide-body">
+                <div class="col-half">
+                    <div style="background: rgba(15, 23, 42, 0.02); border: 1px solid rgba(15,23,42,0.06); padding: 1.5rem; border-radius: 16px;">
+                        <h4 style="color: var(--accent-indigo); font-weight: 700; margin-bottom: 0.5rem; font-size: 1.35rem;"><span class="color-emoji">📌</span> 職能基準的三大實踐核心：</h4>
+                        <ul class="point-list" style="gap: 0.4rem; font-size: 1.2rem;">
+                            <li><strong>1. 課程對準職場：</strong> 用 OCS 基準重新檢視高職及科大課程，確保「所學即所用」。</li>
+                            <li><strong>2. 能力具體量化：</strong> KSA 要素讓學生的表現清晰、可度量，消除模糊考核。</li>
+                            <li><strong>3. 培育雙棲專長：</strong> 結合運動與行銷、防護與數位，協助學生打造多元就業力。</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-half">
+                    <div class="quote-card" style="border-left-color: var(--accent-purple); height: 100%; display: flex; flex-direction: column; justify-content: center;">
+                        <p class="quote-text">「職能基準不是限制教師教學自由的枷鎖，而是幫助體育班孩子在踏出校門那天，能擁有一雙在巨變時代中翱翔職場的強健翅膀。」</p>
+                        <p class="quote-author">— 施信華 等《當代職業教育與訓練》</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 26: Section 3 - Occupational Licence -->
+        <section class="slide" id="slide-26">
+            <div class="slide-header">
+                <span class="chapter-tag">03 / 第三節</span>
+                <h2 class="slide-title">第三節：臺灣職業證照制度之定義與法規</h2>
+                <p class="slide-subtitle">由政府或公信機構依標準檢測專業技能，合格發證以作為執業憑證的法治體系。</p>
+            </div>
+            <div class="slide-body">
+                <div class="col-half">
+                    <div style="background: rgba(15, 23, 42, 0.02); border: 1px solid rgba(15,23,42,0.06); padding: 1.5rem; border-radius: 16px;">
+                        <h4 style="color: var(--accent-indigo); font-weight: 700; margin-bottom: 0.5rem; font-size: 1.35rem;"><span class="color-emoji">⚖</span>️ 實施職業證照制度之兩大基本條件</h4>
+                        <p style="font-size: 1.2rem; color: var(--text-secondary); line-height: 1.6; text-align: left;">
+                            - <strong>條件一：公開而標準化之檢測。</strong> 經由嚴格、透明之技能檢定程序，確保受測者技能水準。<br>
+                            - <strong>條件二：對具有證照者之合理保障。</strong> 法律嚴格明定就業資格限制或加薪，確保取得證照者之工作權利。
+                        </p>
+                    </div>
+                </div>
+                <div class="col-half">
+                    <ul class="point-list" style="gap: 0.5rem;">
+                        <li><strong>安身立命的跳板：</strong> 證照是個人在學校學習告一段落後，找到適才適性工作、施展抱負前的關鍵跳板。</li>
+                        <li><strong>導正盲目升學之風氣：</strong> 透過落實證照實施計畫（如在校生專案檢定），提升技術人員社會地位，導正社會重文憑輕技術之觀念。</li>
+                        <li><strong>體育班選手防線：</strong> 運動相關的「救生員」與「專任教練證」皆為高度法治化證照，無證者依法絕不能從業，安全至上。</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 27: Purpose of Licencing System -->
+        <section class="slide" id="slide-27">
+            <div class="slide-header">
+                <span class="chapter-tag">03 / 第三節</span>
+                <h2 class="slide-title">落實職業證照制度的五大終極施政目的</h2>
+                <p class="slide-subtitle">職業證照的核心出發點，在於維護公共安全與確保大眾生命健康之保障。</p>
+            </div>
+            <div class="slide-body">
+                <div class="concept-grid" style="grid-template-columns: repeat(5, 1fr); gap: 0.75rem;">
+                    <div class="concept-card" style="--accent-color: var(--accent-indigo); padding: 1.1rem;">
+                        <h3 class="concept-name" style="font-size: 1.2rem; color: var(--accent-indigo);">1. 維護公共安全</h3>
+                        <p class="concept-desc" style="font-size: 1.05rem;">
+                            醫療、建築、消防、水電等職類專技水準攸關公共安全，依法嚴格限制非持照者執業，杜絕公共危險。
+                        </p>
+                    </div>
+                    <div class="concept-card" style="--accent-color: var(--accent-purple); padding: 1.1rem;">
+                        <h3 class="concept-name" style="font-size: 1.2rem; color: var(--accent-purple);">2. 確保服務品質</h3>
+                        <p class="concept-desc" style="font-size: 1.05rem;">
+                            經由公開標準檢測與定期換照審核，方便專業團體與政府進行誠信管理，確保消費者權益。
+                        </p>
+                    </div>
+                    <div class="concept-card" style="--accent-color: var(--accent-emerald); padding: 1.1rem;">
+                        <h3 class="concept-name" style="font-size: 1.2rem; color: var(--accent-emerald);">3. 保障就業權益</h3>
+                        <p class="concept-desc" style="font-size: 1.05rem;">
+                            限制無證照者執行職務，保障持照專業人員之就業權利，顯著提升專技人員之尊嚴與社會地位。
+                        </p>
+                    </div>
+                    <div class="concept-card" style="--accent-color: var(--accent-cyan); padding: 1.1rem;">
+                        <h3 class="concept-name" style="font-size: 1.2rem; color: var(--accent-cyan);">4. 提升專業水準</h3>
+                        <p class="concept-desc" style="font-size: 1.05rem;">
+                            配合產業最新技術（如AI、智慧安全）適時滾動修正檢定標準，督促從業人員進行回流終身學習。
+                        </p>
+                    </div>
+                    <div class="concept-card" style="--accent-color: var(--accent-rose); padding: 1.1rem;">
+                        <h3 class="concept-name" style="font-size: 1.2rem; color: var(--accent-rose);">5. 發展人力資源</h3>
+                        <p class="concept-desc" style="font-size: 1.05rem;">
+                            個人依考照標準訂定生涯發展目標；學校及職訓機構亦依標準培育人才，達到人力資源充分活化。
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 28: Three Licence Categories (Interactive) -->
+        <section class="slide" id="slide-28">
+            <div class="slide-header">
+                <span class="chapter-tag">03 / 第三節</span>
+                <h2 class="slide-title">臺灣國家職業證照三大法定核心大類</h2>
+                <p class="slide-subtitle">點擊下方卡片，深入剖析三大體系證照的發證主體、保障強度與健體師培關聯！</p>
+            </div>
+            <div class="slide-body">
+                <div class="holland-container">
+                    <div class="holland-tabs">
+                        <button class="holland-tab active" onclick="selectComp('licence1'); this.parentNode.querySelectorAll('.holland-tab').forEach(b => b.classList.remove('active')); this.classList.add('active');" style="--accent-active: var(--accent-indigo);">
+                            <span class="holland-tab-abbr"><span class="color-emoji">💼</span></span>
+                            <span class="holland-tab-name">一、專門職業及技術證書</span>
+                        </button>
+                        <button class="holland-tab" onclick="selectComp('licence2'); this.parentNode.querySelectorAll('.holland-tab').forEach(b => b.classList.remove('active')); this.classList.add('active');" style="--accent-active: var(--accent-emerald);">
+                            <span class="holland-tab-abbr"><span class="color-emoji">🛠</span>️</span>
+                            <span class="holland-tab-name">二、勞動部技術士證</span>
+                        </button>
+                        <button class="holland-tab" onclick="selectComp('licence3'); this.parentNode.querySelectorAll('.holland-tab').forEach(b => b.classList.remove('active')); this.classList.add('active');" style="--accent-active: var(--accent-purple);">
+                            <span class="holland-tab-abbr"><span class="color-emoji">🏛</span>️</span>
+                            <span class="holland-tab-name">三、部會公署大證</span>
+                        </button>
+                    </div>
+
+                    <!-- Details Box -->
+                    <div class="holland-content active" id="comp-details-box" style="display: block; border-left: 5px solid var(--accent-indigo);">
+                        <h3 id="comp-title" style="font-size: 1.8rem; font-weight: 700; margin-bottom: 1rem; color: var(--accent-indigo);"><span class="color-emoji">💼</span> 一、考試院專門職業及技術人員證書</h3>
+                        <p id="comp-desc" style="font-size: 1.35rem; line-height: 1.6; color: var(--text-secondary);">
+                            <strong>特徵與項數：</strong> 由國家考試院主辦之高等/普通考試核發，目前計有 <strong>76 項</strong>。如律師、建築師、各科技師、醫師、護理師、物理治療師及社會工作師等。<br><br>
+                            <strong>法定保障效力：</strong> <strong>最高規格的法治保障！</strong> 法律嚴格明定「從業人員執行職務所必須具備」。「無證照者絕對禁絕執業」，否則將處以重罰甚至刑事責任，代表著個人的崇高地位與專業地位。<br><br>
+                            <strong>體育師培連結：</strong> 與健康體育相關的「物理治療師」證書。運動員在退役後若欲開設精準主動復健機構，必須聘任持有此執業證書的物理治療師，方能合規營運。
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 29: Licence Utility & NTSU Culinary -->
+        <section class="slide" id="slide-29">
+            <div class="slide-header">
+                <span class="chapter-tag">03 / 第三節</span>
+                <h2 class="slide-title">技術士證效用三層級與體育創業紅利</h2>
+                <p class="slide-subtitle">勞動部技術士技能檢定累計核發 901 萬張技術士證，其效用分成三種層面。</p>
+            </div>
+            <div class="slide-body">
+                <div class="col-half">
+                    <div style="background: rgba(15, 23, 42, 0.02); border: 1px solid rgba(15,23,42,0.06); padding: 1.5rem; border-radius: 16px;">
+                        <h4 style="color: var(--accent-indigo); font-weight: 700; margin-bottom: 0.5rem; font-size: 1.35rem;"><span class="color-emoji">🛠</span>️ 技能檢定發證效用三層面</h4>
+                        <p style="font-size: 1.2rem; color: var(--text-secondary); line-height: 1.5; text-align: left;">
+                            - <strong>必須具備 (51 項職類)：</strong> 依法規明定「從業人員必須具備該張證照」方能執業或開設機構（如美容、中餐烹調）。<br>
+                            - <strong>應置一定比例 (17 項職類)：</strong> 行業僱用之員工中，應置一定比例或人數的持照人員（如食品技師比例配置）。<br>
+                            - <strong>優先聘用或加薪：</strong> 雖無強制要求，但由主管機關協調產業，給予優先面試、升遷與加薪等優待。
+                        </p>
+                    </div>
+                </div>
+                <div class="col-half">
+                    <div style="background: rgba(16, 185, 129, 0.03); border: 1px solid rgba(16, 185, 129, 0.1); padding: 1.5rem; border-radius: 16px;">
+                        <h4 style="color: var(--accent-emerald); font-weight: 700; margin-bottom: 0.5rem; font-size: 1.35rem;"><span class="color-emoji">🍳</span> 體育選手之中餐丙級創業加值</h4>
+                        <p style="font-size: 1.2rem; color: var(--text-secondary); line-height: 1.6; text-align: left;">
+                            <span class="highlight-red-bg">【最新更新】</span> 當前運動養生膳食、低卡健康餐盒及增肌減脂飲食創業在臺灣極為火熱。體專學子若能在高中或大學期間考取<strong>「中餐烹調（丙級）」</strong>技術士證，不僅是開辦餐飲場所的法規大證，更能將「運動科學營養」與「安全烹調」結合，打造極具市場競爭力的創業亮點！
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 30: International & AI Certifications -->
+        <section class="slide" id="slide-30">
+            <div class="slide-header">
+                <span class="chapter-tag">03 / 第三節</span>
+                <h2 class="slide-title">職業證照的國際移動力與 AI 時代新局</h2>
+                <p class="slide-subtitle">面對科技巨變與全球化趨勢，國家職業證照制度正迎來重大的數位變革。</p>
+            </div>
+            <div class="slide-body">
+                <div class="col-half">
+                    <div style="background: rgba(15, 23, 42, 0.02); border: 1px solid rgba(15,23,42,0.06); padding: 1.5rem; border-radius: 16px;">
+                        <h4 style="color: var(--accent-indigo); font-weight: 700; margin-bottom: 0.5rem; font-size: 1.35rem;"><span class="color-emoji">🌍</span> 國際移動力 (Mobility) 互認課題</h4>
+                        <p style="font-size: 1.2rem; color: var(--text-secondary); line-height: 1.5; text-align: left;">
+                            全球化時代，職業證照制度（特別是高等專技人員）必須積極與亞太經濟合作會（APEC）等接軌。推動 <strong>APEC 工程師、APEC 建築師</strong> 等國際互認，使我國持照優秀技術人才更容易出國執業或換照。
+                        </p>
+                    </div>
+                    <div style="background: rgba(139, 92, 246, 0.04); border: 1px solid rgba(139, 92, 246, 0.15); padding: 1.25rem; border-radius: 12px; font-size: 1.15rem; color: var(--text-secondary); margin-top: 0.75rem;">
+                        <span class="color-emoji">🤖</span> <strong>AI人工智慧配合：</strong> 因應歐盟 AI 人才政策，勞動部亦滾動修訂證照基準，引進智慧醫療、無人機操作等新興科技操作要求。
+                    </div>
+                </div>
+                <div class="col-half">
+                    <div style="background: rgba(16, 185, 129, 0.03); border: 1px solid rgba(16, 185, 129, 0.1); padding: 1.5rem; border-radius: 16px; height: 100%;">
+                        <h4 style="color: var(--accent-emerald); font-weight: 700; margin-bottom: 0.5rem; font-size: 1.35rem;"><span class="color-emoji">🔗</span> 區塊鏈數位證照書安全保障</h4>
+                        <p style="font-size: 1.2rem; color: var(--text-secondary); line-height: 1.6; text-align: left;">
+                            <span class="highlight-red-bg">【最新更新】</span> 政府正積極推動將勞動部技術士證與大專學歷證書，結合<strong>去中心化區塊鏈 (Blockchain) 技術</strong>，建立防偽數位證照系統。學生的技能證書一經加密上鏈即不可篡改，提供企業即時、安全的跨國去中心化人才查驗。
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 31: WorldSkills Competition -->
+        <section class="slide" id="slide-31">
+            <div class="slide-header">
+                <span class="chapter-tag">03 / 第三節</span>
+                <h2 class="slide-title">技術界的奧林匹克：全國與國際技能競賽</h2>
+                <p class="slide-subtitle">以建立技能價值觀、鼓勵青年學習為核心，打造技職學子切磋技藝的最高舞台。</p>
+            </div>
+            <div class="slide-body">
+                <div class="col-half">
+                    <div style="background: rgba(15, 23, 42, 0.02); border: 1px solid rgba(15,23,42,0.06); padding: 1.5rem; border-radius: 16px;">
+                        <h4 style="color: var(--accent-indigo); font-weight: 700; margin-bottom: 0.5rem; font-size: 1.35rem;"><span class="color-emoji">🏆</span> 全國賽、選拔賽與 WSC 賽制</h4>
+                        <p style="font-size: 1.2rem; color: var(--text-secondary); line-height: 1.5; text-align: left;">
+                            - <strong>技能競賽實施及獎勵辦法：</strong> 依法每年舉辦全國賽，每兩年舉辦國手選拔賽、征戰<strong>國際技能競賽 (WorldSkills)</strong>。迄今累計奪得 110 面金牌、116 面銀牌、116 面銅牌。<br>
+                            - <strong>升學與證照免試紅利：</strong> 全國賽前 5 名可享甄審保送大專院校學位；分區賽前 3 名及全國及格者，3 年內報考技術士檢定得申請<strong>免除術科測試</strong>！
+                        </p>
+                    </div>
+                </div>
+                <div class="col-half">
+                    <div style="background: rgba(99, 102, 241, 0.05); border: 1px dashed rgba(99, 102, 241, 0.2); padding: 1.5rem; border-radius: 16px;">
+                        <h4 style="color: var(--accent-indigo); font-weight: 700; margin-bottom: 0.5rem;"><span class="color-emoji">🤺</span> 精益求精與運動員精神之契合</h4>
+                        <p style="font-size: 1.25rem; color: var(--text-secondary); line-height: 1.6; text-align: left;">
+                            技能競賽選手為了在賽場上奪牌，每天在實作工場苦練 12 小時以上，手指起水泡、背部拉傷仍堅持不懈。這種<strong>追求卓越、極致抗壓與不斷超越自我</strong>的拼搏靈魂，與國立體大選手在田徑場、賽事中爭奪奧運金牌的「運動家精神」如出一轍，最值得師培生致敬與引導！
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 32: Disabled Competitions & Abilympics -->
+        <section class="slide" id="slide-32">
+            <div class="slide-header">
+                <span class="chapter-tag">04 / 第四節</span>
+                <h2 class="slide-title">發揮生命光輝：全國身心障礙者競賽與國際展能節</h2>
+                <p class="slide-subtitle">肯定身障者潛能，鼓勵積極參與社會經濟活動，實現適性揚才的共融職場。</p>
+            </div>
+            <div class="slide-body">
+                <div class="col-half">
+                    <div style="background: rgba(244, 63, 94, 0.05); border: 1px dashed rgba(244, 63, 94, 0.2); padding: 1.5rem; border-radius: 16px;">
+                        <h4 style="color: var(--accent-rose); font-weight: 700; margin-bottom: 0.5rem; font-size: 1.45rem;"><span class="color-emoji">♿</span> 身障檢定、展能節與升學保障</h4>
+                        <p style="font-size: 1.2rem; color: var(--text-secondary); line-height: 1.5; text-align: left;">
+                            - <strong>全國身障者技能競賽：</strong> 每二年舉辦，開辦籐藝、自行車組裝、資料庫建置等 27 個職類，前三名獎金與升學保送完全比照全國技能競賽。<br>
+                            - <strong>國際展能節 (Abilympics)：</strong> 隸屬國際身心障礙聯合會，每四年舉辦一次。中華台北代表團連續多屆勇奪<strong>團體第二名</strong>，表現極其亮眼。
+                        </p>
+                    </div>
+                </div>
+                <div class="col-half">
+                    <h3 style="font-size: 1.45rem; font-weight: 700; color: var(--accent-cyan); margin-bottom: 0.5rem;"><span class="color-emoji">🏟</span>️ 適性體育 (Adapted PE) 之終極反思</h3>
+                    <p style="font-size: 1.25rem; color: var(--text-secondary); line-height: 1.6;">
+                        作為中等學校體育教師，我們必須深刻關注<strong>適性體育 (Adapted Physical Education)</strong> 的推動。引導身障學子不因生理限制而放棄身體活動，藉由運動輔具、自行車組裝等技術，在健康促進與身障休閒產業中，發掘無法被科技取代的個人獨特價值，散發生命光輝！
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 33: Conclusion -->
+        <section class="slide" id="slide-33">
+            <div class="slide-header">
+                <span class="chapter-tag">05 / 結語與反思</span>
+                <h2 class="slide-title">點亮下一代學子的生涯明燈，實踐永續育才</h2>
+                <p class="slide-subtitle">職業教育與訓練的終極靈魂：以實利為先，以經濟為足，以永續為終！</p>
+            </div>
+            <div class="slide-body">
+                <div class="col-half">
+                    <div class="quote-card" style="border-left-color: var(--accent-purple);">
+                        <p class="quote-text">「我們唯有打破傳統教育體制的象牙塔藩籬，將職業訓練、國家基準與證照實務緊密融合，方能找回技職教育的家，找回人才分流養成的健全道路。」</p>
+                        <p class="quote-author">— 施信華 等《當代職業教育與訓練》</p>
+                    </div>
+                    <div style="background: rgba(15,23,42,0.02); border: 1px solid rgba(15,23,42,0.05); padding: 1.25rem; border-radius: 16px;">
+                        <h4 style="font-size: 1.30rem; color: var(--text-primary); margin-bottom: 0.5rem;"><span class="color-emoji">📌</span> 本章三大核心 takeaway：</h4>
+                        <ul class="point-list" style="gap: 0.25rem; font-size: 1.25rem;">
+                            <li><strong>1. 職訓與生涯發展的齒輪對齊：</strong> 熟稔養成、轉業、雙軌與就業學程，為選手及分流學子搭建多條轉軌第二國道。</li>
+                            <li><strong>2. 行為指標與教學系統化：</strong> 利用 OCS 與 ADDIE 系統化教學模型，開發具備高感性、做中學的體育與防護教案。</li>
+                            <li><strong>3. 證照與法規的紅利防線：</strong> 輔導學生考取法定大證與區塊鏈防偽證照，確保專業水準與就業安全。</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-half" style="justify-content: space-around;">
+                    <div style="background: rgba(99, 102, 241, 0.05); border: 1px dashed rgba(99, 102, 241, 0.2); padding: 1.5rem; border-radius: 16px; text-align: center;">
+                        <h3 style="font-size: 1.50rem; color: var(--accent-indigo); margin-bottom: 0.5rem; font-weight: 700;"><span class="color-emoji">🏫</span> 國立體大師培生終極思辨</h3>
+                        <p style="font-size: 1.30rem; color: var(--text-secondary); line-height: 1.5; text-align: left;">
+                            1. 身為未來的體育教師與運動教練，當您班上的基層選手面臨學業瓶頸、家庭經濟困難及受傷轉型時，您會如何利用「青年就業旗艦計畫」及「轉業訓練專班」為他規劃一條生涯避風港與新出路？<br><br>
+                            2. 面對 AI 科技與去中心化數位證照浪潮，您如何輔導學生將其賽場上的專長與最新智慧檢測職能基準結合，開發獨特的高感性專業？
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <!-- Presentation Footer & Controls -->
+    <footer class="presentation-footer">
+        <div class="keyboard-help">
+            <span class="keyboard-key">←</span>
+            <span class="keyboard-key">→</span>
+            <span>或</span>
+            <span class="keyboard-key">空白鍵</span>
+            <span>鍵盤控制</span>
+        </div>
+        
+        <div class="progress-container">
+            <div class="progress-bar" id="progress-bar"></div>
+        </div>
+        
+        <div class="navigation-controls">
+            <span class="slide-counter" id="slide-counter">01 / 33</span>
+            <button class="nav-btn" id="prev-btn" disabled aria-label="上一頁">
+                <svg viewBox="0 0 24 24"><path d="M15.41 7.41L14 6l-6 6 6 6 1.41-1.41L10.83 12z"/></svg>
+            </button>
+            <button class="nav-btn" id="next-btn" aria-label="下一頁">
+                <svg viewBox="0 0 24 24"><path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z"/></svg>
+            </button>
+        </div>
+    </footer>
+
+    <script src="script_ch2.js?v=1.0.2"></script>
+</body>
+</html>

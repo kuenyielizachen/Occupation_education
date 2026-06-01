@@ -1,0 +1,1091 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>第五章 臺灣技術及職業教育課程、發展與變革 - 當代職業教育與訓練簡報 (國立體育大學師培中心專用)</title>
+    <link rel="stylesheet" href="style.css?v=1.0.2">
+</head>
+<body>
+    <!-- Background Glows -->
+    <div class="glow-orb orb-1"></div>
+    <div class="glow-orb orb-2"></div>
+    <div class="glow-orb orb-3"></div>
+
+    <!-- Section Navigation Bar (快速分頁與節切換導覽) -->
+    <header class="section-nav">
+        <!-- Chapter Switcher -->
+        <div class="chapter-switch">
+            <a href="index.html" class="chapter-switch-btn"><span class="color-emoji">📕</span> 第一章：技職導論</a>
+            <a href="chapter2.html" class="chapter-switch-btn"><span class="color-emoji">📙</span> 第二章：技術訓練</a>
+            <a href="chapter3.html" class="chapter-switch-btn"><span class="color-emoji">📘</span> 第三章：產業人資</a>
+            <a href="chapter4.html" class="chapter-switch-btn"><span class="color-emoji">📗</span> 第四章：技術高中</a>
+            <a href="chapter5.html" class="chapter-switch-btn active"><span class="color-emoji">📔</span> 第五章：課程與變革</a>
+        </div>
+        <button class="section-nav-btn active" data-target-slide="0"><span class="color-emoji">📌</span> 課程與創新</button>
+        <button class="section-nav-btn" data-target-slide="13"><span class="color-emoji">📊</span> 行政與組織</button>
+        <button class="section-nav-btn" data-target-slide="25"><span class="color-emoji">⚙</span>️ 技專轉型變革</button>
+        <button class="section-nav-btn" data-target-slide="31"><span class="color-emoji">🏫</span> 教學與總結</button>
+    </header>
+
+    <!-- Dynamic Secondary Slide Paging Navigation (依照節快速分頁) -->
+    <div class="sub-nav-container" id="sub-nav-container"></div>
+
+    <div class="presentation-container">
+        
+        <!-- Slide 1: Cover -->
+        <section class="slide active" id="slide-1">
+            <div class="cover-layout">
+                <div class="cover-badge">國立體育大學 師資培育中心</div>
+                <h1 class="cover-title" style="font-size: 3.1rem;">當代職業教育與訓練<br><span style="font-size: 2.1rem; color: var(--accent-indigo);">第五章：臺灣技術及職業教育課程、發展與變革</span></h1>
+                <p class="cover-desc">專為健康與體育領域教師、專任運動教練及體育班生涯導師設計的技高新課綱課程地圖、行政法治與技專院校變革全景指南</p>
+                <div class="cover-meta">
+                    <div class="cover-meta-item">授課學科：<strong>生涯規劃及職業教育與訓練</strong></div>
+                    <div class="cover-meta-item">簡報規格：<strong>33 頁全新教科書實踐導向版</strong></div>
+                    <div class="cover-meta-item">核心關懷：<strong>課程創新、一級行政架構與科大退場整合</strong></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 2: Educational Context & NTSU Pedagogy -->
+        <section class="slide" id="slide-2">
+            <div class="slide-header">
+                <span class="chapter-tag">師培專題導論</span>
+                <h2 class="slide-title">技高課程、學校行政與體育教師的多元任務</h2>
+                <p class="slide-subtitle">為什麼國立體大師培生必須深刻掌握「技高課程創新與學校行政體系」？</p>
+            </div>
+            <div class="slide-body">
+                <div class="col-half">
+                    <div style="background: rgba(15, 23, 42, 0.02); border: 1px solid rgba(15,23,42,0.05); padding: 1.5rem; border-radius: 16px;">
+                        <h4 style="color: var(--accent-indigo); font-weight: 700; margin-bottom: 0.5rem;"><span class="color-emoji">🏫</span> 體育班生涯輔導與行政角色的完美融合</h4>
+                        <p style="font-size: 1.25rem; color: var(--text-secondary); line-height: 1.6;">
+                            作為未來中等體育教師或教練，除了在操場訓練，您更會走入行政處室。若對學校的<strong class="highlight-yellow">一級行政架構</strong>（如學務處、教務處與實習處的職掌）與<strong class="highlight-yellow">108課綱跨群選修機制</strong>一無所知，將難以在校務會議中爭取體育班資源，更無法在選手面臨運動創傷被迫轉軌時，引導他們利用技高「多元彈性選修」開啟生涯第二曲線。
+                        </p>
+                    </div>
+                </div>
+                <div class="col-half">
+                    <ul class="point-list" style="gap: 0.5rem;">
+                        <li><strong>主動爭取體育班行政支援：</strong> 深刻掌握技高行政架構與「實習處」之就業對接功能，協助體育選手考取運動行銷、休閒指導之技術證照。</li>
+                        <li><strong>融合108課綱素養導向：</strong> 引導體育選手在「專題實作」中，結合科別專業與運動科學（例如資電科選手製作「AI智慧型跳繩測評」專題）。</li>
+                        <li><strong>洞悉科大退場轉型浪潮：</strong> 掌握最新大專退場數據，精準輔導體育生選擇體質優良、產學合作深厚的科技大學深造，避免踏入招生危機地雷學校。</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 3: Chapter Roadmap -->
+        <section class="slide" id="slide-3">
+            <div class="slide-header">
+                <span class="chapter-tag">章節架構地圖</span>
+                <h2 class="slide-title">第五章 核心知識地圖與導讀說明</h2>
+                <p class="slide-subtitle">本章依據教科書脈絡，縱向剖析臺灣技術及職業教育之課程歷史、行政系統與技專院校變革。</p>
+            </div>
+            <div class="slide-body">
+                <div class="concept-grid" style="grid-template-columns: repeat(3, 1fr);">
+                    <div class="concept-card" style="--accent-color: var(--accent-indigo);">
+                        <div class="concept-icon"><span class="color-emoji">📌</span></div>
+                        <h3 class="concept-name">第一節：課程發展與創新</h3>
+                        <p class="concept-desc">從日治與美援時期的單位行業課程、群集與能力本位，到當代108課綱的「技能領域」與「專題實作」校訂必修創新實踐。</p>
+                    </div>
+                    <div class="concept-card" style="--accent-color: var(--accent-emerald);">
+                        <div class="concept-icon"><span class="color-emoji">📊</span></div>
+                        <h3 class="concept-name">第二節：行政體系與發展</h3>
+                        <p class="concept-desc">梳理從行政院、教育部技職司、國教署到地方教育局處的權責劃分，解碼技術型高中特有之一級行政組織及校務會議民主運作。</p>
+                    </div>
+                    <div class="concept-card" style="--accent-color: var(--accent-purple);">
+                        <div class="concept-icon"><span class="color-emoji">⚙</span>️</div>
+                        <h3 class="concept-name">第三節：技專轉型與變革</h3>
+                        <p class="concept-desc">探究臺灣專科升格科大改制歷程，追蹤最新112-114學年度少子化退場與學校整併數據，深思監察院糾正、技職專法與Sprout深耕計畫。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 4: Section 1 - Early History -->
+        <section class="slide" id="slide-4">
+            <div class="slide-header">
+                <span class="chapter-tag">01 / 第一節</span>
+                <h2 class="slide-title">臺灣職業教育課程沿革：日治至戰後初期</h2>
+                <p class="slide-subtitle">從紊亂走向法治化，由三三學制摸索前行的戰後課程重建。</p>
+            </div>
+            <div class="slide-body">
+                <div class="col-half">
+                    <div class="quote-card" style="border-left-color: var(--accent-indigo); margin-bottom: 1rem;">
+                        <p class="quote-text">「戰後初期無部頒課程標準，各校分歧紊亂。臺灣省教育處於1945年首頒調整綱要，規定每週實習12小時，開啟制度化第一步。」</p>
+                        <p class="quote-author">— 施信華 等《當代職業教育與訓練》</p>
+                    </div>
+                    <div style="background: rgba(15, 23, 42, 0.02); border: 1px solid rgba(15,23,42,0.05); padding: 1.25rem; border-radius: 12px; font-size: 1.2rem; line-height: 1.5; color: var(--text-secondary);">
+                        <span class="color-emoji">💡</span> <strong>實習課的比重思維：</strong> 1936年訂頒之時數表原則，加強重視實務操作，規定<strong class="highlight-yellow">農業職校實習不得少於18小時</strong>、<strong class="highlight-yellow">工業職校實習不得少於24小時</strong>，商業職校則為6-8小時，反映不同職業屬性對「動手實作」的初期重視。
+                    </div>
+                </div>
+                <div class="col-half">
+                    <ul class="point-list">
+                        <li><strong>戰後三三學制確立：</strong> 1946年8月起實施高、初級三三學制，將中等教育清晰分流為中學、師範與職業教育三大軌道。</li>
+                        <li><strong>1951年暫行課程標準：</strong> 臺灣省教育廳頒布《暫行各類職業學校課程標準》，改善教材缺失，美國援助的春風開始吹向工職學校。</li>
+                        <li><strong>體育與實作的原始交會：</strong> 早期職校高強度實習時數（每週24小時）對學生的體能與勞動素質有極高要求，體育課程扮演了維持職校生「產業勞動體力基礎」的重要後盾。</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 5: US Model & Unit Trade Program -->
+        <section class="slide" id="slide-5">
+            <div class="slide-header">
+                <span class="chapter-tag">01 / 第一節</span>
+                <h2 class="slide-title">美援引進與「單位行業訓練課程」的黃金歲月</h2>
+                <p class="slide-subtitle">1950-1960 年代，以實務為導向、對準單一特定行業需求的精準培育。</p>
+            </div>
+            <div class="slide-body">
+                <div class="col-half">
+                    <div style="background: rgba(15, 23, 42, 0.02); border: 1px solid rgba(15,23,42,0.06); padding: 1.5rem; border-radius: 16px;">
+                        <h4 style="color: var(--accent-indigo); font-weight: 700; margin-bottom: 0.5rem; font-size: 1.35rem;"><span class="color-emoji">🛠</span>️ 單位行業訓練課程 (Unit Trade Program)</h4>
+                        <p style="font-size: 1.2rem; color: var(--text-secondary); line-height: 1.6;">
+                            - <strong>核心概念：</strong> 指針對某一種特定單位行業（如車床工、鉗工、電機裝配）需要的人力而設計，<strong class="highlight-yellow">傳授可立即就業的技術能力與行業理論</strong>。<br>
+                            - <strong>發展里程碑：</strong> 1955年由8所工職引進推動；1958年台師大辦理大規模「全省工業職業調查」，作為科別設立與技能內涵修訂的客觀科學依據。<br>
+                            - <strong>全面法制：</strong> 教育部於1964學年度頒布《各類職業課程標準》，全面實施單行訓練課程，改善偏重理論、忽略技能的弊病。
+                        </p>
+                    </div>
+                </div>
+                <div class="col-half">
+                    <h3 style="font-size: 1.35rem; font-weight: 700; color: var(--accent-cyan); margin-bottom: 0.5rem;"><span class="color-emoji">🌎</span> 美國模式 vs 德國雙軌制</h3>
+                    <p style="font-size: 1.2rem; color: var(--text-secondary); line-height: 1.5; margin-bottom: 0.5rem;">
+                        世界技職教育有兩大主流，臺灣選擇了深受美國學界影響的「學校本位」模式：
+                    </p>
+                    <ul class="point-list" style="gap: 0.4rem;">
+                        <li><strong>美國模式（學校主體）：</strong> 以技職學校為教學核心，透過學校購置先進設備、聘請業界業師與產學訓專班合作，強化實作，是台灣學制的主要藍本。</li>
+                        <li><strong>德國雙軌制（學徒主體）：</strong> 由企業招收畢業生簽訂契約，在業界學習核心技術，定期送回學校修習國民基本與專業理論課，法制化極強，無學用落差。</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 6: Cluster-Based Curriculum in 1980s -->
+        <section class="slide" id="slide-6">
+            <div class="slide-header">
+                <span class="chapter-tag">01 / 第一節</span>
+                <h2 class="slide-title">產業轉型與「職業群集課程」的彈性變革</h2>
+                <p class="slide-subtitle">1980 年代石油危機後的省思：單一單位行業訓練已無法適應變遷科技。</p>
+            </div>
+            <div class="slide-body">
+                <div class="col-half">
+                    <div class="quote-card" style="border-left-color: var(--accent-purple); margin-bottom: 1rem;">
+                        <p class="quote-text">「群集課程所學，不是某一單位行業所需的單一技能，而是一群工作性質、工作環境相近的職業所共同必需的知識和技能，能適應未來職業變更。」</p>
+                        <p class="quote-author">— 康自立 (2000)</p>
+                    </div>
+                    <div style="background: rgba(168, 85, 247, 0.03); border: 1px solid rgba(168, 85, 247, 0.08); padding: 1.25rem; border-radius: 12px; font-size: 1.15rem; line-height: 1.5; color: var(--text-secondary);">
+                        <span class="color-emoji">💡</span> <strong>先廣泛後專精的哲學：</strong> 1986年《高級職業學校課程標準》首採甲、乙二類雙軌課程：<br>
+                        - <strong class="highlight-yellow">甲類課程（群集）</strong>：工職整併為電機電子、機械、化工、土建、工藝五大群，高一學習寬廣的群共通基礎，高二三再細化分流，培植學生自我適應變遷力。<br>
+                        - <strong class="highlight-yellow">乙類課程（單位行業）</strong>：延續高精專的特定專業技能養成。
+                    </div>
+                </div>
+                <div class="col-half">
+                    <h3 style="font-size: 1.35rem; font-weight: 700; color: var(--accent-purple); margin-bottom: 0.5rem;"><span class="color-emoji">📈</span> 從群集到大健康產業的聯想</h3>
+                    <p style="font-size: 1.2rem; color: var(--text-secondary); line-height: 1.6;">
+                        <strong>體育師資的思維開展：</strong><br>
+                        「群集課程」的概念對健康與體育領域有深刻啟示。我們訓練體育專長生時，不應只將其限縮在單一運動專長（如「棒球選手」），而應採取「體育休閒與大健康群集」的思維，讓學生同時具備體適能指導、運動貼紮、賽事裁判及高齡運動設計等<strong class="highlight-yellow">群集共同知識與技能</strong>，大幅拓寬未來就業藍海。
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 7: Competence-based & 1998 Standards -->
+        <section class="slide" id="slide-7">
+            <div class="slide-header">
+                <span class="chapter-tag">01 / 第一節</span>
+                <h2 class="slide-title">「能力本位教學」與學分制新里程碑</h2>
+                <p class="slide-subtitle">1998 年公布、2000 年正式實施，高職課程全面跨入群集課程時代。</p>
+            </div>
+            <div class="slide-body">
+                <div class="col-half">
+                    <div style="background: rgba(15, 23, 42, 0.02); border: 1px solid rgba(15,23,42,0.06); padding: 1.5rem; border-radius: 16px; height: 100%; display: flex; flex-direction: column; justify-content: center;">
+                        <h4 style="color: var(--accent-indigo); font-weight: 700; margin-bottom: 0.75rem; font-size: 1.35rem;"><span class="color-emoji">🎯</span> 能力本位教學 (Competence-based Instruction)</h4>
+                        <ul class="point-list" style="gap: 0.5rem; font-size: 1.15rem;">
+                            <li><strong>市場職能分析：</strong> 課程制定前，先對產業界進行大數據人才需求調查。</li>
+                            <li><strong>技能細化拆解：</strong> 透過職能分析，精密拆解各崗位人才所需的技能項目、操作工序與知識內涵。</li>
+                            <li><strong>設定清晰標準：</strong> 訂定客觀、可量化的技能考核標準，確保學生必須達成設定的技能水準才給予學分。</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-half">
+                    <h3 style="font-size: 1.35rem; font-weight: 700; color: var(--accent-cyan); margin-bottom: 0.5rem;"><span class="color-emoji">⚙</span>️ 2000年高職新課程標準核心</h3>
+                    <p style="font-size: 1.2rem; color: var(--text-secondary); line-height: 1.6; margin-bottom: 0.5rem;">
+                        為改善老舊學時制及留級缺失，落實適性教育：
+                    </p>
+                    <ul class="point-list" style="gap: 0.4rem;">
+                        <li><strong>七大類15群70科：</strong> 將全台職業教育精緻整編成七大類、15個專業群集、70個細分科別。</li>
+                        <li><strong>全面採行學年學分制：</strong> 給予學生適性彈性的修課空間，尊重個別差異，提供適性教學，奠定高職走向學校本位課程的骨架。</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 8: 2006 Temporary Curriculum to 2010 Revision -->
+        <section class="slide" id="slide-8">
+            <div class="slide-header">
+                <span class="chapter-tag">01 / 第一節</span>
+                <h2 class="slide-title">九年一貫對接與「學校本位課程」的深化</h2>
+                <p class="slide-subtitle">2006 年暫行綱要與 2010 年正式課綱，加入「群核心課程」與多元彈性設計。</p>
+            </div>
+            <div class="slide-body">
+                <table class="psycho-table" style="font-size: 1.25rem;">
+                    <thead>
+                        <tr>
+                            <th>課綱版本</th>
+                            <th>核心特徵與重大變革</th>
+                            <th>課程設計精髓與學校自主權</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td style="color: var(--accent-indigo); font-weight: bold;">2006年實施<br>【群科課程暫行綱要】</td>
+                            <td>配合九年一貫畢業生銜接。正式劃分 <strong class="highlight-yellow">15 大群</strong>，首度導入<strong class="highlight-yellow">「群核心課程」</strong>概念，調整實習科目學分數。</td>
+                            <td>大幅釋放「校訂選修」學分空間，各校得因應在地產業發展與學生多元適性，採<strong class="highlight-yellow">「學校本位課程」</strong>規劃，形塑學校辦學獨特特色。</td>
+                        </tr>
+                        <tr>
+                            <td style="color: var(--accent-purple); font-weight: bold;">2010年實施<br>【群科課程綱要】</td>
+                            <td>延續2005年精神，導入<strong>「多元彈性」</strong>設計以因應群科特性，提高實作技術含量。</td>
+                            <td>學校可視需要，大幅調高專業及實習科目的部定與校訂學分數，以極大化精進學生的現場專業操作技術能力。</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Slide 9: 108 Curriculum Core Literacy -->
+        <section class="slide" id="slide-9">
+            <div class="slide-header">
+                <span class="chapter-tag">01 / 第一節</span>
+                <h2 class="slide-title">十二年國教巨輪與108技高課綱五大教育理念</h2>
+                <p class="slide-subtitle">配合《高級中等教育法》正名為技術型高中，發揚「務實致用」的終極精神。</p>
+            </div>
+            <div class="slide-body">
+                <div class="concept-grid" style="grid-template-columns: repeat(5, 1fr); gap: 0.75rem;">
+                    <div class="concept-card" style="--accent-color: var(--accent-indigo); padding: 1.1rem;">
+                        <h3 class="concept-name" style="font-size: 1.2rem; color: var(--accent-indigo);">1. 學生主體</h3>
+                        <p class="concept-desc" style="font-size: 1.05rem;">尊重學生的天賦與個體差異，在課表與選修上還權於學生，激發其學習主動性。</p>
+                    </div>
+                    <div class="concept-card" style="--accent-color: var(--accent-purple); padding: 1.1rem;">
+                        <h3 class="concept-name" style="font-size: 1.2rem; color: var(--accent-purple);">2. 適性揚才</h3>
+                        <p class="concept-desc" style="font-size: 1.05rem;">透過跨班、跨科的多樣化實習選修，讓不同手腦協調天賦的孩子都能找到自己的亮點舞台。</p>
+                    </div>
+                    <div class="concept-card" style="--accent-color: var(--accent-emerald); padding: 1.1rem;">
+                        <h3 class="concept-name" style="font-size: 1.2rem; color: var(--accent-emerald);">3. 終身學習</h3>
+                        <p class="concept-desc" style="font-size: 1.05rem;">不把高職定位為「技能終點」，著重於系統思考、解決問題的素養，培養適應未來變遷的學習力。</p>
+                    </div>
+                    <div class="concept-card" style="--accent-color: var(--accent-cyan); padding: 1.1rem;">
+                        <h3 class="concept-name" style="font-size: 1.2rem; color: var(--accent-cyan);">4. 務實致用</h3>
+                        <p class="concept-desc" style="font-size: 1.05rem;">技職教育的根基。強調所學即所用，緊密銜接產業最新技術設備，縮短學用落差。</p>
+                    </div>
+                    <div class="concept-card" style="--accent-color: var(--accent-rose); padding: 1.1rem;">
+                        <h3 class="concept-name" style="font-size: 1.2rem; color: var(--accent-rose);">5. 職涯發展</h3>
+                        <p class="concept-desc" style="font-size: 1.05rem;">健全輔導規劃，讓學生在三年中建構清晰的職場生涯輪廓，奠定銜接科大與就業的穩固基礎。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 10: 108 Curriculum Structure -->
+        <section class="slide" id="slide-10">
+            <div class="slide-header">
+                <span class="chapter-tag">01 / 第一節</span>
+                <h2 class="slide-title">技術型高中課程類別與學分分配圖解</h2>
+                <p class="slide-subtitle">108 課綱下，高職生三年的四大類別項目與彈性時間分配架構。</p>
+            </div>
+            <div class="slide-body">
+                <div class="col-half">
+                    <div style="background: rgba(15, 23, 42, 0.02); border: 1px solid rgba(15,23,42,0.06); padding: 1.5rem; border-radius: 16px;">
+                        <h4 style="color: var(--accent-indigo); font-weight: 700; margin-bottom: 0.5rem; font-size: 1.35rem;"><span class="color-emoji">📐</span> 四大類別學分核心解析</h4>
+                        <p style="font-size: 1.2rem; color: var(--text-secondary); line-height: 1.6;">
+                            - <strong>部定必修一般科目 (66-76學分)：</strong> 包含語文、數理、社會、藝術等，奠定基本素養，相較普高的 118 學分大幅精簡，釋放技藝操作空間。<br>
+                            - <strong>部定必修專業與實習 (45-60學分)：</strong> 群共通的專業基本學科與實作，<strong class="highlight-yellow">新增「技能領域」實習課程</strong>，萃取跨科共通性技能。<br>
+                            - <strong>校訂課程 (44-81學分)：</strong> 包含校訂一般、校訂專業與實習。強化與產業鏈結，並規定<strong class="highlight-yellow">「專題實作」2-6學分列為校訂必修</strong>。<br>
+                            - <strong>活動與彈性時間：</strong> 團體活動 (12-18節) 與彈性學習 (6-12節)，提供學生自主學習與體育培訓空間。
+                        </p>
+                    </div>
+                </div>
+                <div class="col-half" style="display: flex; flex-direction: column; justify-content: center;">
+                    <div style="background: rgba(16, 185, 129, 0.03); border: 1px solid rgba(16, 185, 129, 0.1); padding: 1.5rem; border-radius: 16px;">
+                        <h4 style="color: var(--accent-emerald); font-weight: 700; margin-bottom: 0.5rem; font-size: 1.35rem;"><span class="color-emoji">🏟</span>️ 體育班課表編排實務應用</h4>
+                        <p style="font-size: 1.2rem; color: var(--text-secondary); line-height: 1.6;">
+                            <strong>師培生的課表編排思維：</strong><br>
+                            體育班的部定必修一般科目同樣適用 66-76 學分，但專業實習部分可彈性改為「運動防護實習」、「專長術科組訓」。體育教師在規劃課表時，應善用<strong class="highlight-yellow">「彈性學習時間」</strong>，安排選手進行賽後體力恢復、心理諮商輔導或進行進階技戰術大數據分析，將彈性時間價值發揮到極致。
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 11: Electro-electronics Skills Fields (Interactive) -->
+        <section class="slide" id="slide-11">
+            <div class="slide-header">
+                <span class="chapter-tag">01 / 第一節</span>
+                <h2 class="slide-title">部定技能領域發展模式與選修開課思維</h2>
+                <p class="slide-subtitle">依職能分析開發出兩大技能領域模式，並提供 1.2-1.5 倍的選修擴增空間。</p>
+            </div>
+            <div class="slide-body">
+                <div class="holland-container">
+                    <div class="holland-tabs">
+                        <button class="holland-tab active" onclick="selectSkillsMode('mode1')" style="--accent-active: var(--accent-indigo);">
+                            <span class="holland-tab-abbr">M1</span>
+                            <span class="holland-tab-name">技能領域模式一</span>
+                        </button>
+                        <button class="holland-tab" onclick="selectSkillsMode('mode2')" style="--accent-active: var(--accent-emerald);">
+                            <span class="holland-tab-abbr">M2</span>
+                            <span class="holland-tab-name">技能領域模式二</span>
+                        </button>
+                        <button class="holland-tab" onclick="selectSkillsMode('elective')" style="--accent-active: var(--accent-purple);">
+                            <span class="holland-tab-abbr">EV</span>
+                            <span class="holland-tab-name">選修三種開課方式</span>
+                        </button>
+                    </div>
+
+                    <!-- Details Box -->
+                    <div class="holland-content active" id="skills-details-box" style="display: block; border-left: 5px solid var(--accent-indigo);">
+                        <h3 id="skills-title" style="font-size: 1.8rem; font-weight: 700; margin-bottom: 1rem; color: var(--accent-indigo);"><span class="color-emoji">⚙</span>️ 技能領域發展模式一 (適用大群集)</h3>
+                        <p id="skills-desc" style="font-size: 1.35rem; line-height: 1.6; color: var(--text-secondary);">
+                            <strong>運作特徵：</strong>適用於科別屬性與職業相關程度高，且群中各科之間有明確小群集者。如<strong>電機與電子群、機械群、農業群</strong>。<br><br>
+                            <strong>機制解析：</strong>以職能分析為基礎，從職業分類典引導形成群中群之技能組合。以電機與電子群為例，資訊科與電子科共同修習「晶片設計」與「微電腦應用」技能領域，而控制科與電機科共同修習「自動控制」與「電機工程」技能領域，具有高度結構化的專業分流。<br><br>
+                            <strong>體育教學連結：</strong> 體育高職的健康管理群科若採用模式一，可與物理治療、運動防護做強烈對應，學生能精準分流至運動防護技能模組或健康體能評測模組，培植具備專業技術深度之防護助理人才。
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 12: Elective Opening Pathways -->
+        <section class="slide" id="slide-12">
+            <div class="slide-header">
+                <span class="chapter-tag">01 / 第一節</span>
+                <h2 class="slide-title">同科跨班、同群跨科、同校跨群的開課奧祕</h2>
+                <p class="slide-subtitle">深入剖析高職打破科系壁壘、培植專精、多元與跨域整合能力的選修機制。</p>
+            </div>
+            <div class="slide-body">
+                <div class="concept-grid" style="grid-template-columns: repeat(3, 1fr);">
+                    <div class="concept-card" style="--accent-color: var(--accent-indigo);">
+                        <div class="concept-icon"><span class="color-emoji">🎯</span></div>
+                        <h3 class="concept-name">同科跨班 (Intra-Dept)</h3>
+                        <p class="concept-desc"><strong>培植「專精能力」：</strong><br>高三同科別（如電機科）的兩班打散，依據個別性向，一班選修「高級智慧居家控制」，另一班選修「精密電力電子實習」。深耕本科最精湛的獨門技術，對接高難度乙級證照。</p>
+                    </div>
+                    <div class="concept-card" style="--accent-color: var(--accent-purple);">
+                        <div class="concept-icon"><span class="color-emoji">🧩</span></div>
+                        <h3 class="concept-name">同群跨科 (Intra-Cluster)</h3>
+                        <p class="concept-desc"><strong>培植「多元能力」：</strong><br>在同群（如電機電子群）內打破科系界線。電子科與資訊科學生，可自由跨科選購控制科的「自動控制實習」或電機科的「電工機械實習」，養成電機與電子軟硬體通吃的雙棲專才。</p>
+                    </div>
+                    <div class="concept-card" style="--accent-color: var(--accent-emerald);">
+                        <div class="concept-icon"><span class="color-emoji">🌐</span></div>
+                        <h3 class="concept-name">同校跨群 (Cross-Cluster)</h3>
+                        <p class="concept-desc"><strong>培植「跨域整合能力」：</strong><br>徹底打通學校圍牆！機械群科的學生可以跨選商業管理群科的「網路行銷與電子商務實務」，餐飲科學生可以跨選設計群科的「包裝美學與CIS設計」。培育能生產、能行銷、能包裝的頂尖跨界將才。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 13: Capstone Project: From 部定 to 校訂 -->
+        <section class="slide" id="slide-13">
+            <div class="slide-header">
+                <span class="chapter-tag">01 / 第一節</span>
+                <h2 class="slide-title">「專題實作」：從部定必修走向校訂必修的創新</h2>
+                <p class="slide-subtitle">2-6 學分的彈性釋放，並非否定其重要性，而是給予校本課程最大創意空間。</p>
+            </div>
+            <div class="slide-body">
+                <div class="col-half">
+                    <div style="background: rgba(15, 23, 42, 0.02); border: 1px solid rgba(15,23,42,0.06); padding: 1.5rem; border-radius: 16px;">
+                        <h4 style="color: var(--accent-indigo); font-weight: 700; margin-bottom: 0.5rem; font-size: 1.35rem;"><span class="color-emoji">💡</span> 專題實作 (Capstone Project) 變革真諦</h4>
+                        <p style="font-size: 1.2rem; color: var(--text-secondary); line-height: 1.6;">
+                            - <strong>起源：</strong> 2006年暫行綱要列為部定必修，十多年來有效引導學生「動手動腦」、完成實物模型或研究論文，落實務實致用。<br>
+                            - <strong>調整真諦：</strong> 108課綱將其調整為<strong class="highlight-yellow">「校訂必修」</strong>，讓各校能基於「學校本位」思維，更具彈性地結合學校資源、區域產業特色與師生創意需求，發展具備高度差異性與前瞻性的專題課程，避免流於形式。
+                        </p>
+                    </div>
+                </div>
+                <div class="col-half">
+                    <div style="background: rgba(139, 92, 246, 0.04); border: 1px solid rgba(139, 92, 246, 0.15); padding: 1.5rem; border-radius: 16px;">
+                        <h4 style="color: var(--accent-purple); font-weight: 700; margin-bottom: 0.5rem; font-size: 1.35rem;"><span class="color-emoji">🏃</span> 國立體大師培生之專題實作構想</h4>
+                        <p style="font-size: 1.2rem; color: var(--text-secondary); line-height: 1.6;">
+                            <strong>體育班專題實作示例：</strong><br>
+                            未來您在技術高中擔任體育教師時，可帶領體育班選手與資訊科、電機科跨領域合作，開創專題實作：<br>
+                            - <strong>「智慧穿戴裝置與運動表現測評」：</strong> 電子科學生負責單晶片感應開發，體育生負責動作力學測試與常模建立。共同完成極具產學應用價值的實作樣機，充分體現108課綱跨域整合的核心精神！
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 14: Section 2 - Admin Map -->
+        <section class="slide" id="slide-14">
+            <div class="slide-header">
+                <span class="chapter-tag">02 / 第二節</span>
+                <h2 class="slide-title">第二節：臺灣的技術及職業教育行政體系地圖</h2>
+                <p class="slide-subtitle">從行政院最高決策到地方縣市政府教育處的縱向權責與監督脈絡。</p>
+            </div>
+            <div class="slide-body">
+                <div class="col-full" style="display: flex; flex-direction: column; gap: 1rem;">
+                    <div style="background: rgba(15, 23, 42, 0.01); border: 1px solid rgba(15,23,42,0.06); padding: 1.25rem; border-radius: 16px; font-size: 1.25rem; line-height: 1.6; color: var(--text-secondary);">
+                        <span class="color-emoji">🗺</span>️ <strong>全國技職行政權力架構解析：</strong><br>
+                        - <strong>行政院：</strong> 全國最高掌理機構，依法設立由跨部會首長組成之「技職教育審議會」，審議國家技職政策綱領。<br>
+                        - <strong>教育部技術及職業教育司 (技職司)：</strong> 全國最高技職行政機關，掌理技專校院（科大、技術學院、專科）的招生、評鑑、合併與退場。<br>
+                        - <strong>教育部國民及學前教育署 (國教署)：</strong> 負責督導中等教育階段之國立高職（技高）及非直轄市之私立高職業務。<br>
+                        - <strong>直轄市政府教育局：</strong> 專責督導轄內市立與私立高職（市立高工、市立商專等）之職業教育行政。
+                    </div>
+                    <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem;">
+                        <div style="background: rgba(30, 64, 175, 0.05); padding: 1rem; border-radius: 12px; border-top: 4px solid var(--accent-indigo); text-align: center;">
+                            <h5 style="color: var(--accent-indigo); font-weight: 700; margin-bottom: 0.25rem; font-size: 1.15rem;">行政院</h5>
+                            <p style="font-size: 0.95rem; color: var(--text-secondary);">召開技職教育審議會，發布《政策綱領》，指導國家產業育才總體戰略</p>
+                        </div>
+                        <div style="background: rgba(3, 105, 161, 0.05); padding: 1rem; border-radius: 12px; border-top: 4px solid var(--accent-cyan); text-align: center;">
+                            <h5 style="color: var(--accent-cyan); font-weight: 700; margin-bottom: 0.25rem; font-size: 1.15rem;">教育部技職司</h5>
+                            <p style="font-size: 0.95rem; color: var(--text-secondary);">掌理科技大學、技術學院、專科學校總量管制、補助與評鑑</p>
+                        </div>
+                        <div style="background: rgba(16, 185, 129, 0.05); padding: 1rem; border-radius: 12px; border-top: 4px solid var(--accent-emerald); text-align: center;">
+                            <h5 style="color: var(--accent-emerald); font-weight: 700; margin-bottom: 0.25rem; font-size: 1.15rem;">教育部國教署</h5>
+                            <p style="font-size: 0.95rem; color: var(--text-secondary);">督導國立高職及非直轄市私立高職，管轄範圍含國中技藝教育</p>
+                        </div>
+                        <div style="background: rgba(109, 40, 217, 0.05); padding: 1rem; border-radius: 12px; border-top: 4px solid var(--accent-purple); text-align: center;">
+                            <h5 style="color: var(--accent-purple); font-weight: 700; margin-bottom: 0.25rem; font-size: 1.15rem;">直轄市教育局</h5>
+                            <p style="font-size: 0.95rem; color: var(--text-secondary);">督導轄內市立與私立高職。新北市教育局設有專門「技職教育科」</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 15: MOE Dept of Tech & Vocational Ed -->
+        <section class="slide" id="slide-15">
+            <div class="slide-header">
+                <span class="chapter-tag">02 / 第二節</span>
+                <h2 class="slide-title">最高技職主管機關：教育部技職司的四大核心科室</h2>
+                <p class="slide-subtitle">置司長1人、副司長1人，下設四科，主掌全國高等技職教育的命脈。</p>
+            </div>
+            <div class="slide-body">
+                <div class="concept-grid" style="grid-template-columns: repeat(4, 1fr); gap: 1rem;">
+                    <div class="concept-card" style="--accent-color: var(--accent-indigo); padding: 1.25rem;">
+                        <h3 class="concept-name" style="font-size: 1.25rem; color: var(--accent-indigo);">一、綜合企劃科</h3>
+                        <p class="concept-desc" style="font-size: 1.1rem;">
+                            - 技專校院招生與總量管制<br>
+                            - 產學攜手合作計畫審核<br>
+                            - P-TECH與技優領航計畫<br>
+                            - 課程與課綱政策分組<br>
+                            - 技職之光與技職審議會
+                        </p>
+                    </div>
+                    <div class="concept-card" style="--accent-color: var(--accent-rose); padding: 1.25rem;">
+                        <h3 class="concept-name" style="font-size: 1.25rem; color: var(--accent-rose);">二、學校經營科</h3>
+                        <p class="concept-desc" style="font-size: 1.1rem;">
+                            - 大專校院轉型及<strong class="highlight-yellow">退場方案規劃</strong><br>
+                            - 私校獎補助及校務行政管理<br>
+                            - 董事會運營監督與管理<br>
+                            - 技專校院合併改名審核<br>
+                            - 優化實作環境硬體計畫
+                        </p>
+                    </div>
+                    <div class="concept-card" style="--accent-color: var(--accent-emerald); padding: 1.25rem;">
+                        <h3 class="concept-name" style="font-size: 1.25rem; color: var(--accent-emerald);">三、產學合作發展科</h3>
+                        <p class="concept-desc" style="font-size: 1.1rem;">
+                            - 促進大專產學連結與合作<br>
+                            - <strong class="highlight-yellow">高等教育深耕計畫</strong>審核<br>
+                            - 大學社會責任實踐 (USR)<br>
+                            - 學生校外實習權益保障<br>
+                            - 類產業實習場域建置輔導
+                        </p>
+                    </div>
+                    <div class="concept-card" style="--accent-color: var(--accent-purple); padding: 1.25rem;">
+                        <h3 class="concept-name" style="font-size: 1.25rem; color: var(--accent-purple);">四、教學品質及發展科</h3>
+                        <p class="concept-desc" style="font-size: 1.1rem;">
+                            - 技專校院校務與系科評鑑<br>
+                            - 弱勢學生助學措施督導<br>
+                            - 提升技專校院國際化發展<br>
+                            - 跨國合作學位學程審查<br>
+                            - 教學實踐研究計畫補助
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 16: MOE K-12 Education Administration -->
+        <section class="slide" id="slide-16">
+            <div class="slide-header">
+                <span class="chapter-tag">02 / 第二節</span>
+                <h2 class="slide-title">中等學校之行政大腦：教育部國教署的職能解析</h2>
+                <p class="slide-subtitle">2013 年配合政府組改成立，專責高級中等以下學校政策之執行與督導。</p>
+            </div>
+            <div class="slide-body">
+                <div class="col-half">
+                    <div style="background: rgba(15, 23, 42, 0.02); border: 1px solid rgba(15,23,42,0.06); padding: 1.5rem; border-radius: 16px;">
+                        <h4 style="color: var(--accent-indigo); font-weight: 700; margin-bottom: 0.5rem; font-size: 1.35rem;"><span class="color-emoji">🏢</span> 國教署的歷史與組織架構</h4>
+                        <p style="font-size: 1.2rem; color: var(--text-secondary); line-height: 1.6;">
+                            - <strong>歷史由來：</strong> 前身為著名的「臺灣省政府教育廳」，後改為教育部中部辦公室。2013年整併中教司、國教司與特教小組等單位，升格為三級機關「教育部國民及學前教育署」。<br>
+                            - <strong>組織規模：</strong> 設署長1人、副署長2人。下設高級中等教育組、國中小教育組、學前教育組、原民特教組、學務校安組。<br>
+                            - <strong>技職專責：</strong> 有關執行中等職業教育政策、督導國立高職與私立高職的業務，由<strong class="highlight-yellow">「高級中等教育組」</strong>全權主政負責。
+                        </p>
+                    </div>
+                </div>
+                <div class="col-half" style="display: flex; flex-direction: column; justify-content: center;">
+                    <div style="background: rgba(16, 185, 129, 0.03); border: 1px solid rgba(16, 185, 129, 0.1); padding: 1.5rem; border-radius: 16px;">
+                        <h4 style="color: var(--accent-emerald); font-weight: 700; margin-bottom: 0.5rem; font-size: 1.35rem;"><span class="color-emoji">🌱</span> 國教署與體育生的切身連結</h4>
+                        <p style="font-size: 1.25rem; color: var(--text-secondary); line-height: 1.6;">
+                            中等學校體育班的法源、參賽經費與專任運動教練的薪資員額核撥，大部分皆經由國教署高級中等教育組以及學務校安組來執行。未來體育教師要爭取體育班特招名額，或是申辦「國中技藝教育學程」體育休閒職類，國教署皆是最終的政策主導與經費核定單位。
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 17: Local Govs & Administrative Division -->
+        <section class="slide" id="slide-17">
+            <div class="slide-header">
+                <span class="chapter-tag">02 / 第二節</span>
+                <h2 class="slide-title">直轄市教育局與縣市政府教育處的行政權責</h2>
+                <p class="slide-subtitle">認識地方分權下的主管機關，以及直轄市升格後的改隸移撥歷程。</p>
+            </div>
+            <div class="slide-body">
+                <div class="col-half">
+                    <div style="background: rgba(15, 23, 42, 0.02); border: 1px solid rgba(15,23,42,0.06); padding: 1.5rem; border-radius: 16px; margin-bottom: 1rem;">
+                        <h4 style="color: var(--accent-indigo); font-weight: 700; margin-bottom: 0.5rem; font-size: 1.35rem;"><span class="color-emoji">🏙</span>️ 六都改隸移撥與專責科室</h4>
+                        <p style="font-size: 1.2rem; color: var(--text-secondary); line-height: 1.5;">
+                            - <strong>改隸移撥：</strong> 在原省轄市升格直轄市後，新北市(2012)、台中市(2017)、桃園市(2018)境內之國立高中職改隸市政府，業務移撥市政府管轄。台南市與高雄市則因部分經費考量尚未完全改隸。<br>
+                            - <strong>新北市的先行示範：</strong> <strong class="highlight-yellow">新北市政府教育局特別成立專責「技職教育科」</strong>，為全國地方政府唯一專門針對中等技職教育設立的科室，成效卓著。其他直轄市則散見於中等教育科或高中職教育科。
+                        </p>
+                    </div>
+                </div>
+                <div class="col-half">
+                    <div style="background: rgba(168, 85, 247, 0.03); border: 1px solid rgba(168, 85, 247, 0.08); padding: 1.5rem; border-radius: 16px;">
+                        <h4 style="color: var(--accent-purple); font-weight: 700; margin-bottom: 0.5rem; font-size: 1.35rem;"><span class="color-emoji">🗺</span>️ 縣市政府教育處的功能組</h4>
+                        <p style="font-size: 1.2rem; color: var(--text-secondary); line-height: 1.5;">
+                            - <strong>非直轄市行政：</strong> 縣（市）政府教育處（例如彰化縣、屏東縣教育處）負責轄內縣（市）立高級中等學校之職業教育及國民中學之技藝教育業務。<br>
+                            - <strong>台南市功能分組：</strong> 台南市政府教育局採取不分科室、以「功能分組」的方式於<strong class="highlight-yellow">「課程發展科」</strong>統籌辦理中等技職業務，展現不同的地方行政創意。
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 18: Legal Source of Vocational Schools -->
+        <section class="slide" id="slide-18">
+            <div class="slide-header">
+                <span class="chapter-tag">02 / 第二節</span>
+                <h2 class="slide-title">技術型高中的設立法源與核定層級</h2>
+                <p class="slide-subtitle">依據《高級中等教育法》第4條，徹底透視公私立學校的核定主管機關。</p>
+            </div>
+            <div class="slide-body">
+                <div class="col-half">
+                    <div style="background: rgba(15, 23, 42, 0.02); border: 1px solid rgba(15,23,42,0.06); padding: 1.5rem; border-radius: 16px; height: 100%; display: flex; flex-direction: column; justify-content: center;">
+                        <h4 style="color: var(--accent-indigo); font-weight: 700; margin-bottom: 0.5rem; font-size: 1.35rem;"><span class="color-emoji">⚖</span>️ 高級中等學校組織設置及員額編制標準</h4>
+                        <p style="font-size: 1.2rem; color: var(--text-secondary); line-height: 1.6;">
+                            學校設立與行政編制的法源基礎主要為《高級中等教育法》，以及依據該法第24條第1項授權訂定之《高級中等學校組織設置及員額編制標準》。<br><br>
+                            該標準嚴格規範了一級處室的設立門檻（如教務處、學務處、總務處及技高專門必設之<strong>實習處</strong>），以及各處室二級組別的編制員額與教師兼任行政的節數優待。
+                        </p>
+                    </div>
+                </div>
+                <div class="col-half">
+                    <h3 style="font-size: 1.35rem; font-weight: 700; color: var(--accent-cyan); margin-bottom: 0.5rem;"><span class="color-emoji">🏫</span> 學校設立、變更與停辦核定層級</h3>
+                    <table class="psycho-table" style="font-size: 1.15rem; margin: 0.5rem 0;">
+                        <thead>
+                            <tr>
+                                <th>學校類型</th>
+                                <th>核定權責主管機關</th>
+                                <th>上報備查層級</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td style="font-weight: bold;">國立技術高中</td>
+                                <td style="color: var(--accent-rose);">教育部 (中央主管機關)</td>
+                                <td>直接核定</td>
+                            </tr>
+                            <tr>
+                                <td style="font-weight: bold;">直轄市立技術高中</td>
+                                <td>直轄市主管機關 (如新北市教育局)</td>
+                                <td>報教育部備查</td>
+                            </tr>
+                            <tr>
+                                <td style="font-weight: bold;">縣（市）立技術高中</td>
+                                <td>縣（市）主管機關 (如新竹縣教育處)</td>
+                                <td>報教育部備查</td>
+                            </tr>
+                            <tr>
+                                <td style="font-weight: bold;">私立技術高中</td>
+                                <td>直轄市教育局 (直轄市境內) / 教育部 (縣市境內)</td>
+                                <td>報教育部備查</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 19: Principal Selection & Term -->
+        <section class="slide" id="slide-19">
+            <div class="slide-header">
+                <span class="chapter-tag">02 / 第二節</span>
+                <h2 class="slide-title">技術高中校長的任用、遴選與考評機制</h2>
+                <p class="slide-subtitle">校長置一人，專任，綜理校務。公立校長每任四年，連任以一次為限。</p>
+            </div>
+            <div class="slide-body">
+                <div class="concept-grid" style="grid-template-columns: repeat(3, 1fr);">
+                    <div class="concept-card" style="--accent-color: var(--accent-indigo);">
+                        <div class="concept-icon"><span class="color-emoji">👔</span></div>
+                        <h3 class="concept-name">多元的遴選聘任管道</h3>
+                        <p class="concept-desc"><strong>遴聘主管劃分：</strong><br>- 國立校長由教育部國教署遴聘。<br>- 市立校長由直轄市教育局遴聘。<br>- 私立校長由學校財團法人董事會遴選，報請主管機關核准聘任。<br>- 師培大學附屬學校（如桃園農工改隸北科大附屬）則由大學組織遴選會遴選聘兼。</p>
+                    </div>
+                    <div class="concept-card" style="--accent-color: var(--accent-purple);">
+                        <div class="concept-icon">⏳</div>
+                        <h3 class="concept-name">任期年限與連任限制</h3>
+                        <p class="concept-desc"><strong>四年一任的規範：</strong><br>公立學校校長一任四年。在同一個學校<strong class="highlight-yellow">得連任一次</strong>（最長共八年）。<br>參與遴選之現職校長，必須接受嚴格的辦學績效考評。第一任任期未屆滿，或連任任期未達二分之一者，不得參加他校之校長遴選。</p>
+                    </div>
+                    <div class="concept-card" style="--accent-color: var(--accent-emerald);">
+                        <div class="concept-icon"><span class="color-emoji">🏟</span>️</div>
+                        <h3 class="concept-name">大學附設中學特色</h3>
+                        <p class="concept-desc"><strong>科大合併的代表校：</strong><br>如國立臺北科技大學附屬桃園農工高級中等學校（北科附工）、國立臺灣海洋大學附屬基隆海事。其校長遴選融入大學學術與產業資源，能有效暢通中等技高與高等技專的垂直整合管道。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 20: 1st Tier Offices & Sports Support (Interactive) -->
+        <section class="slide" id="slide-20">
+            <div class="slide-header">
+                <span class="chapter-tag">02 / 第二節</span>
+                <h2 class="slide-title">技術型高中一級行政處室與體育班教學支援</h2>
+                <p class="slide-subtitle">認識學校一級行政機關。點選不同處室，透視其如何支援體育教學與教練行政。</p>
+            </div>
+            <div class="slide-body">
+                <div class="holland-container">
+                    <div class="holland-tabs">
+                        <button class="holland-tab active" onclick="selectOffice('academic')" style="--accent-active: var(--accent-indigo);">
+                            <span class="holland-tab-abbr">學</span>
+                            <span class="holland-tab-name">教務處</span>
+                        </button>
+                        <button class="holland-tab" onclick="selectOffice('student')" style="--accent-active: var(--accent-rose);">
+                            <span class="holland-tab-abbr">務</span>
+                            <span class="holland-tab-name">學生事務處</span>
+                        </button>
+                        <button class="holland-tab" onclick="selectOffice('general')" style="--accent-active: var(--accent-amber);">
+                            <span class="holland-tab-abbr">總</span>
+                            <span class="holland-tab-name">總務處</span>
+                        </button>
+                        <button class="holland-tab" onclick="selectOffice('practice')" style="--accent-active: var(--accent-emerald);">
+                            <span class="holland-tab-abbr">實</span>
+                            <span class="holland-tab-name">實習處(必設)</span>
+                        </button>
+                        <button class="holland-tab" onclick="selectOffice('guidance')" style="--accent-active: var(--accent-purple);">
+                            <span class="holland-tab-abbr">輔</span>
+                            <span class="holland-tab-name">輔導/圖書</span>
+                        </button>
+                    </div>
+
+                    <!-- Details Box -->
+                    <div class="holland-content active" id="office-details-box" style="display: block; border-left: 5px solid var(--accent-indigo);">
+                        <h3 id="office-title" style="font-size: 1.8rem; font-weight: 700; margin-bottom: 1rem; color: var(--accent-indigo);"><span class="color-emoji">📖</span> 教務處 (Office of Academic Affairs)</h3>
+                        <p id="office-desc" style="font-size: 1.35rem; line-height: 1.6; color: var(--text-secondary);">
+                            <strong>核心職掌：</strong> 負責課程編排、註冊招生、教學設備及實驗研究。設有教學、註冊、設備、課務等組。<br><br>
+                            <strong>師資培育與體育班對接：</strong><br>
+                            1. <strong>學分抵免與補課機制：</strong> 體育班選手學生經常需要出外參加全國賽（如全中運），教務處必須依據教育部規定，協助安排公假期間之課業輔導與彈性學習補課計畫。<br>
+                            2. <strong>體育特色選修：</strong> 協助體育教師於「校訂選修課程」中增設「運動貼紮實務」或「戶外探索」，教務處給予課表彈性與開課名額審核支援。<br>
+                            3. <strong>跨群科開課：</strong> 統籌同群跨科或同校跨群之體育選修課，讓一般群科學生也能選修體適能指導課。
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 21: 2nd Tier Offices Structure -->
+        <section class="slide" id="slide-21">
+            <div class="slide-header">
+                <span class="chapter-tag">02 / 第二節</span>
+                <h2 class="slide-title">技術型高中二級處室與專責組別分掌</h2>
+                <p class="slide-subtitle">依據編制標準設置之二級單位，包含體育組與技能檢定組之精細分工。</p>
+            </div>
+            <div class="slide-body">
+                <div class="col-half">
+                    <div style="background: rgba(15, 23, 42, 0.02); border: 1px solid rgba(15,23,42,0.06); padding: 1.5rem; border-radius: 16px; margin-bottom: 1rem;">
+                        <h4 style="color: var(--accent-indigo); font-weight: 700; margin-bottom: 0.5rem; font-size: 1.35rem;"><span class="color-emoji">🛠</span>️ 實習處二級編制 (實習/就輔/檢定)</h4>
+                        <p style="font-size: 1.2rem; color: var(--text-secondary); line-height: 1.5;">
+                            - <strong>實習組：</strong> 統籌各群科實習工場材料採購、安全衛生管理。<br>
+                            - <strong>就業輔導組：</strong> 管理產學合作計畫專班對接，進行學生畢業後就業意願調查與就業媒合。<br>
+                            - <strong>技能檢定組：</strong> 申辦國家丙、乙級技術士檢定術科考場，輔導在校生取得技術證照。
+                        </p>
+                    </div>
+                </div>
+                <div class="col-half">
+                    <div style="background: rgba(220, 38, 38, 0.03); border: 1px solid rgba(220, 38, 38, 0.08); padding: 1.5rem; border-radius: 16px;">
+                        <h4 style="color: var(--accent-rose); font-weight: 700; margin-bottom: 0.5rem; font-size: 1.35rem;"><span class="color-emoji">🏃</span> 學務處體育組的運作命脈</h4>
+                        <p style="font-size: 1.2rem; color: var(--text-secondary); line-height: 1.5;">
+                            - <strong>行政職掌：</strong> 規劃全校體育課程進度、編組各項體育代表隊、舉辦全校運動會及體育競賽。管理全校運動器材與場館借用。<br>
+                            - <strong>師培實務：</strong> 體育組長通常由優秀體育教師兼任。在行政上需與教務處設備組（採購體育耗材）、總務處庶務組（體育館水電維護）緊密溝通。掌握學務處體育組行政節奏，是體育教師在校生存的最核心基本功！
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 22: Taichung Industrial High School Case Study -->
+        <section class="slide" id="slide-22">
+            <div class="slide-header">
+                <span class="chapter-tag">02 / 第二節</span>
+                <h2 class="slide-title">技術高中組織系統解析：以臺中高工為例</h2>
+                <p class="slide-subtitle">全國著名工業巨擘的精實行政組織，呈現極具規模的技職後勤網路。</p>
+            </div>
+            <div class="slide-body">
+                <div class="col-full" style="display: flex; flex-direction: column; gap: 1rem;">
+                    <div style="background: rgba(15, 23, 42, 0.01); border: 1px solid rgba(15,23,42,0.06); padding: 1.25rem; border-radius: 16px; font-size: 1.25rem; line-height: 1.6; color: var(--text-secondary);">
+                        <span class="color-emoji">🏫</span> <strong>臺中高工 (TCIVS) 組織編制特徵：</strong><br>
+                        - <strong>龐大的一級行政大腦：</strong> 置校長1人、秘書1人。設教務處、學務處、總務處、實習處、輔導室、圖書館、主計室、人事室、進修部。並特別設有獨立的<strong class="highlight-yellow">「研究發展處」</strong>與<strong class="highlight-yellow">「技術教學中心」</strong>，專責前瞻科技研發與區域設備共享。<br>
+                        - <strong>繁茂的教學研究會：</strong> 包含國英數理社藝六大一般學科教學研究會，以及機械、板金、汽車、製圖、電機、電子、控制、冷凍空調、資訊、土木、建築、化工、圖文傳播、綜合職能等高達 14 個專業科教學研究會！
+                    </div>
+                    <div style="background: rgba(3, 105, 161, 0.02); border: 1px dashed rgba(3, 105, 161, 0.15); padding: 1rem; border-radius: 12px; font-size: 1.15rem; line-height: 1.5; color: var(--text-secondary); text-align: center;">
+                        <span class="color-emoji">💡</span> <strong>體育在大型技高的定位：</strong> 臺中高工全校學生數高達數千人，體育組在學務處下管轄龐大的體育師資與多個體育代表隊（如田徑、排球、足球）。如此繁雜的代表隊與場地調配，必須仰賴高水準的行政規劃與總務後勤默契，方能確保教學與訓練之安全！
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 23: Subject Research Association -->
+        <section class="slide" id="slide-23">
+            <div class="slide-header">
+                <span class="chapter-tag">02 / 第二節</span>
+                <h2 class="slide-title">「科教學研究會」在技高課程發展的定位</h2>
+                <p class="slide-subtitle">推動學校本位課程、精進教師專業素養與實作評量開發的基層靈魂。</p>
+            </div>
+            <div class="slide-body">
+                <div class="col-half">
+                    <div style="background: rgba(15, 23, 42, 0.02); border: 1px solid rgba(15,23,42,0.06); padding: 1.5rem; border-radius: 16px;">
+                        <h4 style="color: var(--accent-indigo); font-weight: 700; margin-bottom: 0.5rem; font-size: 1.35rem;"><span class="color-emoji">🗣</span>️ 科教學研究會之核心任務</h4>
+                        <p style="font-size: 1.2rem; color: var(--text-secondary); line-height: 1.6;">
+                            - <strong>專業共備：</strong> 研討該學科領域之教學計畫、共同備課、編選補充教材與訂定作業規範。<br>
+                            - <strong>選修課程提案：</strong> 依據學校本位發展方針，規劃「跨科」、「跨群」之特色實習選修課程，送交學校課程發展委員會審查。<br>
+                            - <strong>專業設備更新評估：</strong> 提出實習工場機具汰換清單、申辦優化實作環境硬體預算，是第一線最懂設備需求的行政發動機。
+                        </p>
+                    </div>
+                </div>
+                <div class="col-half">
+                    <div style="background: rgba(16, 185, 129, 0.04); border: 1px solid rgba(16, 185, 129, 0.15); padding: 1.5rem; border-radius: 16px;">
+                        <h4 style="color: var(--accent-emerald); font-weight: 700; margin-bottom: 0.5rem; font-size: 1.35rem;"><span class="color-emoji">🏋</span>️ 體育學科教學研究會的精進實踐</h4>
+                        <p style="font-size: 1.25rem; color: var(--text-secondary); line-height: 1.6;">
+                            <strong>體育教師的專業社群發揮：</strong><br>
+                            體育教師群組成的「健體學科教學研究會」絕非虛設！應善用此機制，推動<strong class="highlight-yellow">「體育專題實作與運動傷害防護」</strong>之新教材共備；或針對一般群科學生設計「辦公室伸展與科技體適能」特色課程，並在此研究會中定期審查代表隊組訓之安全控管指標，確保體育班行政與教學並重。
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 24: School Board Meeting Governance -->
+        <section class="slide" id="slide-24">
+            <div class="slide-header">
+                <span class="chapter-tag">02 / 第二節</span>
+                <h2 class="slide-title">校務會議之組成、民主審議與性平規範</h2>
+                <p class="slide-subtitle">依據《高級中等教育法》第25條，審議校務發展等重大事項之最高民主殿堂。</p>
+            </div>
+            <div class="slide-body">
+                <div class="col-half">
+                    <div style="background: rgba(15, 23, 42, 0.02); border: 1px solid rgba(15,23,42,0.06); padding: 1.5rem; border-radius: 16px; height: 100%; display: flex; flex-direction: column; justify-content: center;">
+                        <h4 style="color: var(--accent-indigo); font-weight: 700; margin-bottom: 0.5rem; font-size: 1.35rem;"><span class="color-emoji">🏛</span>️ 校務會議審議的四大重大事項</h4>
+                        <ul class="point-list" style="gap: 0.5rem; font-size: 1.15rem;">
+                            <li><strong>發展與空間：</strong> 校務發展計畫、校園空間配置、新建運動場館等重大規劃。</li>
+                            <li><strong>章則與規範：</strong> 依法令或職權訂定之各種重要校規、學生獎懲及教職員考核辦法。</li>
+                            <li><strong>行政與處室：</strong> 教務、學務、總務等處室之年度重大校內推動項目。</li>
+                            <li><strong>其他法定事項：</strong> 經校長提請或代表聯署提案之重大待審議案。</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-half">
+                    <h3 style="font-size: 1.35rem; font-weight: 700; color: var(--accent-cyan); margin-bottom: 0.5rem;"><span class="color-emoji">⚖</span>️ 民主組成與法定性平比率</h3>
+                    <p style="font-size: 1.25rem; color: var(--text-secondary); line-height: 1.6; margin-bottom: 0.5rem;">
+                        校務會議由校長召集並主持，每學期至少開會一次。其民主組成成員具備嚴格的性平與學生代表法律門檻：
+                    </p>
+                    <ul class="point-list" style="gap: 0.3rem;">
+                        <li><strong>多元民主代表：</strong> 成員包含校長、一級單位主管、全體專任教師或教師代表、職員代表、家長會代表及學生代表。</li>
+                        <li><strong>三分之一性平底線：</strong> 會議成員中，<strong class="highlight-yellow">任一性別成員人數不得少於成員總數三分之一</strong>，以保障性別多元發聲。</li>
+                        <li><strong>學生代表權益：</strong> 經選舉產生之<strong class="highlight-yellow">學生代表人數，不得少於成員總數百分之八 (8%)</strong>，落實學生校園主體性。</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 25: Section 2 Summary -->
+        <section class="slide" id="slide-25">
+            <div class="slide-header">
+                <span class="chapter-tag">第二節小結</span>
+                <h2 class="slide-title">第二節小結：健全行政法治，護航技職起飛</h2>
+                <p class="slide-subtitle">行政組織與民主決策的法治化，是落實課綱創新的堅實骨架。</p>
+            </div>
+            <div class="slide-body">
+                <table class="psycho-table" style="font-size: 1.25rem;">
+                    <thead>
+                        <tr>
+                            <th>行政維度</th>
+                            <th>國家行政體系與高職法治架構</th>
+                            <th>體育班與師資培育之行政實踐</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td style="color: var(--accent-indigo); font-weight: bold;">一、縱向行政體系</td>
+                            <td>行政院（發布政策綱領）<span class="color-emoji">➔</span> 教育部技職司（管轄高等技專）<span class="color-emoji">➔</span> 國教署（管轄國立與私立高職）<span class="color-emoji">➔</span> 地方教育局處（市立高職與國中技藝教育）。</td>
+                            <td>體育教師應積極對接國教署與地方教育局的體育班發展專案，合法爭取參賽交通補助與教練鐘點費核銷。</td>
+                        </tr>
+                        <tr>
+                            <td style="color: var(--accent-emerald); font-weight: bold;">二、學校一級組織</td>
+                            <td>《員額編制標準》規範：教務、學務、總務、輔導、圖書，以及技術型高中專門必設之<strong class="highlight-yellow">「實習處」</strong>，支援技能檢定與產學對接。</td>
+                            <td>體育組隸屬學務處，教師應與實習處就輔組密切合作，為運動員選手學生爭取與運動休閒產業產學實習的優質渠道。</td>
+                        </tr>
+                        <tr>
+                            <td style="color: var(--accent-purple); font-weight: bold;">三、基層與民主治理</td>
+                            <td>「科教學研究會」推動校本共備與課程設計；「校務會議」作為最高民主審議殿堂，落實 1/3 性平底線與 8% 學生代表權益。</td>
+                            <td>體育教師應於健體研究會中主動開發 108 素養教材；並在校務會議中，運用民主機制為學生代表及運動代表隊爭取優良體育設施設備。</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Slide 26: Section 3 - Higher Tech Ed Evolution -->
+        <section class="slide" id="slide-26">
+            <div class="slide-header">
+                <span class="chapter-tag">03 / 第三節</span>
+                <h2 class="slide-title">第三節：臺灣高等技專校院之發展與改制演進</h2>
+                <p class="slide-subtitle">專科學校、技術學院到科技大學，技職教育高等學府的崛起與繁茂。</p>
+            </div>
+            <div class="slide-body">
+                <div class="col-half">
+                    <div style="background: rgba(15, 23, 42, 0.02); border: 1px solid rgba(15,23,42,0.06); padding: 1.5rem; border-radius: 16px; margin-bottom: 1rem;">
+                        <h4 style="color: var(--accent-indigo); font-weight: 700; margin-bottom: 0.5rem; font-size: 1.35rem;"><span class="color-emoji">🏫</span> 技專高等教育之發展歷程</h4>
+                        <p style="font-size: 1.2rem; color: var(--text-secondary); line-height: 1.5;">
+                            - <strong>專科起飛期 (1964起)：</strong> 為配合工業化基層技術人力，政府大量核准私立專科學校設置，至1998年達到最高峰共計 <strong class="highlight-yellow">53 所</strong>。<br>
+                            - <strong>第一所技術學院：</strong> 1974年成立的「國立臺灣工業技術學院」（今台科大），為臺灣第一所獨立的技術教育最高學術殿堂。<br>
+                            - <strong>第二條國道政策：</strong> 起源於 1994 年「四一○教改遊行」廣設大學訴求，前教育部長吳京於任內正式提出<strong class="highlight-yellow">「開闢技職教育的第二條國道」</strong>，開啟大量專科學校升格改制獨立學院與科技大學的改制黃金擴張期。
+                        </p>
+                    </div>
+                </div>
+                <div class="col-half">
+                    <div style="background: rgba(168, 85, 247, 0.03); border: 1px solid rgba(168, 85, 247, 0.08); padding: 1.5rem; border-radius: 16px; height: 100%; display: flex; flex-direction: column; justify-content: center;">
+                        <h4 style="color: var(--accent-purple); font-weight: 700; margin-bottom: 0.5rem; font-size: 1.35rem;"><span class="color-emoji">🎓</span> 科技大學擴充的兩大波段</h4>
+                        <p style="font-size: 1.2rem; color: var(--text-secondary); line-height: 1.5;">
+                            - <strong>第一波擴充 (1996-2007)：</strong> 大量專科學校改制技術學院，獨立學院數在 2002 年達到 56 所高峰，科技校院總數在 2006 年達到歷史最高峰共計 <strong class="highlight-yellow">93 所</strong>。<br>
+                            - <strong>第二波轉型 (2008-2017)：</strong> 許多技術學院紛紛改名為「科技大學」，使科大數量急遽攀升，由 2008 年的 38 所成長至 2017 年最高峰的 <strong class="highlight-yellow">63 所</strong>，成為高等技職的最主力學制。
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 27: Statistical Trend of Tech Institutions -->
+        <section class="slide" id="slide-27">
+            <div class="slide-header">
+                <span class="chapter-tag">03 / 第三節</span>
+                <h2 class="slide-title">歷年臺灣各類技專校院總數消長趨勢</h2>
+                <p class="slide-subtitle">專科學校遽降、技術學院轉型、科技大學大幅擴張的消長圖解分析。</p>
+            </div>
+            <div class="slide-body">
+                <div class="col-full" style="display: flex; flex-direction: column; justify-content: center;">
+                    <div style="background: rgba(15, 23, 42, 0.02); border: 1px solid rgba(15,23,42,0.06); padding: 1.5rem; border-radius: 16px;">
+                        <h4 style="color: var(--accent-indigo); font-weight: 700; margin-bottom: 0.5rem; font-size: 1.35rem;"><span class="color-emoji">📊</span> 技專學制消長的結構性啟示</h4>
+                        <p style="font-size: 1.25rem; color: var(--text-secondary); line-height: 1.6;">
+                            - <strong>專科學校的萎縮：</strong> 1996年後，為因應高學歷化與升格浪潮，絕大多數績優專科（如五專、三專）改制為技術學院，導致專科校數陡降，許多傳統精實的五專技術教育在此歷程中逐漸萎縮消失。<br>
+                            - <strong>技術學院的過渡定位：</strong> 技術學院在 2002 年達到 56 所的高峰，但隨後在「科技大學升格潮」中，紛紛改名升格為科技大學，導致技術學院校數急降。<br>
+                            - <strong>科技大學的黃金高峰：</strong> 2017年科大高達 63 所。然而，此改制擴增也造成高等教育資源嚴重稀釋，在少子化巨浪席捲而來時，揭開了前所未有的學校招生與退場風暴。
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 28: Demographic Crisis & Closures (RED Background Updates) -->
+        <section class="slide" id="slide-28">
+            <div class="slide-header">
+                <span class="chapter-tag">03 / 第三節</span>
+                <h2 class="slide-title">少子化生源斷崖與大專院校退場最新動態</h2>
+                <p class="slide-subtitle">教育部依據退場條例執行專輔與停辦。本頁數據為 112/113/114 學年度最新資料更新。</p>
+            </div>
+            <div class="slide-body">
+                <div class="col-full" style="display: flex; flex-direction: column; gap: 0.75rem;">
+                    <div style="background: rgba(239, 68, 68, 0.03); border: 1px dashed rgba(239, 68, 68, 0.25); padding: 1.25rem; border-radius: 16px; font-size: 1.25rem; line-height: 1.6; color: var(--text-secondary);">
+                        <span class="color-emoji">🚨</span> <strong>臺灣大專校院退場與整併最新動態 (112-114學年度網頁最新資料補充)：</strong><br>
+                        教科書數據止於 109 學年度。面對嚴峻的生源危機，近年多所知名技專校院因財務惡化被教育部勒令退場，或走向公私整併：<br>
+                        - <strong class="highlight-yellow">112學年度停辦退場學校</strong>：<strong class="highlight-red-bg">中州科技大學</strong> (2023.7.31)、<strong class="highlight-red-bg">臺灣首府大學</strong> (2023.7.31)、<strong class="highlight-red-bg">和春技術學院</strong> (2023.5.10) 正式停辦。<br>
+                        - <strong class="highlight-yellow">113學年度停辦退場學校</strong>：<strong class="highlight-red-bg">大同技術學院</strong>、<strong class="highlight-red-bg">東方設計大學</strong>、<strong class="highlight-red-bg">環球科技大學</strong>、<strong class="highlight-red-bg">明道大學</strong> 於 2024 年 7 月 31 日同日正式停辦走入歷史。<br>
+                        - <strong class="highlight-yellow">114-115學年度重大整併與停招</strong>：<strong class="highlight-red-bg">大漢技術學院</strong> 宣布 113 學年停招、114 學年停辦；<strong class="highlight-red-bg">華夏科技大學</strong> 已核定 115 學年度停辦，並將校產「無償捐贈」予 <strong class="highlight-yellow">國立臺灣科技大學</strong> 進行公私整併！東方設計大學校區則已由國立高雄科技大學接管。
+                    </div>
+                    <div style="background: rgba(30, 64, 175, 0.02); border: 1px solid rgba(30,64,175,0.06); padding: 1rem; border-radius: 12px; font-size: 1.15rem; line-height: 1.5; color: var(--text-secondary);">
+                        <span class="color-emoji">💡</span> <strong>體育班升學輔導的紅色警訊：</strong> 退場的環球科大、大同技術學院曾是培育眾多棒球、籃球與拔河運動好手的重鎮。學校退場導致選手生源必須緊急安置，教練與體育教師應嚴肅關注學校財務與辦學狀況，輔導學生避開紅燈預警學校，選擇體質優良的科大。
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 29: Academic Drift & Correction by Control Yuan -->
+        <section class="slide" id="slide-29">
+            <div class="slide-header">
+                <span class="chapter-tag">03 / 第三節</span>
+                <h2 class="slide-title">「技職學術化」的省思與監察院重大糾正案</h2>
+                <p class="slide-subtitle">升格迷思與論文指標的扭曲，導致技職痛失「實務實作」的核心競爭力。</p>
+            </div>
+            <div class="slide-body">
+                <div class="col-half">
+                    <div class="quote-card" style="border-left-color: var(--accent-rose); margin-bottom: 1rem;">
+                        <p class="quote-text">「監察院於2012年正式糾正行政院與教育部：我國技職教育日趨學術化，一是一味盲目升格升學，無法培育實務人才；二是教師升等評鑑過度強調 SCI 與 SSCI 論文，抹殺技職特色。」</p>
+                        <p class="quote-author">— 中華民國監察院 (101教正0012)</p>
+                    </div>
+                    <div style="background: rgba(220, 38, 38, 0.03); border: 1px solid rgba(220, 38, 38, 0.08); padding: 1.1rem; border-radius: 12px; font-size: 1.15rem; line-height: 1.5; color: var(--text-secondary);">
+                        <span class="color-emoji">🚨</span> <strong>技職學術化的十大慘痛代價：</strong> 重升學輕就業；少子化生源急凍；技職與普大區隔模糊；科大教師重研究輕實務；聘用無業界實務經驗的高階博士教師；學生畢業實作力退化，與業界期望嚴重脫節。
+                    </div>
+                </div>
+                <div class="col-half" style="display: flex; flex-direction: column; justify-content: center;">
+                    <div style="background: rgba(16, 185, 129, 0.03); border: 1px solid rgba(16, 185, 129, 0.1); padding: 1.5rem; border-radius: 16px;">
+                        <h4 style="color: var(--accent-emerald); font-weight: 700; margin-bottom: 0.5rem; font-size: 1.35rem;"><span class="color-emoji">🛠</span>️ 教師資格審查多元升等變革</h4>
+                        <p style="font-size: 1.25rem; color: var(--text-secondary); line-height: 1.6;">
+                            為回應監察院糾正，教育部自2013年起大力推動<strong>「技術報告升等」</strong>與<strong>「產學合作成果升等」</strong>多元教師升等變革，打破單一論文神話。這對體育大學及科大運動科系教師也是一大轉機：教師可憑藉「帶隊獲得世界金牌」或「開發AI智慧健身房專利成果」進行技術升等，重建務實尊嚴！
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 30: Technical and Vocational Education Act (Interactive) -->
+        <section class="slide" id="slide-30">
+            <div class="slide-header">
+                <span class="chapter-tag">03 / 第三節</span>
+                <h2 class="slide-title">技職教育里程碑：《技術及職業教育法》的核心變革</h2>
+                <p class="slide-subtitle">歷經三十年草擬，於 2015 年立法頒布，確立技職教育的專屬法源地位。</p>
+            </div>
+            <div class="slide-body">
+                <div class="holland-container">
+                    <div class="holland-tabs">
+                        <button class="ndc-tab active" onclick="selectLaw('advisory')" style="--accent-active: var(--accent-indigo);">
+                            <span class="holland-tab-abbr">政</span>
+                            <span class="holland-tab-name">第4條：政策綱領</span>
+                        </button>
+                        <button class="ndc-tab" onclick="selectLaw('incentive')" style="--accent-active: var(--accent-emerald);">
+                            <span class="holland-tab-abbr">獎</span>
+                            <span class="holland-tab-name">第12-14條：產學獎勵</span>
+                        </button>
+                        <button class="ndc-tab" onclick="selectLaw('articulation')" style="--accent-active: var(--accent-purple);">
+                            <span class="holland-tab-abbr">銜</span>
+                            <span class="holland-tab-name">第18-19條：課程銜接</span>
+                        </button>
+                        <button class="ndc-tab" onclick="selectLaw('teacher')" style="--accent-active: var(--accent-rose);">
+                            <span class="holland-tab-abbr">師</span>
+                            <span class="holland-tab-name">第26條：教師產業研習</span>
+                        </button>
+                    </div>
+
+                    <!-- Details Box -->
+                    <div class="holland-content active" id="law-details-box" style="display: block; border-left: 5px solid var(--accent-indigo);">
+                        <h3 id="law-title" style="font-size: 1.7rem; font-weight: 700; margin-bottom: 1rem; color: var(--accent-indigo);"><span class="color-emoji">📜</span> 第4條：行政院定期召開審議會與發布《政策綱領》</h3>
+                        <p id="law-desc" style="font-size: 1.35rem; line-height: 1.6; color: var(--text-secondary);">
+                            <strong>條文精髓：</strong> 行政院定期召開技職教育審議會，每二年檢討並公告<strong>《技術及職業教育政策綱領》</strong>，建立宏觀技職發展政策藍圖，引導部會整合。<br><br>
+                            <strong>師培思維與應用：</strong><br>
+                            1. <strong>跨部會橫向連結：</strong> 打破教育部的單一框架，將勞動部（技能檢定）、經濟部（產學鏈結）及內政部共同納入政策統整。這意味著體育運動產業（如體育署管轄之健身指導員與勞動部之檢定）能取得更高層級的跨部會法源定位。<br>
+                            2. <strong>引導學校本位發展：</strong> 政策綱領強調「適性揚才」，為技術高中提供開設運動健康休閒學程、結合地方觀光資源的政策綠燈。
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 31: Rebuilding Plan & Sprout Project -->
+        <section class="slide" id="slide-31">
+            <div class="slide-header">
+                <span class="chapter-tag">03 / 第三節</span>
+                <h2 class="slide-title">教育部技專校院重要政策與「類產業」環境再造</h2>
+                <p class="slide-subtitle">第一至三期技職再造計畫，以及高等教育深耕計畫的實務育才大戰略。</p>
+            </div>
+            <div class="slide-body">
+                <div class="col-half">
+                    <div style="background: rgba(15, 23, 42, 0.02); border: 1px solid rgba(15,23,42,0.06); padding: 1.5rem; border-radius: 16px;">
+                        <h4 style="color: var(--accent-indigo); font-weight: 700; margin-bottom: 0.5rem; font-size: 1.35rem;"><span class="color-emoji">🔄</span> 第三期技職再造：優化實作環境</h4>
+                        <p style="font-size: 1.25rem; color: var(--text-secondary); line-height: 1.6;">
+                            - <strong>優化實作環境計畫：</strong> 結合「前瞻基礎建設計畫」，支持技專校院建置 <strong class="highlight-yellow">95 處「類產業實習場域」</strong>，由科大與在地產業直接合作，打造比照業界實際環境的「教學共享平台」。<br>
+                            - <strong>發展典範科大計畫：</strong> 補助台科、北科、雲科、高科等 12 所典範科大，建置親產學環境，落實教師實務、學生必修實習與專利商品化。
+                        </p>
+                    </div>
+                </div>
+                <div class="col-half">
+                    <div style="background: rgba(16, 185, 129, 0.04); border: 1px solid rgba(16, 185, 129, 0.15); padding: 1.5rem; border-radius: 16px;">
+                        <h4 style="color: var(--accent-emerald); font-weight: 700; margin-bottom: 0.5rem; font-size: 1.35rem;"><span class="color-emoji">🌱</span> 高等教育深耕計畫第二期 (112-116年)</h4>
+                        <p style="font-size: 1.25rem; color: var(--text-secondary); line-height: 1.6;">
+                            教育部最新推動的<strong>深耕計畫第二期</strong>，將<strong class="highlight-yellow">「資訊安全」</strong>與<strong class="highlight-yellow">「大學社會責任 (USR)」</strong>提升為核心指標。補助科大深入地方協助偏鄉及高齡社區，結合運動健康管理科系，派遣學生為偏鄉長者進行體適能檢測與健康促進指導，展現技職社會共好精神！
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 32: Sports Pedagogy Case Study Lesson Plan -->
+        <section class="slide" id="slide-32">
+            <div class="slide-header">
+                <span class="chapter-tag">04 / 第四節</span>
+                <h2 class="slide-title">體育教學實踐：「運動科技專題實作」跨領域教案</h2>
+                <p class="slide-subtitle">專為技術高中「健體領域與資電群科」設計的素養導向融合教案。</p>
+            </div>
+            <div class="slide-body">
+                <div class="col-full" style="display: flex; flex-direction: column; gap: 0.75rem;">
+                    <div style="background: rgba(15, 23, 42, 0.02); border: 1px solid rgba(15,23,42,0.06); padding: 1.25rem; border-radius: 16px; font-size: 1.25rem; line-height: 1.6; color: var(--text-secondary);">
+                        <span class="color-emoji">📋</span> <strong>「跨域智慧運動測評」單元教案大綱：</strong><br>
+                        - <strong>授課對象：</strong> 技術型高中資訊科、電機科、商管群學生與體育班代表隊合作選修。<br>
+                        - <strong>學習目標：</strong> 融合健體素養與科技實作，學生需共同開發「具備動作偵測與語音提示的智慧深蹲重訓輔助器」。<br>
+                        - <strong>活動進程：</strong><br>
+                        1. <strong>第一階段 (體育教師主導 - 動作常模建立)：</strong> 體育班選手學生與體育教師現場示範標準深蹲、相撲蹲與半蹲的關節角度，建立解剖學與力學基礎常模。<br>
+                        2. <strong>第二階段 (資電教師主導 - 硬體與程式開發)：</strong> 資訊科學生利用 Arduino 開發板連結三軸陀螺儀感測器，並編寫程式，將關節角度常模寫入晶片，進行實時數據回傳與語音判定。<br>
+                        3. <strong>第三階段 (商業群科主導 - 品牌行銷與專題包裝)：</strong> 商管學生負責進行健身房市場調查、包裝專題簡報，並試擬一份商品化募資商業計畫書。<br>
+                        - <strong>評量指標：</strong> 樣機能否精準判斷 80% 以上正確動作；跨領域團隊的溝通與問題解決合作表現。
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 33: Conclusion and Grand Challenge -->
+        <section class="slide" id="slide-33">
+            <div class="slide-header">
+                <span class="chapter-tag">04 / 第四節</span>
+                <h2 class="slide-title">結語與終極思辨：技職體育生涯的全新里程碑</h2>
+                <p class="slide-subtitle">擁抱 108 課綱多元彈性，成為新時代「科技、實務、跨域兼備」的體育領航者。</p>
+            </div>
+            <div class="slide-body">
+                <div class="col-half">
+                    <div class="quote-card" style="border-left-color: var(--accent-indigo); margin-bottom: 1rem;">
+                        <p class="quote-text">「技職教育的靈魂在於『動手實作與解決問題』，這與運動員追求卓越、從反覆練習中克服逆境的運動精神，有著完美的靈魂契合。」</p>
+                        <p class="quote-author">— 國立體育大學師培中心 專題研討</p>
+                    </div>
+                    <div style="background: rgba(15, 23, 42, 0.02); border: 1px solid rgba(15,23,42,0.06); padding: 1.25rem; border-radius: 12px; font-size: 1.2rem; line-height: 1.5; color: var(--text-secondary);">
+                        <span class="color-emoji">💡</span> <strong>師培生的終極思辨：</strong> 學校行政不是繁瑣的公文，而是保護體育選手的法治盾牌（如建教法）；新課綱選修不是零碎的課表，而是開拓體育生第二生涯的黃金羅盤。做一位懂法治、懂行政、懂課綱的體育教育家！
+                    </div>
+                </div>
+                <div class="col-half">
+                    <ul class="point-list">
+                        <li><strong>打通體育與技職的邊界：</strong> 鼓勵學生將運動術科融入各群科專題，創造具備市場利基的「運動科技」或「休閒行銷」新領域。</li>
+                        <li><strong>嚴密護航建教與實習安全：</strong> 熟知《建教生權益保障法》與《技術及職業教育法》，未來行政訪視時，守護基層選手的健康與基本人權。</li>
+                        <li><strong>精準引導適性升學：</strong> 面對科大退場潮，精準研析辦學與財務指標，輔導學生善用技優甄審免統測特權，踏入優良高等學府，翻轉人生！</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <!-- Presentation Footer & Controls -->
+    <footer class="presentation-footer">
+        <div class="keyboard-help">
+            <span class="keyboard-key">←</span>
+            <span class="keyboard-key">→</span>
+            <span>或</span>
+            <span class="keyboard-key">空白鍵</span>
+            <span>控制簡報切換</span>
+        </div>
+        <div class="progress-container">
+            <div class="progress-bar" id="progress-bar"></div>
+        </div>
+        <div class="navigation-controls">
+            <button class="nav-btn" id="prev-btn" aria-label="Previous slide">
+                <svg viewBox="0 0 24 24"><path d="M15.41 7.41L14 6l-6 6 6 6 1.41-1.41L10.83 12z"/></svg>
+            </button>
+            <span class="slide-counter" id="slide-counter">01 / 33</span>
+            <button class="nav-btn" id="next-btn" aria-label="Next slide">
+                <svg viewBox="0 0 24 24"><path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z"/></svg>
+            </button>
+        </div>
+    </footer>
+
+    <script src="script_ch5.js?v=1.0.2"></script>
+</body>
+</html>

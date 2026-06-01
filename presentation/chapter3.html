@@ -1,0 +1,1118 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>第三章 臺灣產業人力資源發展 - 當代職業教育與訓練簡報 (國立體育大學師培中心專用)</title>
+    <link rel="stylesheet" href="style.css?v=1.0.2">
+</head>
+<body>
+    <!-- Background Glows -->
+    <div class="glow-orb orb-1"></div>
+    <div class="glow-orb orb-2"></div>
+    <div class="glow-orb orb-3"></div>
+
+    <!-- Section Navigation Bar (快速分頁與節切換導覽) -->
+    <header class="section-nav">
+        <!-- Chapter Switcher -->
+        <div class="chapter-switch">
+            <a href="index.html" class="chapter-switch-btn"><span class="color-emoji">📕</span> 第一章：技職導論</a>
+            <a href="chapter2.html" class="chapter-switch-btn"><span class="color-emoji">📙</span> 第二章：技術訓練</a>
+            <a href="chapter3.html" class="chapter-switch-btn active"><span class="color-emoji">📘</span> 第三章：產業人資</a>
+            <a href="chapter4.html" class="chapter-switch-btn"><span class="color-emoji">📗</span> 第四章：技術高中</a>
+            <a href="chapter5.html" class="chapter-switch-btn"><span class="color-emoji">📔</span> 第五章：課程與變革</a>
+        </div>
+        <button class="section-nav-btn active" data-target-slide="0"><span class="color-emoji">📌</span> 導言與背景</button>
+        <button class="section-nav-btn" data-target-slide="5"><span class="color-emoji">📊</span> 第一節：需求分析</button>
+        <button class="section-nav-btn" data-target-slide="14"><span class="color-emoji">⚙</span>️ 第二節：資源發展</button>
+        <button class="section-nav-btn" data-target-slide="25"><span class="color-emoji">🌐</span> 第三節：國際人資</button>
+        <button class="section-nav-btn" data-target-slide="31"><span class="color-emoji">🏫</span> 教學與總結</button>
+    </header>
+    <!-- Secondary Slide Paging Navigation (依照節快速分頁) -->
+    <div class="sub-nav-container" id="sub-nav-container"></div>
+
+    <div class="presentation-container">
+        
+        <!-- Slide 1: Cover -->
+        <section class="slide active" id="slide-1">
+            <div class="cover-layout">
+                <div class="cover-badge">國立體育大學 師資培育中心</div>
+                <h1 class="cover-title" style="font-size: 3.35rem;">當代職業教育與訓練<br><span style="font-size: 2.35rem; color: var(--accent-indigo);">第三章：臺灣產業人力資源發展</span></h1>
+                <p class="cover-desc">專為體育學子、運動產業領袖及未來健康與體育領域教師設計的產業與技職人才政策指南</p>
+                <div class="cover-meta">
+                    <div class="cover-meta-item">授課學科：<strong>生涯規劃及職業教育與訓練</strong></div>
+                    <div class="cover-meta-item">簡報規格：<strong>33 頁全新教科書實踐導向版</strong></div>
+                    <div class="cover-meta-item">核心關懷：<strong>技職再造、產學攜手與運動產業遷移</strong></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 2: Educational Context -->
+        <section class="slide" id="slide-2">
+            <div class="slide-header">
+                <span class="chapter-tag">師培專題導論</span>
+                <h2 class="slide-title">當代技職教育與「體育師資」的交會點</h2>
+                <p class="slide-subtitle">為什麼國立體大師培生必須深度學習「產業人力資源發展」？</p>
+            </div>
+            <div class="slide-body">
+                <div class="col-half">
+                    <div style="background: rgba(15, 23, 42, 0.02); border: 1px solid rgba(15,23,42,0.05); padding: 1.5rem; border-radius: 16px;">
+                        <h4 style="color: var(--accent-indigo); font-weight: 700; margin-bottom: 0.5rem;"><span class="color-emoji">🏫</span> 課程在師培教育中的關鍵使命</h4>
+                        <p style="font-size: 1.35rem; color: var(--text-secondary); line-height: 1.6;">
+                            未來健康與體育領域教師（PE Teachers）以及運動專任教練，肩負引導國高中學生（尤其是體育班與基層選手）生涯規劃的職責。掌握當代臺灣<strong>技術及職業教育（技職教育）</strong>與<strong>職業訓練</strong>的政策架構，能協助學生打破單一升學直達車，建立多元生涯發展的「區間車」思維。
+                        </p>
+                    </div>
+                </div>
+                <div class="col-half">
+                    <ul class="point-list" style="gap: 0.5rem;">
+                        <li><strong>縮短體育學子的學用落差：</strong> 結合 UCAN 共通職能，指引運動員將場上培養的團隊紀律與應變力成功遷移至當代產業。</li>
+                        <li><strong>產學連結的引路人：</strong> 認識當代教育部、勞動部與經濟部的產學合作專班（如雙軌旗艦、產學攜手），拓寬選手職涯退軌路徑。</li>
+                        <li><strong>實踐永續發展目標 (SDGs)：</strong> 緊扣聯合國 SDGs 優質教育 (Goal 4) 與合適工作 (Goal 8)，培育兼具人性關懷與產業敏銳度的卓越教師。</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 3: Chapter Roadmap -->
+        <section class="slide" id="slide-3">
+            <div class="slide-header">
+                <span class="chapter-tag">章節架構地圖</span>
+                <h2 class="slide-title">第三章 核心知識地圖與導讀說明</h2>
+                <p class="slide-subtitle">本章依據教科書脈絡，分為三大板塊：需求分析、資源發展與國際接軌。</p>
+            </div>
+            <div class="slide-body">
+                <div class="concept-grid" style="grid-template-columns: repeat(3, 1fr);">
+                    <div class="concept-card" style="--accent-color: var(--accent-indigo);">
+                        <div class="concept-icon"><span class="color-emoji">📊</span></div>
+                        <h3 class="concept-name">第一節：產業人力需求分析</h3>
+                        <p class="concept-desc">全球化與轉型衝擊、技職人力供需不符（缺才三大癥結）、中等及高等技職體制（群科、建教、三合一專班）與多部會產學合作計畫。</p>
+                    </div>
+                    <div class="concept-card" style="--accent-color: var(--accent-emerald);">
+                        <div class="concept-icon"><span class="color-emoji">⚙</span>️</div>
+                        <h3 class="concept-name">第二節：產業人力資源發展</h3>
+                        <p class="concept-desc">六大核心戰略產業佈局、中高階專業人才需求調查、人資困境與替代性勞動力、AI衝擊與「超級工作」誕生、高感性轉型及人力教育/訓練/發展。</p>
+                    </div>
+                    <div class="concept-card" style="--accent-color: var(--accent-purple);">
+                        <div class="concept-icon"><span class="color-emoji">🌐</span></div>
+                        <h3 class="concept-name">第三節：國際人力資源發展</h3>
+                        <p class="concept-desc">聯合國永續發展目標 (SDGs)、整合性人力規劃推估模型、青年就業儲蓄帳戶方案、提升職場品質、APEC 三大倡議與去中心化人資區塊鏈。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 4: Intro - Global Economy & TVET -->
+        <section class="slide" id="slide-4">
+            <div class="slide-header">
+                <span class="chapter-tag">01 / 導言</span>
+                <h2 class="slide-title">全球化經濟變局與臺灣產業聚落的硬實力</h2>
+                <p class="slide-subtitle">從全球衝擊中看見人力資源的關鍵價值與區域產業的生命力。</p>
+            </div>
+            <div class="slide-body">
+                <div class="col-half">
+                    <div class="quote-card" style="border-left-color: var(--accent-cyan); margin-bottom: 1rem;">
+                        <p class="quote-text">「在這一波全球疫情與經濟變局的衝擊之下，臺灣充分展現了產業的硬實力，並透過優質的人力資源系統，快速且有效地對應變局。」</p>
+                        <p class="quote-author">— 施信華 等《當代職業教育與訓練》</p>
+                    </div>
+                    <div style="background: rgba(15, 23, 42, 0.02); border: 1px solid rgba(15,23,42,0.05); padding: 1.25rem; border-radius: 12px; font-size: 1.30rem; line-height: 1.5; color: var(--text-secondary);">
+                        <span class="color-emoji">💡</span> <strong>體育專題連結：</strong> 臺灣中部（如台中大肚山、彰化和美）的精密機械與鑄造聚落，事實上是<strong class="highlight-yellow">全球高端自行車配件與運動鞋類模具</strong>的核心生產基地。這種區域產業聚落（Cluster）的穩定度高度仰賴在地實用的技術人力資源。
+                    </div>
+                </div>
+                <div class="col-half">
+                    <ul class="point-list">
+                        <li><strong>經濟史的分流與轉型：</strong> 1970年代起，臺灣產業歷經勞力密集 <span class="color-emoji">➔</span> 技術密集 <span class="color-emoji">➔</span> 知識密集的巨變。解除戒嚴與加入 WTO (2002) 加速了資金流動與產業轉型。</li>
+                        <li><strong>技職教育的第二國道：</strong> 為接軌國際，政府推動「專科學校升格技術學院與科技大學」，但也帶來了<strong class="highlight-yellow">學歷通膨</strong>的嚴重盲點。</li>
+                        <li><strong>無煙囪產業的轉機：</strong> 在兼顧環境保育下發展無煙囪、低碳排永續產業，攸關臺灣未來產業人力體質的調整。</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 5: Demographics & Alarm -->
+        <section class="slide" id="slide-5">
+            <div class="slide-header">
+                <span class="chapter-tag">01 / 導言</span>
+                <h2 class="slide-title">臺灣人口結構紅利警訊與應對</h2>
+                <p class="slide-subtitle">少子女化海嘯襲來，育才、留才與攬才政策成為臺灣國力延續的唯一出路。</p>
+            </div>
+            <div class="slide-body">
+                <div class="col-half">
+                    <div style="background: rgba(244, 63, 94, 0.05); border: 1px dashed rgba(244, 63, 94, 0.2); padding: 1.5rem; border-radius: 16px;">
+                        <h4 style="color: var(--accent-rose); font-weight: 700; margin-bottom: 0.5rem; font-size: 1.50rem;"><span class="color-emoji">⚠</span>️ 國發會人口結構推估嚴峻警訊</h4>
+                        <p style="font-size: 1.30rem; color: var(--text-secondary); line-height: 1.6; text-align: left;">
+                            - <strong class="highlight-yellow">總人口轉呈負成長</strong>：臺灣總人口已於 2020 年達到高峰 2,360 萬人，此後轉為負成長。<br>
+                            - <strong class="highlight-yellow">2025年進入超高齡社會</strong>：高齡化速度冠絕全球，未來年輕一代的撫養負擔與年金壓力極重。<br>
+                            - <strong class="highlight-yellow">體育與運動產業衝擊</strong>：學校體育班、校隊生源急遽萎縮；但相對地，<strong class="highlight-yellow">中高齡銀髮族健身防護、慢性病精準運動處方與健康休閒產業</strong>正迎來爆發性成長！
+                        </p>
+                    </div>
+                </div>
+                <div class="col-half">
+                    <h3 style="font-size: 1.50rem; font-weight: 700; color: var(--accent-cyan); margin-bottom: 0.5rem;"><span class="color-emoji">🎯</span> 技職體系學用合一的核心目標</h3>
+                    <p style="font-size: 1.35rem; color: var(--text-secondary); line-height: 1.5; margin-bottom: 0.5rem;">
+                        因應無人口紅利的時代，如何提升「人力資源品質」是唯一出路：
+                    </p>
+                    <ul class="point-list" style="gap: 0.4rem;">
+                        <li><strong>落實最後一哩 (Last Mile)：</strong> 縮短學校到職場的過渡期，讓畢業生具備「立即就業」之硬實力。</li>
+                        <li><strong>建立彈性與活化學制：</strong> 推動每 3 至 5 年的系科彈性調整，適時淘汰不合時宜之學群。</li>
+                        <li><strong>落實證能合一：</strong> 確保學生考取的證照能真實對應業界的就業力，降低企業的再培訓成本。</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 6: TVET & Vocational Training -->
+        <section class="slide" id="slide-6">
+            <div class="slide-header">
+                <span class="chapter-tag">第一節 / 技職與職訓</span>
+                <h2 class="slide-title">技術及職業教育與職業訓練的雙軌競爭與融合</h2>
+                <p class="slide-subtitle">產業需求具有變化快速、多種類與多層次的特性，亟需兩套體系的深度鏈結。</p>
+            </div>
+            <div class="slide-body">
+                <div class="col-half">
+                    <div style="background: rgba(15, 23, 42, 0.02); border: 1px solid rgba(15,23,42,0.05); padding: 1.5rem; border-radius: 16px;">
+                        <h4 style="color: var(--accent-indigo); font-weight: 700; margin-bottom: 0.5rem; font-size: 1.45rem;"><span class="color-emoji">🏫</span> 教育部 vs. 勞動部的競合</h4>
+                        <p style="font-size: 1.30rem; color: var(--text-secondary); line-height: 1.6;">
+                            - <strong class="highlight-yellow">技術及職業教育 (教育部)</strong>：以中長期的正規學制教育為主，落實學術與實作理論。<br>
+                            - <strong class="highlight-yellow">職業訓練 (勞動部)</strong>：以短期即學即用、養成訓練與轉業培訓為主。<br><br>
+                            要縮短學用落差，技職校院必須聘任具備<strong class="highlight-yellow">堅實產業實務經驗</strong>的教師，帶動務實致用的文化，使人才培育切合地方產業的實際需求。
+                        </p>
+                    </div>
+                </div>
+                <div class="col-half">
+                    <div style="background: rgba(6, 182, 212, 0.05); border: 1px solid rgba(6, 182, 212, 0.15); padding: 1.5rem; border-radius: 16px;">
+                        <h4 style="color: var(--accent-cyan); font-weight: 700; margin-bottom: 0.5rem; font-size: 1.45rem;"><span class="color-emoji">🏃</span> 國立體大師培生的思維躍遷</h4>
+                        <p style="font-size: 1.30rem; color: var(--text-secondary); line-height: 1.6;">
+                            體育教師在輔導選手時，不能只把眼光放在體育學術科大學。應了解如「勞動部職訓分署」開設的運動器材管理、數位圖文設計、運動行銷公關等短期訓練，為無法進入競技頂峰的選手提供多元的職業重訓出路。
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 7: Three Mismatches in HR -->
+        <section class="slide" id="slide-7">
+            <div class="slide-header">
+                <span class="chapter-tag">第一節 / 缺才癥結</span>
+                <h2 class="slide-title">產業人才供需失調的「三大癥結」</h2>
+                <p class="slide-subtitle">許勝雄指出，臺灣已陷入「人找不到工作，工作也找不到人」的嚴峻困局。</p>
+            </div>
+            <div class="slide-body">
+                <div class="holland-container">
+                    <div class="holland-tabs">
+                        <button class="lack-tab active" data-type="supply" style="--accent-active: var(--accent-rose);">
+                            <span class="holland-tab-abbr">1</span>
+                            <span class="holland-tab-name">勞動力供給不足</span>
+                        </button>
+                        <button class="lack-tab" data-type="condition" style="--accent-active: var(--accent-amber);">
+                            <span class="holland-tab-abbr">2</span>
+                            <span class="holland-tab-name">工作條件缺吸引力</span>
+                        </button>
+                        <button class="lack-tab" data-type="gap" style="--accent-active: var(--accent-cyan);">
+                            <span class="holland-tab-abbr">3</span>
+                            <span class="holland-tab-name">學用落差技能不符</span>
+                        </button>
+                    </div>
+
+                    <!-- Lack Contents -->
+                    <div class="lack-content active" id="lack-supply">
+                        <h3 class="holland-content-title" style="color: var(--accent-rose);"><span class="color-emoji">🚨</span> 癥結一：勞動力供給不足 (Demographic Shortage)</h3>
+                        <div class="holland-content-grid">
+                            <div class="holland-meta-box">
+                                <div class="holland-meta-title">核心因成</div>
+                                <div class="holland-meta-text">受少子化人口負成長海嘯影響，基礎勞動力來源急縮，重大投資案面臨基層技術工人奇缺。</div>
+                            </div>
+                            <div class="holland-meta-box">
+                                <div class="holland-meta-title">應對策略與體育案例</div>
+                                <div class="holland-meta-text">建立供需平臺、彈性調整兼職工時、獎勵跨域就業。在體育產業中，健身中心因應青年勞力短缺，正開發<strong class="highlight-yellow">「中高齡退役選手彈性排班代班機制」</strong>，彌補尖峰時段缺工。</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="lack-content" id="lack-condition">
+                        <h3 class="holland-content-title" style="color: var(--accent-amber);"><span class="color-emoji">🏭</span> 癥結二：工作條件不具吸引力 (Unattractive Conditions)</h3>
+                        <div class="holland-content-grid">
+                            <div class="holland-meta-box">
+                                <div class="holland-meta-title">核心因成</div>
+                                <div class="holland-meta-text">許多基礎、骯髒、勞苦、危險的 3D (Dirty, Dangerous, Demanding) 產業環境惡劣，且基層薪資水準低落。</div>
+                            </div>
+                            <div class="holland-meta-box">
+                                <div class="holland-meta-title">應對策略與體育案例</div>
+                                <div class="holland-meta-text">企業應提升起薪、引進智慧製造自動化改善製程。在運動產業中，傳統球類工廠或鐵人器材製造商若不將製程升級為「智慧工廠」，年輕的體育專科生將拒絕進入其勞苦環境。</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="lack-content" id="lack-gap">
+                        <h3 class="holland-content-title" style="color: var(--accent-cyan);"><span class="color-emoji">📉</span> 癥結三：學用落差與技能不符 (Academic-Industry Mismatch)</h3>
+                        <div class="holland-content-grid">
+                            <div class="holland-meta-box">
+                                <div class="holland-meta-title">核心因成</div>
+                                <div class="holland-meta-text">高職/專科升格科大熱潮導致學歷過度通膨，大學生不願屈就基層工作，學校課程設計脫離實務需求。</div>
+                            </div>
+                            <div class="holland-meta-box">
+                                <div class="holland-meta-title">應對策略與體育案例</div>
+                                <div class="holland-meta-text">大專科系管控名額、實施「建教合作」與「最後一哩學程」。體育系畢業生雖多，但往往缺乏企業所需的「商業行銷與數位健身系統應用能力」，導致「畢業即失業、企業仍缺人」的學用落差。</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 8: TVET Secondary - Cluster System -->
+        <section class="slide" id="slide-8">
+            <div class="slide-header">
+                <span class="chapter-tag">第一節 / 中等技職</span>
+                <h2 class="slide-title">技術型高級中等學校（高職）群科課程體制的演進</h2>
+                <p class="slide-subtitle">立法院於 2013 年三讀通過《高級中等教育法》，將職業學校更改為「技術型高中」。</p>
+            </div>
+            <div class="slide-body">
+                <div class="col-half">
+                    <div style="background: rgba(15, 23, 42, 0.02); border: 1px solid rgba(15,23,42,0.05); padding: 1.25rem; border-radius: 16px; margin-bottom: 1rem;">
+                        <h4 style="color: var(--accent-indigo); font-weight: 700; margin-bottom: 0.5rem; font-size: 1.35rem;"><span class="color-emoji">📈</span> 課程模式演進史</h4>
+                        <ul class="point-list" style="gap: 0.25rem; font-size: 1.25rem; line-height: 1.4;">
+                            <li><strong>1974年 單位行業訓練模式：</strong> 配合輕工業，以培育熟練的基層黑手工作者為主。</li>
+                            <li><strong>1986年 職業群集模式：</strong> 因應重工業興起，培養技能廣博精進之技術人員。</li>
+                            <li><strong>1997年 多元統整模式：</strong> 電子業起飛，技專升學管道暢旺，課程兼顧學術與檢定要求。</li>
+                            <li><strong>2006年 95暫綱學群制：</strong> 首創「專題製作」課程，將百類科統整為17個學群，雙重給予學校 50% 彈性。</li>
+                            <li><strong>2010年 99課綱 15群：</strong> 減併群科，強調學校本位特色，落實務實致用。</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-half">
+                    <h3 style="font-size: 1.45rem; font-weight: 700; color: var(--accent-cyan); margin-bottom: 0.5rem;"><span class="color-emoji">🎓</span> 師培生在體育班/高職教學的應用</h3>
+                    <p style="font-size: 1.30rem; color: var(--text-secondary); line-height: 1.6; margin-bottom: 0.5rem;">
+                        <strong>專題製作 (Capstone Project) 課程：</strong><br>
+                        體育班學生或高職體育專長生，在面對「專題製作」時，未來教師應輔導他們將「專項技術」與「當代科技」相結合（例如設計一款「高中羽球新手訓練輔助App」或「高齡健康阻力專題設計」）。這不僅培養學生的實作能力，更能實踐<strong class="highlight-yellow">跨領域非型學習</strong>，在統測面試中爭取極大優勢。
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 9: Co-op Education & Protection Act -->
+        <section class="slide" id="slide-9">
+            <div class="slide-header">
+                <span class="chapter-tag">第一節 / 建教合作</span>
+                <h2 class="slide-title">建教合作教育與《建教生權益保障法》</h2>
+                <p class="slide-subtitle">平衡學生的「就學」與「就業」權益，防範童工剝削的法律基石。</p>
+            </div>
+            <div class="slide-body">
+                <div class="col-half" style="justify-content: flex-start;">
+                    <div style="background: rgba(15, 23, 42, 0.01); border: 1px solid rgba(15,23,42,0.05); padding: 1.25rem; border-radius: 16px; margin-bottom: 0.75rem;">
+                        <h4 style="color: var(--accent-cyan); font-weight: 700; margin-bottom: 0.25rem; font-size: 1.35rem;"><span class="color-emoji">📝</span> 2012年《建教生權益保障法》的衝擊</h4>
+                        <p style="font-size: 1.25rem; color: var(--text-secondary); line-height: 1.5;">
+                            為保護16歲以下學生的勞權，法律明定嚴格的配套措施（如合作廠商保證金、違規公告、高額罰款）。這雖保障了建教生，但也降低了廠商參與「輪調式建教班」的意願。
+                        </p>
+                    </div>
+                    <div style="background: rgba(15, 23, 42, 0.01); border: 1px solid rgba(15,23,42,0.05); padding: 1.25rem; border-radius: 16px;">
+                        <h4 style="color: var(--accent-purple); font-weight: 700; margin-bottom: 0.25rem; font-size: 1.35rem;"><span class="color-emoji">🌀</span> 三大主流建教合作模式</h4>
+                        <p style="font-size: 1.25rem; color: var(--text-secondary); line-height: 1.5;">
+                            1. <strong class="highlight-yellow">輪調式</strong>：三個月在校上課，三個月在機構實習（人數最多，餐飲、資訊、美容為大宗）。<br>
+                            2. <strong class="highlight-yellow">階梯式</strong>：一、二年級在校上課，三年級整年在業界實作。<br>
+                            3. <strong class="highlight-yellow">實習式</strong>：以配合寒暑假或學期中彈性實習為主。
+                        </p>
+                    </div>
+                </div>
+                <div class="col-half">
+                    <div style="background: rgba(16, 185, 129, 0.05); border: 1px solid rgba(16, 185, 129, 0.15); padding: 1.5rem; border-radius: 16px;">
+                        <h4 style="color: var(--accent-emerald); font-weight: 700; margin-bottom: 0.5rem; font-size: 1.45rem;"><span class="color-emoji">🏋</span>️ 運動休閒產業建教專班的開創</h4>
+                        <p style="font-size: 1.30rem; color: var(--text-secondary); line-height: 1.6;">
+                            <strong>實務案例：</strong> 體育高中與知名連鎖健身連鎖品牌（如健身工廠）開辦「時尚造型與運動指導建教合作班」。學生在校學習人體解剖學與基礎健體，輪調期間在俱樂部擔任健身指導助理與接待。<br><br>
+                            * <strong class="highlight-yellow">師培生的輔導責任</strong>：體育教師必須熟稔《建教生權益保障法》，主動訪視實習廠商，守護學生健康，防範職場剝削。
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 10: Higher TVET & Co-op Models -->
+        <section class="slide" id="slide-10">
+            <div class="slide-header">
+                <span class="chapter-tag">第一節 / 高等技職</span>
+                <h2 class="slide-title">高等技職教育產學人才培育的「三大核心計畫」</h2>
+                <p class="slide-subtitle">暢通教育的第二條國道，建構兼顧「就學」與「就業」的雙重機制。</p>
+            </div>
+            <div class="slide-body">
+                <div class="concept-grid" style="grid-template-columns: repeat(3, 1fr);">
+                    <div class="concept-card" style="--accent-color: var(--accent-indigo);">
+                        <div class="concept-icon"><span class="color-emoji">🚂</span></div>
+                        <h3 class="concept-name">產學攜手合作計畫</h3>
+                        <p class="concept-desc">採用 <strong class="highlight-yellow">3合1 (高職 + 技專 + 廠商)</strong> 縱向銜接模式。推出 3+2, 3+4 或 5+2 學制。學生在高職階段即鎖定科技大學與合作企業，發揚實務特色，有效解決經濟弱勢學子就學需求。</p>
+                    </div>
+                    <div class="concept-card" style="--accent-color: var(--accent-emerald);">
+                        <div class="concept-icon"><span class="color-emoji">🎓</span></div>
+                        <h3 class="concept-name">產業研發碩士專班</h3>
+                        <p class="concept-desc">目標在於填補產業前瞻研發人力的缺口。由<strong class="highlight-yellow">大專校院與企業共同規劃客製化研究課程</strong>，企業以「訂單式」提供固定需求名額、研發計畫與豐厚的學金，畢業後留用。</p>
+                    </div>
+                    <div class="concept-card" style="--accent-color: var(--accent-purple);">
+                        <div class="concept-icon"><span class="color-emoji">🏁</span></div>
+                        <h3 class="concept-name">最後一哩 (Last Mile) 學程</h3>
+                        <p class="concept-desc">在大學最後 1 至 2 年開設。整合跨領域創新與綜合實務課程，並直接與業界實習對接。<strong class="highlight-yellow">目標在於大幅縮短產業界新進人員的再培訓時程與成本</strong>，準畢業生無縫上線。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 11: Optimized Environments - Industry-like Bases -->
+        <section class="slide" id="slide-11">
+            <div class="slide-header">
+                <span class="chapter-tag">第一節 / 類產線基地</span>
+                <h2 class="slide-title">力拚實作場域：優化技職校院的「類產線基地」</h2>
+                <p class="slide-subtitle">打造接近業界標準的實作環境，購置符合產業需求的先進教學設備。</p>
+            </div>
+            <div class="slide-body">
+                <div class="col-half">
+                    <div style="background: rgba(6, 182, 212, 0.05); border: 1px solid rgba(6, 182, 212, 0.15); padding: 1.5rem; border-radius: 16px;">
+                        <h4 style="color: var(--accent-cyan); font-weight: 700; margin-bottom: 0.5rem; font-size: 1.45rem;"><span class="color-emoji">🏗</span>️ 「類產線基地」的推動成效</h4>
+                        <p style="font-size: 1.30rem; color: var(--text-secondary); line-height: 1.6;">
+                            為配合政府重點產業政策，教育部推動「優化技職校院實作環境計畫」，補助大專校院複製業界工作現場。截至 2020 年底已建置 136 座類產線實作場域（如智慧精密加工、綠能組裝），培育學生達 7.8 萬人次。
+                        </p>
+                    </div>
+                </div>
+                <div class="col-half">
+                    <h3 style="font-size: 1.45rem; font-weight: 700; color: var(--accent-cyan); margin-bottom: 0.5rem;"><span class="color-emoji">🔬</span> 體育運動科學的「類產線」構想</h3>
+                    <p style="font-size: 1.30rem; color: var(--text-secondary); line-height: 1.6; margin-bottom: 0.5rem;">
+                        <strong>體育實務連結：</strong> 在科技大學的運動健康管理系所中，建立<strong class="highlight-yellow">「智慧健身評測與健康處方類產線基地」</strong>（InBody、等速肌力、可穿戴式智慧心率監控系統）。<br><br>
+                        學生在校內即以「業界標準作業流程」替高齡者或校隊選手進行精準身體評估。畢業後進入大型連鎖健身房，無須重新培訓，立即具備客製化運動處方設計的即戰力。
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 12: MoS&T Global Research & Industry Alliance -->
+        <section class="slide" id="slide-12">
+            <div class="slide-header">
+                <span class="chapter-tag">第一節 / 產學聯盟</span>
+                <h2 class="slide-title">科技部：國際產學聯盟 (GloRIA) 的產學加值</h2>
+                <p class="slide-subtitle">以臺灣科技大學 (Taiwan Tech GloRIA) 為例，透視前瞻技術的合作會員制。</p>
+            </div>
+            <div class="slide-body">
+                <div class="col-half">
+                    <div style="background: rgba(168, 85, 247, 0.05); border: 1px solid rgba(168, 85, 247, 0.15); padding: 1.5rem; border-radius: 16px;">
+                        <h4 style="color: var(--accent-purple); font-weight: 700; margin-bottom: 0.5rem; font-size: 1.45rem;"><span class="color-emoji">🌐</span> 國際產學推動辦公室的四大架構</h4>
+                        <p style="font-size: 1.25rem; color: var(--text-secondary); line-height: 1.5; text-align: left;">
+                            1. <strong class="highlight-yellow">人才培育</strong>：設計客製化企業教育訓練、開展技術研討會、專屬工作坊，滿足企業儲備幹部與關鍵人才需求。<br>
+                            2. <strong class="highlight-yellow">技術轉移</strong>：整合校內多元專利技術與團隊，為企業客戶持續不間斷地注入技術資源。<br>
+                            3. <strong class="highlight-yellow">產學研發</strong>：共同開發前瞻技術以提升競爭力。<br>
+                            4. <strong class="highlight-yellow">資源共享</strong>：提供高階精密儀器、實驗空間場域使用。
+                        </p>
+                    </div>
+                </div>
+                <div class="col-half">
+                    <h3 style="font-size: 1.45rem; font-weight: 700; color: var(--accent-cyan); margin-bottom: 0.5rem;"><span class="color-emoji">🏀</span> 體育與 GloRIA 的融合可能</h3>
+                    <p style="font-size: 1.30rem; color: var(--text-secondary); line-height: 1.6; margin-bottom: 0.5rem;">
+                        國立體育大學可藉此建立<strong class="highlight-yellow">「國際運動科技產學聯盟 (Sport Tech GloRIA)」</strong>，對接永續能源可穿戴設備、智慧球場5G與智慧動作分析，招攬喬山健康科技、巨大機械 (捷安特) 等企業會員，共同研發次世代運動器材。
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 13: MoEA Match for Business Stages -->
+        <section class="slide" id="slide-13">
+            <div class="slide-header">
+                <span class="chapter-tag">第一節 / 產學配對</span>
+                <h2 class="slide-title">經濟部：因應「企業生命週期」的產學培育合作</h2>
+                <p class="slide-subtitle">企業在創業、成長與轉型期，對於實習生及產學人才的需求截然不同。</p>
+            </div>
+            <div class="slide-body">
+                <div class="concept-grid" style="grid-template-columns: repeat(3, 1fr);">
+                    <div class="concept-card" style="--accent-color: var(--accent-rose);">
+                        <h3 class="concept-name">1. 創業初期 (Start-up)</h3>
+                        <p class="concept-desc">
+                            <strong class="highlight-yellow">特徵</strong>：公司正值開創與衝刺的創業初期，亟需即戰力。<br>
+                            <strong class="highlight-yellow">需求</strong>：實習生需充滿熱忱、衝勁與不受框架拘束的創意。<br>
+                            <strong class="highlight-yellow">運動案例</strong>：新成立的「兒童體適能工作室」。實習生能立即帶領戶外活動、設計富趣味的訓練，直接成為前線戰力。
+                        </p>
+                    </div>
+                    <div class="concept-card" style="--accent-color: var(--accent-amber);">
+                        <h3 class="concept-name">2. 核心業務成長期 (Growth)</h3>
+                        <p class="concept-desc">
+                            <strong class="highlight-yellow">特徵</strong>：處在核心業務擴張時期的企業，正需要儲備大量人才。<br>
+                            <strong class="highlight-yellow">需求</strong>：靈活運用實習生與短中期培育專班，以縮短新人上手磨合期。<br>
+                            <strong class="highlight-yellow">運動案例</strong>：連鎖健身集團擴店期。透過「大專最後一哩學程」批量儲備現場助理教練與行政經理，降低展店的人力摩擦成本。
+                        </p>
+                    </div>
+                    <div class="concept-card" style="--accent-color: var(--accent-cyan);">
+                        <h3 class="concept-name">3. 升級轉型期 (Transition)</h3>
+                        <p class="concept-desc">
+                            <strong class="highlight-yellow">特徵</strong>：業務欲升級轉型，亟待引進創新觀點。<br>
+                            <strong class="highlight-yellow">需求</strong>：引進跨領域人才、前瞻技術，和不被既有知識與框架限制的創新。<br>
+                            <strong class="highlight-yellow">運動案例</strong>：傳統高爾夫球場轉型「數位智慧娛樂中心」。引進資工、AI數據跨域實習生，開發智慧感測果嶺與虛擬實境打球系統。
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 14: Section 1 Summary -->
+        <section class="slide" id="slide-14">
+            <div class="slide-header">
+                <span class="chapter-tag">第一節小結</span>
+                <h2 class="slide-title">第一節小結：產業、學校與學生的「三贏策略」</h2>
+                <p class="slide-subtitle">產業人力需求分析的最終依歸：落實精準配對，建立永續社會分流機制。</p>
+            </div>
+            <div class="slide-body">
+                <table class="psycho-table">
+                    <thead>
+                        <tr>
+                            <th>維度</th>
+                            <th>核心策略與推動重點</th>
+                            <th>健康體育師培生的具體教學落實</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td style="color: var(--accent-indigo); font-weight: bold;">一、產業端</td>
+                            <td>透過有計畫的合作培育取得人才，有效彌補缺工。建置緊密之教學實習合作平臺，業界提供場所及專業技術教師。</td>
+                            <td>未來教師可主動拜訪學區內的優質運動企業，為體育班學生爭取穩妥安全的校外見習與實習機會。</td>
+                        </tr>
+                        <tr>
+                            <td style="color: var(--accent-emerald); font-weight: bold;">二、學校端</td>
+                            <td>提供技職體系彈性銜接學制，貫徹務實致用特色。促進產學合作，提供教師業界見習與研習機會。</td>
+                            <td>高職與科大體育專長學系應積極申辦「產學攜手合作專班」，將教學目標與業界能力職能精準對接。</td>
+                        </tr>
+                        <tr>
+                            <td style="color: var(--accent-cyan); font-weight: bold;">三、學生端</td>
+                            <td>兼顧就學與就業需求，學習內容結合理論與實務。<strong class="highlight-yellow">協助經濟弱勢家庭子女安心就學，促進社會流動</strong>。</td>
+                            <td>引導清寒體育生加入產學攜手計畫，使其既能取得學士學位，又能獲得穩定生活津貼與就業保障。</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Slide 15: Section 2 - NDC 6 Industries -->
+        <section class="slide" id="slide-15">
+            <div class="slide-header">
+                <span class="chapter-tag">02 / 第二節</span>
+                <h2 class="slide-title">第二節：臺灣六大核心戰略產業與人力資源發展</h2>
+                <p class="slide-subtitle">以 5+2 產業創新為基礎，對準組織文化與人資配置的發展戰略。</p>
+            </div>
+            <div class="slide-body">
+                <div class="col-half">
+                    <div style="background: rgba(99, 102, 241, 0.05); border: 1px solid rgba(99, 102, 241, 0.15); padding: 1.5rem; border-radius: 16px;">
+                        <h4 style="color: var(--accent-indigo); font-weight: 700; margin-bottom: 0.5rem; font-size: 1.45rem;"><span class="color-emoji">🧭</span> 國發會 2020 六大核心戰略產業</h4>
+                        <p style="font-size: 1.30rem; color: var(--text-secondary); line-height: 1.6;">
+                            行政院國發會於 2020 年正式公告臺灣六大核心戰略產業推動方案，旨在建構在 <strong class="highlight-yellow">AI、5G 與資信科技</strong>之共通環境上，優化臺灣產業體質。
+                        </p>
+                    </div>
+                </div>
+                <div class="col-half">
+                    <div style="background: rgba(15, 23, 42, 0.02); border: 1px solid rgba(15,23,42,0.05); padding: 1.25rem; border-radius: 16px;">
+                        <h4 style="color: var(--accent-purple); font-weight: 700; margin-bottom: 0.5rem; font-size: 1.45rem;"><span class="color-emoji">📚</span> 六大核心戰略產業一覽</h4>
+                        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 0.5rem; font-size: 1.25rem;">
+                            <span class="theory-pill"><span class="color-emoji">💻</span> 1. 資訊及數位產業</span>
+                            <span class="theory-pill"><span class="color-emoji">🛡</span>️ 2. 資安卓越產業</span>
+                            <span class="theory-pill"><span class="color-emoji">🏥</span> 3. 臺灣精準健康產業</span>
+                            <span class="theory-pill"><span class="color-emoji">⚡</span> 4. 綠電及再生能源</span>
+                            <span class="theory-pill"><span class="color-emoji">🚀</span> 5. 國防及戰略產業</span>
+                            <span class="theory-pill"><span class="color-emoji">🍞</span> 6. 民生及戰備產業</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 16: Sports & Precision Health -->
+        <section class="slide" id="slide-16">
+            <div class="slide-header">
+                <span class="chapter-tag">第二節 / 體育專題</span>
+                <h2 class="slide-title">體育人的黃金機遇：精準健康與智慧運動產業佈局</h2>
+                <p class="slide-subtitle">當代體育人如何完美溶入國發會的「臺灣精準健康產業」？</p>
+            </div>
+            <div class="slide-body">
+                <div class="col-half">
+                    <div style="background: rgba(16, 185, 129, 0.05); border: 1px solid rgba(16, 185, 129, 0.15); padding: 1.5rem; border-radius: 16px;">
+                        <h4 style="color: var(--accent-emerald); font-weight: 700; margin-bottom: 0.5rem; font-size: 1.45rem;"><span class="color-emoji">🏥</span> 臺灣精準健康產業 (Precision Health)</h4>
+                        <p style="font-size: 1.30rem; color: var(--text-secondary); line-height: 1.6;">
+                            傳統體育人被定位於「運動技術傳授」。然而在精準健康時代，體育生需結合<strong class="highlight-yellow">運動生理學、慢性病阻力訓練處方、中高齡防跌物理訓練及運動營養學</strong>，提供精準客製化的健康體適能引導。
+                        </p>
+                    </div>
+                </div>
+                <div class="col-half">
+                    <ul class="point-list" style="gap: 0.5rem;">
+                        <li><strong>AI 與 5G 智慧運動：</strong> 利用智慧心率穿戴裝置、AI骨架偵測分析，提供運動大數據遠距指導。</li>
+                        <li><strong>預防醫學的運動處方：</strong> 與健檢中心、醫院跨界鏈結。醫生開立處方 <span class="color-emoji">➔</span> 體育師資或專業防護員進行<strong class="highlight-yellow">「精準主動運動復健與肌力訓練」</strong>。</li>
+                        <li><strong>藍海職涯新地圖：</strong> 這為國立體大師培生及運動員開拓了競技之外、年薪豐厚的<strong class="highlight-yellow">「大健康產業高階健體導師」</strong>出路。</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 17: Industry Innovation Act & Forecasting -->
+        <section class="slide" id="slide-17">
+            <div class="slide-header">
+                <span class="chapter-tag">第二節 / 人才推估</span>
+                <h2 class="slide-title">《產業創新條例第17條》重點產業人才需求推估</h2>
+                <p class="slide-subtitle">由經濟部工業局主導，針對我國中高階專業人才進行3年內的定期需求調查。</p>
+            </div>
+            <div class="slide-body">
+                <div class="col-half">
+                    <div style="background: rgba(15, 23, 42, 0.02); border: 1px solid rgba(15,23,42,0.05); padding: 1.5rem; border-radius: 16px;">
+                        <h4 style="color: var(--accent-indigo); font-weight: 700; margin-bottom: 0.5rem; font-size: 1.45rem;"><span class="color-emoji">🎯</span> 政策推估的核心目標</h4>
+                        <p style="font-size: 1.30rem; color: var(--text-secondary); line-height: 1.6;">
+                            政府依法定期針對智慧機械、IC設計、離岸風電等 12 項高附加價值產業進行中高階人才供需推估，作為國家資源投入、高等教育系所調整及勞動部職訓課程設計之核心政策依據。
+                        </p>
+                    </div>
+                </div>
+                <div class="col-half">
+                    <h3 style="font-size: 1.45rem; font-weight: 700; color: var(--accent-cyan); margin-bottom: 0.5rem;"><span class="color-emoji">💡</span> 體育教育現場的政策敏銳度</h3>
+                    <p style="font-size: 1.30rem; color: var(--text-secondary); line-height: 1.6; margin-bottom: 0.5rem;">
+                        <strong>體育教師必備：</strong> 在帶領學生進行生涯規劃輔導時，教師應教導學生查閱「經濟部工業局人才推估網」，使學生理解哪些領域在未來三年是<strong class="highlight-yellow">國家重點支持、缺乏高階技術人才</strong>的風口，確保學生的職涯目標能與國家戰略同步。
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 18: Spotlight - Smart Machinery & Aviation -->
+        <section class="slide" id="slide-18">
+            <div class="slide-header">
+                <span class="chapter-tag">第二節 / 重點產業剖析 1</span>
+                <h2 class="slide-title">重點產業人才需求推估：智慧機械與航空產業</h2>
+                <p class="slide-subtitle">透視工業4.0浪潮下，製造業與航太高精尖領域的關鍵職缺。</p>
+            </div>
+            <div class="slide-body">
+                <div class="col-half">
+                    <div style="background: rgba(15, 23, 42, 0.01); border: 1px solid rgba(15,23,42,0.03); border-radius: 16px; padding: 1.5rem;">
+                        <h3 style="font-size: 1.50rem; font-weight: 700; color: var(--accent-rose); margin-bottom: 0.75rem;"><span class="color-emoji">⚙</span>️ 智慧機械產業 (Smart Machinery)</h3>
+                        <p style="font-size: 1.25rem; color: var(--text-secondary); line-height: 1.5; margin-bottom: 0.5rem;">
+                            <strong class="highlight-yellow">四大面向</strong>：智慧零組件、單機智慧化、整線智慧化、整廠智慧化。<br>
+                            <strong class="highlight-yellow">最缺中高階人才</strong>（2020-2022）：<br>
+                            - 機械設計工程師 (需求高達 76%)<br>
+                            - 機電整合工程師 (71%)<br>
+                            - 電控設計工程師 (68%)<br>
+                            - 軟體人機介面工程師、智慧生產與物聯網工程師。
+                        </p>
+                    </div>
+                </div>
+                <div class="col-half">
+                    <div style="background: rgba(15, 23, 42, 0.01); border: 1px solid rgba(15,23,42,0.03); border-radius: 16px; padding: 1.5rem;">
+                        <h3 style="font-size: 1.50rem; font-weight: 700; color: var(--accent-cyan); margin-bottom: 0.75rem;"><span class="color-emoji">✈</span>️ 航空產業 (Aerospace Industry)</h3>
+                        <p style="font-size: 1.25rem; color: var(--text-secondary); line-height: 1.5; margin-bottom: 0.5rem;">
+                            <strong class="highlight-yellow">特徵</strong>：訂單量少、單價高、品質檢驗與認證成本極高，亟需智慧化大數據協同生產。<br>
+                            <strong class="highlight-yellow">最缺中高階人才</strong>：<br>
+                            - 研發工程師 (需求高達 65%)<br>
+                            - 製程工程師 (60%)、品保工程師 (58%)、維修工程師 (53%)<br>
+                            - 專案管理工程師、採購工程師及線上技術人員。
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 19: Spotlight - Shipbuilding & Wind Power -->
+        <section class="slide" id="slide-19">
+            <div class="slide-header">
+                <span class="chapter-tag">第二節 / 重點產業剖析 2</span>
+                <h2 class="slide-title">重點產業人才需求推估：造船與離岸風力發電</h2>
+                <p class="slide-subtitle">響應國艦國造與綠色再生能源政策，引導重工業轉向海洋藍海。</p>
+            </div>
+            <div class="slide-body">
+                <div class="col-half">
+                    <div style="background: rgba(15, 23, 42, 0.01); border: 1px solid rgba(15,23,42,0.03); border-radius: 16px; padding: 1.5rem;">
+                        <h3 style="font-size: 1.50rem; font-weight: 700; color: var(--accent-emerald); margin-bottom: 0.75rem;"><span class="color-emoji">🚢</span> 造船產業 (Shipbuilding)</h3>
+                        <p style="font-size: 1.25rem; color: var(--text-secondary); line-height: 1.5; margin-bottom: 0.5rem;">
+                            <strong class="highlight-yellow">三大次領域</strong>：設計（構想、細部設計）、裝備與系統（輪機、電機、艤裝）、組裝與建造（除鏽、焊接）。<br>
+                            <strong class="highlight-yellow">最缺中高階人才</strong>：<br>
+                            - 研發工程師 (58%)、基本或細部設計工程師 (55%)<br>
+                            - 船舶電力系統工程師 (50%)、船舶管路系統工程師 (48%)<br>
+                            - 電機設計繪圖工程師及輪機推進系統工程師。
+                        </p>
+                    </div>
+                </div>
+                <div class="col-half">
+                    <div style="background: rgba(15, 23, 42, 0.01); border: 1px solid rgba(15,23,42,0.03); border-radius: 16px; padding: 1.5rem;">
+                        <h3 style="font-size: 1.50rem; font-weight: 700; color: var(--accent-amber); margin-bottom: 0.75rem;"><span class="color-emoji">💨</span> 離岸風力發電產業 (Offshore Wind)</h3>
+                        <p style="font-size: 1.25rem; color: var(--text-secondary); line-height: 1.5; margin-bottom: 0.5rem;">
+                            <strong class="highlight-yellow">三大範疇</strong>：製造業（風機、水下基礎）、服務業（安裝/運維）、發電業。<br>
+                            <strong class="highlight-yellow">最缺中高階人才</strong>：<br>
+                            - 機電整合工程師 (高達 64%)、電機技術人員 (50%)<br>
+                            - 營建施工人員 (45%)、業務人員 (35%)及品管工程師 (10%)。<br>
+                            *已成立海事工程聯盟 (Marine-Team) 整合資源。*
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 20: HRD Bottlenecks & Gig Economy -->
+        <section class="slide" id="slide-20">
+            <div class="slide-header">
+                <span class="chapter-tag">第二節 / 人資困境</span>
+                <h2 class="slide-title">當代產業人力資源發展困境與「零工經濟」</h2>
+                <p class="slide-subtitle">勞動世界正歷經劃時代巨變：壽命延長、工時延長、零工經濟迅速崛起。</p>
+            </div>
+            <div class="slide-body">
+                <div class="col-half" style="justify-content: flex-start;">
+                    <div style="background: rgba(15, 23, 42, 0.01); border: 1px solid rgba(15,23,42,0.05); padding: 1.25rem; border-radius: 16px; margin-bottom: 0.75rem;">
+                        <h4 style="color: var(--accent-cyan); font-weight: 700; margin-bottom: 0.25rem; font-size: 1.35rem;"><span class="color-emoji">📊</span> PwC 資誠指出人資十大「風險」功能</h4>
+                        <p style="font-size: 1.25rem; color: var(--text-secondary); line-height: 1.5;">
+                            企業正面臨缺乏「數據驅動決策、大數據監測職能缺口 (Skills Gap)、靈活人才敏捷度及健康的工作環境」等風險，急需轉型。
+                        </p>
+                    </div>
+                    <div style="background: rgba(15, 23, 42, 0.01); border: 1px solid rgba(15,23,42,0.05); padding: 1.25rem; border-radius: 16px;">
+                        <h4 style="color: var(--accent-purple); font-weight: 700; margin-bottom: 0.25rem; font-size: 1.35rem;"><span class="color-emoji">🛵</span> 零工經濟 (Gig Economy) 與替代性勞動力</h4>
+                        <p style="font-size: 1.25rem; color: var(--text-secondary); line-height: 1.5;">
+                            自由工作者（替代性勞動力）已成為全球職場主流之一。其彈性與即時性為企業注入活水，但缺乏勞健保保障、組織歸屬感偏低亦是其致命隱憂。
+                        </p>
+                    </div>
+                </div>
+                <div class="col-half">
+                    <div style="background: rgba(244, 63, 94, 0.05); border: 1px solid rgba(244, 63, 94, 0.15); padding: 1.5rem; border-radius: 16px;">
+                        <h4 style="color: var(--accent-rose); font-weight: 700; margin-bottom: 0.5rem; font-size: 1.45rem;"><span class="color-emoji">🧘</span> 運動教練領域的「零工經濟」</h4>
+                        <p style="font-size: 1.30rem; color: var(--text-secondary); line-height: 1.6;">
+                            <strong>實務案例：</strong> 體育系學生在校期間，大量承接「私人社區游泳教練、週末足球社團助理、私人健身指導」等兼職。這種自由度極高的「零工模式」，是典型的替代性勞動力。<br><br>
+                            * <strong class="highlight-yellow">師培引導</strong>：體育教師必須提醒學生，在享受零工經濟高彈性、多元體驗的同時，應高度注意個人執教的公共責任險、勞工意外保障，並積極規劃將實務經驗轉化為系統化的教學檔案。
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 21: AI Technology & Superjobs -->
+        <section class="slide" id="slide-21">
+            <div class="slide-header">
+                <span class="chapter-tag">第二節 / 超級工作</span>
+                <h2 class="slide-title">AI 人工智慧衝擊與「超級工作 (Superjobs)」的誕生</h2>
+                <p class="slide-subtitle">例行性、重複性高的工作被AI機器人取代，人機協作重塑工作定義。</p>
+            </div>
+            <div class="slide-body">
+                <div class="col-half">
+                    <div style="background: rgba(15, 23, 42, 0.02); border: 1px solid rgba(15,23,42,0.05); padding: 1.5rem; border-radius: 16px;">
+                        <h4 style="color: var(--accent-purple); font-weight: 700; margin-bottom: 0.5rem; font-size: 1.45rem;"><span class="color-emoji">🤖</span> 什麼是超級工作 (Superjobs)？</h4>
+                        <p style="font-size: 1.30rem; color: var(--text-secondary); line-height: 1.6;">
+                            指因應自動化、IOT、機器人流程自動化 (RPA)、深度學習等新興科技，將數個傳統工作職能融合成一個全新的職務。<br><br>
+                            這些工作無法單靠重複技能勝任，而是需要結合<strong class="highlight-yellow">「前沿科技工具的應用能力」與「高感性的人際解決問題軟實力」</strong>，其系統複雜度與認知挑戰極高。
+                        </p>
+                    </div>
+                </div>
+                <div class="col-half">
+                    <ul class="point-list" style="gap: 0.5rem;">
+                        <li><strong>AI無法取代的高人性溫度工作：</strong> 凡涉及高度應變性、創造性、學/藝術創發、以及需要有人性溫度的服務（如VIP客製服務、心理諮商、健康評估與體育引導），不易被取代。</li>
+                        <li><strong>模具設計師的超級轉型：</strong> 傳統設計師只需會畫 2D/3D 模具圖；現代「超級設計師」必須同時懂顧客心理學、人體工學美學、新材料開發及工程人機介面。</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 22: Superjobs in Sports -->
+        <section class="slide" id="slide-22">
+            <div class="slide-header">
+                <span class="chapter-tag">第二節 / 體育專題</span>
+                <h2 class="slide-title">超級工作實例：當代「智慧個人健身教練」的職能革命</h2>
+                <p class="slide-subtitle">只會教人舉啞鈴的教練將被淘汰！新興科技重塑運動指導員的工作內涵。</p>
+            </div>
+            <div class="slide-body">
+                <div class="col-half">
+                    <div style="background: rgba(16, 185, 129, 0.05); border: 1px solid rgba(16, 185, 129, 0.15); padding: 1.5rem; border-radius: 16px;">
+                        <h4 style="color: var(--accent-emerald); font-weight: 700; margin-bottom: 0.5rem; font-size: 1.45rem;"><span class="color-emoji">🧗</span> 當代個人教練的「超級職能」組合</h4>
+                        <p style="font-size: 1.30rem; color: var(--text-secondary); line-height: 1.6; text-align: left;">
+                            當今連鎖俱樂部資深教練，其工作早已演變為「超級工作」：<br>
+                            1. <strong class="highlight-yellow">科技力</strong>：使用穿戴式生理監控數據（Apple Watch, Whoop）、解讀雲端阻力器材的肌力軌跡數據。<br>
+                            2. <strong class="highlight-yellow">精準醫學</strong>：研讀醫生的 exercise prescription (運動處方)，避免慢性病病理禁忌。<br>
+                            3. <strong class="highlight-yellow">高感性</strong>：運用運動心理學（動機談話、行為改變技術）同理顧客的健康焦慮，建立信任。
+                        </p>
+                    </div>
+                </div>
+                <div class="col-half">
+                    <ul class="point-list">
+                        <li><strong>學用落差的警鐘：</strong> 如果體育系學生在校只鑽研球技，完全缺乏「大數據分析、心理同理心與健康行銷溝通力」，畢業後將無法適應這項超級工作。</li>
+                        <li><strong>師培生的教學引導：</strong> 未來 PE 教師應將這類「人機協作、跨域斜槓」的超級工作理念，寫入中學生生涯規劃教案中，拓寬孩子視野。</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 23: Work Transition - High Concept -->
+        <section class="slide" id="slide-23">
+            <div class="slide-header">
+                <span class="chapter-tag">第二節 / 工作轉型</span>
+                <h2 class="slide-title">工作的轉軌：從「高體會 (High-Touch)」走向「高感性 (High-Concept)」</h2>
+                <p class="slide-subtitle">告別冰冷的技術與福利福利，為工作賦予意義與歸屬感是人資策略的終極靈魂。</p>
+            </div>
+            <div class="slide-body">
+                <div class="col-half">
+                    <div style="background: rgba(15, 23, 42, 0.01); border: 1px solid rgba(15,23,42,0.03); border-radius: 16px; padding: 1.5rem; margin-bottom: 1rem;">
+                        <h3 style="font-size: 1.50rem; font-weight: 700; color: var(--accent-indigo); margin-bottom: 0.5rem;"><span class="color-emoji">🔧</span> 昔日高體會 (High-Touch) 的工作</h3>
+                        <p style="font-size: 1.25rem; color: var(--text-secondary); line-height: 1.6;">
+                            專注於員工對職務的工具操作責任，包括提供適度的自主決策權、科技工具的應用便利性。若缺乏情感聯繫，常會帶來員工工作與生活的深層疏離感。
+                        </p>
+                    </div>
+                    <div style="background: rgba(15, 23, 42, 0.01); border: 1px solid rgba(15,23,42,0.03); border-radius: 16px; padding: 1.5rem;">
+                        <h3 style="font-size: 1.50rem; font-weight: 700; color: var(--accent-purple); margin-bottom: 0.5rem;"><span class="color-emoji">🌟</span> 當今高感性 (High-Concept) 的工作</h3>
+                        <p style="font-size: 1.25rem; color: var(--text-secondary); line-height: 1.6;">
+                            著重於工作適配度、工作設計及職務對組織全體與社會的「意義感何在」。轉而從工作中<strong class="highlight-yellow">賦予工作價值，建立人與人之間的情感聯繫、歸屬感與相互信任</strong>。
+                        </p>
+                    </div>
+                </div>
+                <div class="col-half">
+                    <div style="background: rgba(168, 85, 247, 0.05); border: 1px solid rgba(168, 85, 247, 0.15); padding: 1.5rem; border-radius: 16px;">
+                        <h4 style="color: var(--accent-purple); font-weight: 700; margin-bottom: 0.5rem; font-size: 1.45rem;"><span class="color-emoji">🏫</span> 體育教學法的高感性實踐</h4>
+                        <p style="font-size: 1.30rem; color: var(--text-secondary); line-height: 1.6;">
+                            <strong>體育教學反思：</strong> 傳統體育課只看重「體能的高強度與疲勞感（高體會）」，可能導致學生對運動產生抗拒與疏離。<br><br>
+                            未來體育教師若能將體育課轉型為「高感性」— 透過小組戰術合作、運動家精神分享、引導學生從流汗中發掘自我突破的成就感，給予運動<strong class="highlight-yellow">「意義、歸屬與人際聯繫」</strong>，才能真正養成學生的終身運動習慣。
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 24: HRD Triad - Education, Training, Development -->
+        <section class="slide" id="slide-24">
+            <div class="slide-header">
+                <span class="chapter-tag">第二節 / 人力策略</span>
+                <h2 class="slide-title">產業人力資源發展策略的三部曲：教育、訓練、發展</h2>
+                <p class="slide-subtitle">深入釐清這三項常被混淆的概念，奠定系統化的人才發展思維。</p>
+            </div>
+            <div class="slide-body">
+                <div class="johari-layout">
+                    <!-- The Triad Grid -->
+                    <div style="display: flex; flex-direction: column; gap: 0.75rem;">
+                        <div style="background: rgba(99, 102, 241, 0.1); border: 1px solid rgba(99, 102, 241, 0.2); padding: 1.1rem; border-radius: 12px; font-weight: bold; color: var(--accent-indigo); cursor: pointer; text-align: center; font-size: 1.40rem;" onclick="selectStrategy('education')">
+                            1. 產業人力教育 (Education)
+                        </div>
+                        <div style="background: rgba(16, 185, 129, 0.1); border: 1px solid rgba(16, 185, 129, 0.2); padding: 1.1rem; border-radius: 12px; font-weight: bold; color: var(--accent-emerald); cursor: pointer; text-align: center; font-size: 1.40rem;" onclick="selectStrategy('training')">
+                            2. 產業人力訓練 (Training)
+                        </div>
+                        <div style="background: rgba(168, 85, 247, 0.1); border: 1px solid rgba(168, 85, 247, 0.2); padding: 1.1rem; border-radius: 12px; font-weight: bold; color: var(--accent-purple); cursor: pointer; text-align: center; font-size: 1.40rem;" onclick="selectStrategy('development')">
+                            3. 產業人力發展 (Development)
+                        </div>
+                        <div style="font-size: 1.00rem; color: var(--text-muted); text-align: center;">
+                            <span class="color-emoji">💡</span> 點擊上方三個核心概念以查看體育現場實務案例與對比
+                        </div>
+                    </div>
+                    
+                    <!-- Detail View (Interactive) -->
+                    <div class="johari-details" id="strategy-details-box" style="border-width: 1px; border-style: solid; border-color: rgba(15, 23, 42, 0.05); min-height: 280px;">
+                        <h3 class="johari-detail-title" id="strategy-title" style="color: var(--accent-indigo); font-size: 1.60rem;">教育、訓練與發展的戰略佈局</h3>
+                        <p class="johari-detail-desc" id="strategy-desc">
+                            在不同國家、不同階段，企業採取的策略有所不同，但主要方向仍在於<strong class="highlight-yellow">將員工的學習活動與其個人的職涯長遠發展相結合</strong>，最終增強並拓展人力品質，達成企業永續經營。<br><br>
+                            * 點擊左側三大向度以了解詳細定義與體育人職涯案例！
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 25: 5G & Digital HRD Strategy -->
+        <section class="slide" id="slide-25">
+            <div class="slide-header">
+                <span class="chapter-tag">第二節 / 數位變革</span>
+                <h2 class="slide-title">5G 數位時代導向的人力資源培育與調度</h2>
+                <p class="slide-subtitle">2021 年臺灣邁入 5G 寬頻時代，大頻寬科技正劇烈改變人資培育策略。</p>
+            </div>
+            <div class="slide-body">
+                <div class="col-half">
+                    <div style="background: rgba(6, 182, 212, 0.05); border: 1px solid rgba(6, 182, 212, 0.15); padding: 1.5rem; border-radius: 16px;">
+                        <h4 style="color: var(--accent-cyan); font-weight: 700; margin-bottom: 0.5rem; font-size: 1.45rem;"><span class="color-emoji">📱</span> 5G 帶來的數位科技能力要求</h4>
+                        <p style="font-size: 1.30rem; color: var(--text-secondary); line-height: 1.6; text-align: left;">
+                            - <strong class="highlight-yellow">大頻寬應用</strong>：AR、VR、同步視訊在遠距醫療、遠距體能培訓上大幅開展。<br>
+                            - <strong class="highlight-yellow">必備四大數位能力</strong>：<br>
+                              1. 具備 IOT 觀念、運用 IT 軟體與數據系統的技術力。<br>
+                              2. 面對數位複雜性與不確定性，需具備<strong class="highlight-yellow">敏捷思考的能力</strong>。<br>
+                              3. 理解多領域跨界合作的共創溝通力。<br>
+                              4. 面對多國人才流動的多國文化與外語適應力。
+                        </p>
+                    </div>
+                </div>
+                <div class="col-half">
+                    <h3 style="font-size: 1.45rem; font-weight: 700; color: var(--accent-purple); margin-bottom: 0.5rem;"><span class="color-emoji">🎯</span> 數據化科學化人資與「避短揚長」</h3>
+                    <p style="font-size: 1.30rem; color: var(--text-secondary); line-height: 1.6; margin-bottom: 0.5rem;">
+                        <strong>精準適才適所：</strong> 傳統管理單憑主管主觀印象進行人員調度；現代人資利用數據分析，發現員工的獨特亮點，把「合適的人放在合適的職位」。
+                    </p>
+                    <div style="background: rgba(15,23,42,0.02); border: 1px solid rgba(15,23,42,0.05); padding: 0.85rem; border-radius: 10px; font-size: 1.30rem; line-height: 1.5; color: var(--text-secondary);">
+                        <span class="color-emoji">💡</span> <strong>教科書人資心法：</strong> 「每一位員工的優點就是他成長空間最大的地方。」數據分析技術應是用來<strong class="highlight-yellow">協助員工尋找弱點並迴避弱點損害，避開弱點以發揮真正的絕對優勢</strong>。
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 26: Section 3 - UN SDGs -->
+        <section class="slide" id="slide-26">
+            <div class="slide-header">
+                <span class="chapter-tag">03 / 第三節</span>
+                <h2 class="slide-title">第三節：聯合國永續發展目標 (SDGs) 與國際人資</h2>
+                <p class="slide-subtitle">國際人力資源發展的宏觀根基：對焦永續目標，確保社會公平包容。</p>
+            </div>
+            <div class="slide-body">
+                <div class="col-half">
+                    <div style="background: rgba(15, 23, 42, 0.02); border: 1px solid rgba(15,23,42,0.05); padding: 1.5rem; border-radius: 16px;">
+                        <h4 style="color: var(--accent-indigo); font-weight: 700; margin-bottom: 0.5rem; font-size: 1.45rem;"><span class="color-emoji">🌍</span> 聯合國 SDGs 2030 的 17項目標</h4>
+                        <p style="font-size: 1.30rem; color: var(--text-secondary); line-height: 1.6;">
+                            聯合國於 2014 年提出永續發展目標。國際人資發展的核心，即在於對焦這 17 項目標。特別是：<br>
+                            - <strong class="highlight-yellow">目標四：優質教育 (Quality Education)</strong><br>
+                            - <strong class="highlight-yellow">目標八：合適的工作及經濟成長 (Decent Work)</strong><br>
+                            - <strong class="highlight-yellow">目標十：減少不平等 (Reduced Inequalities)</strong>
+                        </p>
+                    </div>
+                </div>
+                <div class="col-half">
+                    <ul class="point-list" style="gap: 0.5rem;">
+                        <li><strong>包容性人資政策：</strong> 關切同工同酬、勞動人權、不歧視政策、扶助社會弱勢、促進社會參與及勞動安全。</li>
+                        <li><strong>技術轉型的挑戰：</strong> 國際勞動組織 (ILO) 報告警示，工業自動化在提高生產力的同時，也拉大了技能赤字。各國必須透過<strong class="highlight-yellow">終身學習、生涯規劃與線上資源</strong>，推升全民就業力。</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 27: HRP Demand & Supply Forecasting -->
+        <section class="slide" id="slide-27">
+            <div class="slide-header">
+                <span class="chapter-tag">第三節 / 人力規劃</span>
+                <h2 class="slide-title">整合性人力資源規劃與預測模型 (HRP)</h2>
+                <p class="slide-subtitle">在大數據時代，如何運用科學數學模型，精準預估人力市場的供需？</p>
+            </div>
+            <div class="slide-body">
+                <div class="col-half">
+                    <div style="background: rgba(15, 23, 42, 0.01); border: 1px solid rgba(15,23,42,0.03); border-radius: 16px; padding: 1.25rem; margin-bottom: 0.75rem;">
+                        <h3 style="font-size: 1.40rem; font-weight: 700; color: var(--accent-cyan); margin-bottom: 0.5rem;"><span class="color-emoji">📈</span> 一、需求預測模型 (Demand Forecasting)</h3>
+                        <p style="font-size: 1.25rem; color: var(--text-secondary); line-height: 1.5;">
+                            - <strong class="highlight-yellow">趨勢或比例預估、時間序列法</strong>：依據歷史數據推算變動趨勢。<br>
+                            - <strong class="highlight-yellow">回歸分析法、經濟計量模型</strong>：探討變因間的因果關係。<br>
+                            - <strong class="highlight-yellow">德菲法 (Delphi Method)</strong>：透過多輪專家匿名意見尋求共識。
+                        </p>
+                    </div>
+                    <div style="background: rgba(15, 23, 42, 0.01); border: 1px solid rgba(15,23,42,0.03); border-radius: 16px; padding: 1.25rem;">
+                        <h3 style="font-size: 1.40rem; font-weight: 700; color: var(--accent-purple); margin-bottom: 0.5rem;"><span class="color-emoji">📊</span> 二、供給預測模型 (Supply Forecasting)</h3>
+                        <p style="font-size: 1.25rem; color: var(--text-secondary); line-height: 1.5;">
+                            - <strong class="highlight-yellow">替代圖 (Replacement Charts)</strong>：評估關鍵職位的現有接班人準備度。<br>
+                            - <strong class="highlight-yellow">馬可夫分析模式 (Markov Models)</strong>：利用機率轉移矩陣，預估內部人才的流動趨勢。
+                        </p>
+                    </div>
+                </div>
+                <div class="col-half">
+                    <div style="background: rgba(99, 102, 241, 0.05); border: 1px solid rgba(99, 102, 241, 0.15); padding: 1.5rem; border-radius: 16px; height: 100%; display: flex; flex-direction: column; justify-content: center;">
+                        <h4 style="color: var(--accent-indigo); font-weight: 700; margin-bottom: 0.5rem; font-size: 1.45rem;"><span class="color-emoji">🎯</span> 預測變因的本質核心</h4>
+                        <p style="font-size: 1.30rem; color: var(--text-secondary); line-height: 1.6;">
+                            教科書特別點出：儘管各種高階複雜演算法（如類神經網路模型、動態方程式）層出不窮，但整合性人力規劃的核心主要仍環繞在<strong class="highlight-yellow">「時間序列」與「薪酬設計」</strong>兩項黃金變因上。薪酬福利的優劣，始終是決定供給預測最大的引力。
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 28: Youth Savings Account Scheme -->
+        <section class="slide" id="slide-28">
+            <div class="slide-header">
+                <span class="chapter-tag">第三節 / 終身就業</span>
+                <h2 class="slide-title">青年教育與就業儲蓄帳戶方案</h2>
+                <p class="slide-subtitle">教育部自 2017 年起推動的跨部會生涯探索引導政策。</p>
+            </div>
+            <div class="slide-body">
+                <div class="col-half train-container">
+                    <div style="background: rgba(15, 23, 42, 0.02); border: 1px solid rgba(15,23,42,0.05); padding: 1rem; border-radius: 12px; margin-bottom: 1rem;">
+                        <h4 style="color: var(--text-primary); font-weight: 700; margin-bottom: 0.5rem; font-size: 1.40rem;"><span class="color-emoji">🎯</span> 方案的四大實施目標</h4>
+                        <ol style="font-size: 1.25rem; color: var(--text-secondary); line-height: 1.5; padding-left: 1.25rem;">
+                            <li>協助青年適才適性發展，提供職業試探機會，建立正確職業價值。</li>
+                            <li>培育臺灣傳統技藝與區域產業人才，提升高中職應屆畢業生就業率。</li>
+                            <li>拓展青年國際體驗學習與多元生活體驗，增強國際競爭力。</li>
+                            <li>儲備青年未來接受高等教育及發展創業經費，暢通回流就學管道。</li>
+                        </ol>
+                    </div>
+                    <div style="display: flex; gap: 1rem; justify-content: center;">
+                        <button class="nav-btn" style="width: auto; height: auto; padding: 0.5rem 1rem; border-radius: 8px; font-size: 1.25rem;" onclick="selectTrain('direct')"><span class="color-emoji">🚂</span> 升學直達車</button>
+                        <button class="nav-btn" style="width: auto; height: auto; padding: 0.5rem 1rem; border-radius: 8px; font-size: 1.25rem; border-color: var(--accent-cyan); color: var(--accent-cyan);" onclick="selectTrain('local')"><span class="color-emoji">🚆</span> 生涯區間車</button>
+                    </div>
+                </div>
+                <div class="col-half">
+                    <div style="background: rgba(6, 182, 212, 0.05); border: 1px solid rgba(6, 182, 212, 0.15); padding: 1.5rem; border-radius: 16px; height: 100%; display: flex; flex-direction: column; justify-content: center;">
+                        <h4 style="color: var(--accent-cyan); font-weight: 700; margin-bottom: 0.5rem; font-size: 1.45rem;"><span class="color-emoji">💡</span> 生涯區間車的哲學思維</h4>
+                        <p style="font-size: 1.30rem; color: var(--text-secondary); line-height: 1.6;">
+                            *點擊左下方按鈕，動態對比兩種截然不同的生涯軌跡。*<br><br>
+                            這項方案的核心理念，是鼓勵青年在高中職畢業後先走入社會（Gap Year 職場體驗），破除盲目跟風升學導致的學用落差。待社會歷練確立志趣後，再以「技術回流就學」重返大學，學習動機更強，暢通終身學習機制。
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 29: Decent Work Quality -->
+        <section class="slide" id="slide-29">
+            <div class="slide-header">
+                <span class="chapter-tag">第三節 / 職場品質</span>
+                <h2 class="slide-title">提升勞動職場環境品質的永續理念</h2>
+                <p class="slide-subtitle">法規命令只是最低限度的底線保障，營造吸引人才的主動環境才是關鍵。</p>
+            </div>
+            <div class="slide-body">
+                <div class="col-half">
+                    <div style="background: rgba(15, 23, 42, 0.02); border: 1px solid rgba(15,23,42,0.05); padding: 1.5rem; border-radius: 16px;">
+                        <h4 style="color: var(--accent-indigo); font-weight: 700; margin-bottom: 0.5rem; font-size: 1.45rem;"><span class="color-emoji">📜</span> 勞動基準法令的局限性</h4>
+                        <p style="font-size: 1.30rem; color: var(--text-secondary); line-height: 1.6;">
+                            各國政府訂定的工時、特別休假、基本工資等法規，主要是用來強制規定<strong class="highlight-yellow">勞動條件的最低標準</strong>。單靠法令防禦，並無法主動提升企業的創新力與員工投入度。
+                        </p>
+                    </div>
+                </div>
+                <div class="col-half">
+                    <h3 style="font-size: 1.45rem; font-weight: 700; color: var(--accent-emerald); margin-bottom: 0.5rem;"><span class="color-emoji">🌟</span> APEC 的包容性人資政策倡議</h3>
+                    <p style="font-size: 1.30rem; color: var(--text-secondary); line-height: 1.6; margin-bottom: 0.5rem;">
+                        2017 年 APEC 領袖會議特別強調，唯有改善勞動環境品質，才能切實提升生產力：
+                    </p>
+                    <ul class="point-list" style="gap: 0.4rem;">
+                        <li><strong>實踐勞動安全與身心安頓：</strong> 改善物理與人際職場氛圍，提供員工彈性的休假規劃與健康福祉保障。</li>
+                        <li><strong>徹底排除就業歧視：</strong> 開創多元包容的職場文化，吸引並長期留任本地與國際的頂尖高階人才。</li>
+                        <li><strong>雙向的利益保障：</strong> 當員工在安全的環境下獲得尊重與高生活品質，企業的創新能力也將呈指數型成長。</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 30: Relative Profit & Talent Mobility -->
+        <section class="slide" id="slide-30">
+            <div class="slide-header">
+                <span class="chapter-tag">第三節 / 人才流動</span>
+                <h2 class="slide-title">人才流動與「相對獲利」的人資思維革命</h2>
+                <p class="slide-subtitle">打破狹隘的企業封閉保護，以開放與流動開創人才價值的最佳化。</p>
+            </div>
+            <div class="slide-body">
+                <div class="col-half" style="justify-content: flex-start;">
+                    <div style="background: rgba(15, 23, 42, 0.01); border: 1px solid rgba(15,23,42,0.05); padding: 1.25rem; border-radius: 16px; margin-bottom: 0.75rem;">
+                        <h4 style="color: var(--accent-rose); font-weight: 700; margin-bottom: 0.25rem; font-size: 1.35rem;"><span class="color-emoji">🔒</span> 昔日「絕對獲利」的封閉防線</h4>
+                        <p style="font-size: 1.25rem; color: var(--text-secondary); line-height: 1.5;">
+                            多數企業將人才視為私有財產，因害怕員工跳槽導致培訓投資損失，往往對「人才教育」望而卻步。甚至廣設競業條款與旋轉門條款限制人才流動，反而窒礙了行業升級。
+                        </p>
+                    </div>
+                    <div style="background: rgba(15, 23, 42, 0.01); border: 1px solid rgba(15,23,42,0.05); padding: 1.25rem; border-radius: 16px;">
+                        <h4 style="color: var(--accent-emerald); font-weight: 700; margin-bottom: 0.25rem; font-size: 1.35rem;"><span class="color-emoji">🔓</span> 現代「相對獲利」的共榮思維</h4>
+                        <p style="font-size: 1.25rem; color: var(--text-secondary); line-height: 1.5;">
+                            引進外部受過良好培訓的流動人才，同時也扮演產業培育的基地。讓人才在彈性流動中快速適應產業變局，實現整個行業人才水準最佳化的共贏。
+                        </p>
+                    </div>
+                </div>
+                <div class="col-half">
+                    <div style="background: rgba(245, 158, 11, 0.05); border: 1px solid rgba(245, 158, 11, 0.15); padding: 1.5rem; border-radius: 16px;">
+                        <h4 style="color: var(--accent-amber); font-weight: 700; margin-bottom: 0.5rem; font-size: 1.45rem;"><span class="color-emoji">🎓</span> 2016年 APEC 教育部長會議三大倡議</h4>
+                        <p style="font-size: 1.30rem; color: var(--text-secondary); line-height: 1.6; margin-bottom: 0.5rem;">
+                            大會指出教育必須承擔以下三大使命，貫穿於學校與企業的延續學習中：
+                        </p>
+                        <ul class="point-list" style="gap: 0.3rem;">
+                            <li><strong>1. 競爭力 (Competitiveness)：</strong> 提升基礎、高等、技職教育及終身學習體系。</li>
+                            <li><strong>2. 創新力 (Innovation)：</strong> 促進教育中的科學探索、技術研發與實踐。</li>
+                            <li><strong>3. 就業力 (Employability)：</strong> 精準銜接校園到工作職場，促進經濟成長。</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 31: Redefining Co-op with Blockchain -->
+        <section class="slide" id="slide-31">
+            <div class="slide-header">
+                <span class="chapter-tag">第三節 / 區塊鏈未來</span>
+                <h2 class="slide-title">去中心化的未來：重新定義「人資區塊鏈」合作</h2>
+                <p class="slide-subtitle">透過不可篡改與加密共識的技術，實現去中心化的適性人才匹配。</p>
+            </div>
+            <div class="slide-body">
+                <div class="col-half">
+                    <div style="background: rgba(15, 23, 42, 0.02); border: 1px solid rgba(15,23,42,0.05); padding: 1.5rem; border-radius: 16px;">
+                        <h4 style="color: var(--accent-purple); font-weight: 700; margin-bottom: 0.5rem; font-size: 1.45rem;"><span class="color-emoji">🔗</span> 人資區塊鏈 (HR Blockchain) 的四大特質</h4>
+                        <p style="font-size: 1.30rem; color: var(--text-secondary); line-height: 1.5; text-align: left;">
+                            - <strong class="highlight-yellow">去中心化與匿名性</strong>：保障個人資料隱私與勞動人權，擺脫傳統中心化中介的抽成剝削。<br>
+                            - <strong class="highlight-yellow">不可篡改與講求共識</strong>：將學生的「學習歷程檔案、技能證照、實習評價」安全記錄在區塊鏈上，消除履歷欺詐。<br>
+                            - <strong class="highlight-yellow">智慧匹配演算法</strong>：精準進行人崗配對，讓人才適性、適才、適能投入最合適工作，免除繁瑣行政。<br>
+                            - <strong class="highlight-yellow">加密共識與社會保障</strong>：不同背景同工同酬，自動執行智慧合約發放報酬，保障零工就業。
+                        </p>
+                    </div>
+                </div>
+                <div class="col-half">
+                    <h3 style="font-size: 1.45rem; font-weight: 700; color: var(--accent-cyan); margin-bottom: 0.5rem;"><span class="color-emoji">🚀</span> 體育技職訓練的區塊鏈變形體</h3>
+                    <p style="font-size: 1.30rem; color: var(--text-secondary); line-height: 1.6; margin-bottom: 0.5rem;">
+                        教科書最後提出關鍵呼籲：<strong class="highlight-yellow">臺灣最珍貴的是人才，最欠缺的也是人才</strong>。技職訓練與教育不應再拘泥於傳統死板的象牙塔體制，應大膽結合區塊鏈去中心化模組。<br><br>
+                        <strong>經濟實利為先、以永續為終。</strong> 讓體育生的執教證照、復健實務經歷能以「去中心化變形體」的彈性方式融入社會各階層，靈活解決產業問題。
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 32: Pedagogical Design & Lesson Planning -->
+        <section class="slide" id="slide-32">
+            <div class="slide-header">
+                <span class="chapter-tag">師培生教案指引</span>
+                <h2 class="slide-title">「臺灣產業發展與技職路徑」中等學校教案設計</h2>
+                <p class="slide-subtitle">未來體育教師如何帶領中學生理解技職政策、做好個人生涯規劃？</p>
+            </div>
+            <div class="slide-body">
+                <div class="col-half">
+                    <div style="background: rgba(16, 185, 129, 0.05); border: 1px dashed rgba(16, 185, 129, 0.2); padding: 1.5rem; border-radius: 16px;">
+                        <h4 style="color: var(--accent-emerald); font-weight: 700; margin-bottom: 0.5rem; font-size: 1.45rem;"><span class="color-emoji">📋</span> 高中/高職生涯規劃科課堂三節課設計</h4>
+                        <p style="font-size: 1.30rem; color: var(--text-secondary); line-height: 1.5; text-align: left;">
+                            - <strong class="highlight-yellow">第一節課：臺灣產業大解密與人口警訊</strong><br>
+                              解讀國發會六大戰略產業與人口老化數據，引導學生思考：「在未來 3 年，我所處的領域面臨什麼人才危機與機會？」<br>
+                            - <strong class="highlight-yellow">第二節課：技職第二國道與產學專班探索</strong><br>
+                              分組報告：調查「產學攜手合作計畫」、「建教班」與「類產線實作環境」，帶學生理解多元的銜接學制，防範學用落差。<br>
+                            - <strong class="highlight-yellow">第三節課：我的生涯發展區間車</strong><br>
+                              探討「青年教育與就業儲儲帳戶方案」。帶領學生模擬規劃高中畢業後的「Gap Year」職場與學習體驗教案，澄清工作條件與自我志趣。
+                        </p>
+                    </div>
+                </div>
+                <div class="col-half">
+                    <h3 style="font-size: 1.45rem; font-weight: 700; color: var(--text-primary); margin-bottom: 0.5rem;"><span class="color-emoji">💡</span> 體育教師的實踐叮嚀</h3>
+                    <ul class="point-list" style="gap: 0.5rem;">
+                        <li><strong>破除普通大學迷思：</strong> 引導中學孩子明白，就讀具備「類產線實作環境與業界密切產學合作」的技專校院，其畢業後的即戰力與就業起薪，往往優於傳統空洞的普通大學。</li>
+                        <li><strong>保護經濟弱勢學子：</strong> 熟稔「青年儲蓄儲備金」與「產學專班 3合1」學制，為班級中清寒的運動員孩子點亮一盞邊讀書邊賺錢、保障生活的明燈。</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 33: Conclusion -->
+        <section class="slide" id="slide-33">
+            <div class="slide-header">
+                <span class="chapter-tag">09 / 結語與反思</span>
+                <h2 class="slide-title">點亮下一代學子的生涯明燈，實踐永續育才</h2>
+                <p class="slide-subtitle">職業教育與訓練的終極靈魂：以實利為先，以經濟為足，以永續為終！</p>
+            </div>
+            <div class="slide-body">
+                <div class="col-half">
+                    <div class="quote-card" style="border-left-color: var(--accent-purple);">
+                        <p class="quote-text">「我們唯有打破傳統教育體制的象牙塔藩籬，大膽進行產學融合，方能找回技職教育的家，找回人才健全分流養成的道路。」</p>
+                        <p class="quote-author">— 施信華 等《當代職業教育與訓練》</p>
+                    </div>
+                    <div style="background: rgba(15,23,42,0.02); border: 1px solid rgba(15,23,42,0.05); padding: 1.25rem; border-radius: 16px;">
+                        <h4 style="font-size: 1.30rem; color: var(--text-primary); margin-bottom: 0.5rem;"><span class="color-emoji">📌</span> 本章三大核心 takeaway：</h4>
+                        <ul class="point-list" style="gap: 0.25rem; font-size: 1.25rem;">
+                            <li><strong>1. 對準全球供應鏈與數位科技：</strong> 青年人必須具備「數位科技能力與跨界敏捷思考」，以防範技術淘汰。</li>
+                            <li><strong>2. 積極開創「超級工作」優勢：</strong> 迴避例行性被 AI 取代的弱點，將科技硬實力與高感性人性溫度完美結合。</li>
+                            <li><strong>3. 實踐相對獲利與終身學習：</strong> 連接產官學研訓，暢通回流教育管道，在變局中達成終身發展的崇高目標。</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-half" style="justify-content: space-around;">
+                    <div style="background: rgba(99, 102, 241, 0.05); border: 1px dashed rgba(99, 102, 241, 0.2); padding: 1.5rem; border-radius: 16px; text-align: center;">
+                        <h3 style="font-size: 1.50rem; color: var(--accent-indigo); margin-bottom: 0.5rem; font-weight: 700;"><span class="color-emoji">🏫</span> 國立體大師培生終極思辨</h3>
+                        <p style="font-size: 1.30rem; color: var(--text-secondary); line-height: 1.5; text-align: left;">
+                            1. 身為未來的體育教師與運動教練，當您班上的基層選手面臨學業瓶頸、家庭經濟困難及受傷轉型時，您會如何利用「青年教育與就業儲蓄帳戶方案」及「產學攜手合作計畫」為他規劃一條生涯避風港與新出路？<br>
+                            2. 面對 AI 科技與精準健康浪潮，您如何帶領學生在健康與體育領域中尋找無法被科技取代的「高感性」工作意義？
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <!-- Presentation Footer & Controls -->
+    <footer class="presentation-footer">
+        <div class="keyboard-help">
+            <span class="keyboard-key">←</span>
+            <span class="keyboard-key">→</span>
+            <span>或</span>
+            <span class="keyboard-key">空白鍵</span>
+            <span>鍵盤控制</span>
+        </div>
+        
+        <div class="progress-container">
+            <div class="progress-bar" id="progress-bar"></div>
+        </div>
+        
+        <div class="navigation-controls">
+            <span class="slide-counter" id="slide-counter">01 / 33</span>
+            <button class="nav-btn" id="prev-btn" disabled aria-label="上一頁">
+                <svg viewBox="0 0 24 24"><path d="M15.41 7.41L14 6l-6 6 6 6 1.41-1.41L10.83 12z"/></svg>
+            </button>
+            <button class="nav-btn" id="next-btn" aria-label="下一頁">
+                <svg viewBox="0 0 24 24"><path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z"/></svg>
+            </button>
+        </div>
+    </footer>
+
+    <script src="script_ch3.js?v=1.0.2"></script>
+</body>
+</html>

@@ -1,0 +1,1147 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>第四章 臺灣技術型高中制度與發展 - 當代職業教育與訓練簡報 (國立體育大學師培中心專用)</title>
+    <link rel="stylesheet" href="style.css?v=1.0.2">
+</head>
+<body>
+    <!-- Background Glows -->
+    <div class="glow-orb orb-1"></div>
+    <div class="glow-orb orb-2"></div>
+    <div class="glow-orb orb-3"></div>
+
+    <!-- Section Navigation Bar (快速分頁與節切換導覽) -->
+    <header class="section-nav">
+        <!-- Chapter Switcher -->
+        <div class="chapter-switch">
+            <a href="index.html" class="chapter-switch-btn"><span class="color-emoji">📕</span> 第一章：技職導論</a>
+            <a href="chapter2.html" class="chapter-switch-btn"><span class="color-emoji">📙</span> 第二章：技術訓練</a>
+            <a href="chapter3.html" class="chapter-switch-btn"><span class="color-emoji">📘</span> 第三章：產業人資</a>
+            <a href="chapter4.html" class="chapter-switch-btn active"><span class="color-emoji">📗</span> 第四章：技術高中</a>
+            <a href="chapter5.html" class="chapter-switch-btn"><span class="color-emoji">📔</span> 第五章：課程與變革</a>
+        </div>
+        <button class="section-nav-btn active" data-target-slide="0"><span class="color-emoji">📌</span> 導言與發展</button>
+        <button class="section-nav-btn" data-target-slide="13"><span class="color-emoji">📊</span> 第二節：建教合作</button>
+        <button class="section-nav-btn" data-target-slide="25"><span class="color-emoji">⚙</span>️ 第三節：實用技能</button>
+        <button class="section-nav-btn" data-target-slide="31"><span class="color-emoji">🏫</span> 教學與總結</button>
+    </header>
+
+    <!-- Dynamic Secondary Slide Paging Navigation (依照節快速分頁) -->
+    <div class="sub-nav-container" id="sub-nav-container"></div>
+
+    <div class="presentation-container">
+        
+        <!-- Slide 1: Cover -->
+        <section class="slide active" id="slide-1">
+            <div class="cover-layout">
+                <div class="cover-badge">國立體育大學 師資培育中心</div>
+                <h1 class="cover-title" style="font-size: 3.2rem;">當代職業教育與訓練<br><span style="font-size: 2.2rem; color: var(--accent-indigo);">第四章：臺灣技術型高中制度與發展</span></h1>
+                <p class="cover-desc">專為體育學群、基層運動教練及未來健康與體育領域教師設計的後期中等教育與建教合作政策指南</p>
+                <div class="cover-meta">
+                    <div class="cover-meta-item">授課學科：<strong>生涯規劃及職業教育與訓練</strong></div>
+                    <div class="cover-meta-item">簡報規格：<strong>33 頁全新教科書實踐導向版</strong></div>
+                    <div class="cover-meta-item">核心關懷：<strong>學校分流、建教生保障與中學技藝教育</strong></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 2: Educational Context & NTSU Pedagogy -->
+        <section class="slide" id="slide-2">
+            <div class="slide-header">
+                <span class="chapter-tag">師培專題導論</span>
+                <h2 class="slide-title">技術型高中與「體育師資輔導」的交會點</h2>
+                <p class="slide-subtitle">為什麼國立體大師培生必須深刻掌握「技術高中與建教合作」？</p>
+            </div>
+            <div class="slide-body">
+                <div class="col-half">
+                    <div style="background: rgba(15, 23, 42, 0.02); border: 1px solid rgba(15,23,42,0.05); padding: 1.5rem; border-radius: 16px;">
+                        <h4 style="color: var(--accent-indigo); font-weight: 700; margin-bottom: 0.5rem;"><span class="color-emoji">🏫</span> 中等體育教師與教練的生涯領路責任</h4>
+                        <p style="font-size: 1.25rem; color: var(--text-secondary); line-height: 1.6;">
+                            作為未來健康與體育領域教師或專任運動教練，輔導的學生（尤其是體育班或體育專長生）並不一定都能擠進競技運動的最高窄門。掌握臺灣的<strong class="highlight-yellow">技術型高中（高職）學制</strong>、<strong class="highlight-yellow">建教合作保障</strong>與<strong class="highlight-yellow">實用技能學程</strong>，能提供清寒或欲轉型的運動學子最溫暖且合適的「生涯避風港」。
+                        </p>
+                    </div>
+                </div>
+                <div class="col-half">
+                    <ul class="point-list" style="gap: 0.5rem;">
+                        <li><strong>開創適性分流的生涯軌道：</strong> 引導中學選手認識高職專業群科，破除盲目追求普通高中的學歷通膨，建立實務技能基礎。</li>
+                        <li><strong>守護弱勢選手的建教安全：</strong> 深入理解《建教生權益保障法》，未來進行企業見習與訪視時，能有效防範剝削，守護孩子安全。</li>
+                        <li><strong>暢通技優升學的第二條路：</strong> 善用統測技優甄審及特色招生，協助體育專長生將運動實作優勢化為科技大學升學籌碼。</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 3: Chapter Roadmap -->
+        <section class="slide" id="slide-3">
+            <div class="slide-header">
+                <span class="chapter-tag">章節架構地圖</span>
+                <h2 class="slide-title">第四章 核心知識地圖與導讀說明</h2>
+                <p class="slide-subtitle">本章依據教科書脈絡，分為三大核心板塊：群科發展、建教合作與技藝實用學程。</p>
+            </div>
+            <div class="slide-body">
+                <div class="concept-grid" style="grid-template-columns: repeat(3, 1fr);">
+                    <div class="concept-card" style="--accent-color: var(--accent-indigo);">
+                        <div class="concept-icon"><span class="color-emoji">📌</span></div>
+                        <h3 class="concept-name">第一節：技術型高中群科發展</h3>
+                        <p class="concept-desc">技術高中歷史演進與改制、高職與高中生比例反轉、高級中等教育法4大類型、15大專業群科歸屬、統測入學測驗與多元招生進路分析。</p>
+                    </div>
+                    <div class="concept-card" style="--accent-color: var(--accent-emerald);">
+                        <div class="concept-icon"><span class="color-emoji">📊</span></div>
+                        <h3 class="concept-name">第二節：建教合作教育之發展</h3>
+                        <p class="concept-desc">杜威「在職業中訓練」理論、建教合作萌芽/奠基/發展/調整期沿革、2017建教生權益保障專法、生活津貼與勞動條件、輪調/階梯/實習3大模式。</p>
+                    </div>
+                    <div class="concept-card" style="--accent-color: var(--accent-purple);">
+                        <div class="concept-icon"><span class="color-emoji">⚙</span>️</div>
+                        <h3 class="concept-name">第三節：技藝教育與實用技能</h3>
+                        <p class="concept-desc">國中技藝教育之試探理念、自辦與合作式、消除「不愛讀書」負面標籤、實用技能學程免學雜費扶助、職涯體驗校外參觀與業界協同教學實務。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 4: Historical Evolution -->
+        <section class="slide" id="slide-4">
+            <div class="slide-header">
+                <span class="chapter-tag">01 / 第一節</span>
+                <h2 class="slide-title">技術型高中學校的歷史演進與發展脈絡</h2>
+                <p class="slide-subtitle">臺灣的技術型高中歷經一甲子，配合產業升級展開不同階段的轉型。</p>
+            </div>
+            <div class="slide-body">
+                <div class="col-half">
+                    <div class="quote-card" style="border-left-color: var(--accent-indigo); margin-bottom: 1rem;">
+                        <p class="quote-text">「臺灣的技術型高中，從早期日治時期的初級職業學校到職業學校發展演變而來，期間為經濟發展及技術人力培育，貢獻良多。」</p>
+                        <p class="quote-author">— 施信華 等《當代職業教育與訓練》</p>
+                    </div>
+                    <div style="background: rgba(15, 23, 42, 0.02); border: 1px solid rgba(15,23,42,0.05); padding: 1.25rem; border-radius: 12px; font-size: 1.2rem; line-height: 1.5; color: var(--text-secondary);">
+                        <span class="color-emoji">💡</span> <strong>校名更名的啟示：</strong> 以<strong class="highlight-yellow">大甲高工</strong>為例，其由1937年日治「大甲農業國民學校」轉為農業職校，1969年為配合工業化改名為「大甲高級農工」，再於1979轉型改為「高級工業職業學校」。2017年配合《高級中等教育法》將職業二字去掉，更名為「大甲工業高級中等學校」，開啟技術型高中的另一樂章。
+                    </div>
+                </div>
+                <div class="col-half">
+                    <ul class="point-list">
+                        <li><strong>配合經濟史的分期：</strong> 從早期以農業、商業為核心，轉型到1970年代配合重工業發展的「高級工業職業學校」，見證臺灣經濟起飛。</li>
+                        <li><strong>首創建教班的先驅：</strong> <strong class="highlight-yellow">沙鹿高工</strong>原為李卿雲創辦之私立紡織染整職校，1953年捐贈政府。1969年開辦「輪調式建教合作班」，為全省首創建教之典範。</li>
+                        <li><strong>擺脫終結教育迷思：</strong> 早期高職屬於「終結教育」直接就業，現今技術型高中已轉型成與普通高中並列，並可透過四技二專學制繼續深造。</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 5: Golden Era Timeline & Ratios -->
+        <section class="slide" id="slide-5">
+            <div class="slide-header">
+                <span class="chapter-tag">01 / 第一節</span>
+                <h2 class="slide-title">臺灣經濟建設與高中/職分流軌跡</h2>
+                <p class="slide-subtitle">從4:6到7:3，再到當代學術學群的「大反轉」趨勢分析。</p>
+            </div>
+            <div class="slide-body">
+                <div class="col-full" style="display: flex; flex-direction: column; gap: 1rem;">
+                    <div style="background: rgba(239, 68, 68, 0.02); border: 1px dashed rgba(239, 68, 68, 0.2); padding: 1.25rem; border-radius: 12px; font-size: 1.25rem; line-height: 1.6; color: var(--text-secondary);">
+                        <span class="color-emoji">🚨</span> <strong>重要人口與分流結構變更 (113學年度最新數據補強)：</strong><br>
+                        課本中提及技術型高中與普通型高中人數比例長年為 5.5 : 4.5。但最新統計顯示，受少子化與家長偏重升學普通型高中影響，分流已劇烈反轉：<br>
+                        - <strong class="highlight-yellow">113學年度普通科 (普通型高中) 學生占比已攀升至 <strong class="highlight-red-bg">50.7%</strong></strong> (約 27.9 萬人)！<br>
+                        - <strong class="highlight-yellow">專業群科 (技術型高中) 占比則持續滑落至 <strong class="highlight-red-bg">38.2%</strong></strong> (約 21.0 萬人)！<br>
+                        這是臺灣高級中等教育史上的重大警訊，未來技術高中將面臨更嚴峻的生源不足與技職傳承挑戰！
+                    </div>
+                    <table class="psycho-table" style="margin: 0.5rem 0; font-size: 1.1rem;">
+                        <thead>
+                            <tr>
+                                <th>年代 (民國)</th>
+                                <th>經濟建設重點項目</th>
+                                <th>技職教育發展情形與核心</th>
+                                <th>高中：高職 學生數比例</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td style="font-weight: bold;">40年代</td>
+                                <td>土地改革、發展勞力密集民生工業</td>
+                                <td>以農業與商業教育為核心，重視高級職校</td>
+                                <td>60% : 40%</td>
+                            </tr>
+                            <tr>
+                                <td style="font-weight: bold;">60年代</td>
+                                <td>進行十大建設、發展資本與技術密集工業</td>
+                                <td>改進工業職業及專科教育，創設技術學院</td>
+                                <td>40% : 60%</td>
+                            </tr>
+                            <tr>
+                                <td style="font-weight: bold;">70年代</td>
+                                <td>發展石化工業、竹科高科技產業起飛</td>
+                                <td>提升工職與專科教育質與量，進入技職黃金期</td>
+                                <td style="color: var(--accent-rose); font-weight: bold;">30% : 70% (歷史顛峰)</td>
+                            </tr>
+                            <tr>
+                                <td style="font-weight: bold;">90年代</td>
+                                <td>兩兆雙星產業、推動知識經濟與服務業</td>
+                                <td>績優專科升格技術學院與科大，學制多元化</td>
+                                <td>50% : 50%</td>
+                            </tr>
+                            <tr>
+                                <td style="font-weight: bold; color: var(--accent-rose);">當代 (113學年)</td>
+                                <td>AI與半導體供應鏈、五加二重點產業</td>
+                                <td>十二年國教核心素養、技職大斷崖與適性共育</td>
+                                <td style="color: var(--accent-rose); font-weight: bold;"><strong class="highlight-red-bg">50.7% : 38.2% (反轉新低)</strong></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 6: Famous Historical Schools -->
+        <section class="slide" id="slide-6">
+            <div class="slide-header">
+                <span class="chapter-tag">01 / 第一節</span>
+                <h2 class="slide-title">奠定奇蹟的基石：「八大省工」與「八大省商」</h2>
+                <p class="slide-subtitle">認識後期中等教育的著名代表學校，透視其經濟與人才培育歷史定位。</p>
+            </div>
+            <div class="slide-body">
+                <div class="col-half">
+                    <div style="background: rgba(15, 23, 42, 0.02); border: 1px solid rgba(15,23,42,0.06); padding: 1.5rem; border-radius: 16px; margin-bottom: 1rem;">
+                        <h4 style="color: var(--accent-indigo); font-weight: 700; margin-bottom: 0.5rem; font-size: 1.35rem;"><span class="color-emoji">🛠</span>️ 示範工職的傳奇：八大省工 (8 Provincial Industrial)</h4>
+                        <p style="font-size: 1.2rem; color: var(--text-secondary); line-height: 1.5;">
+                            接受美援時期，為培養臺灣工業基層人才所重點扶植的8所示範高工：<br>
+                            <strong>大安高工、新竹高工、臺中高工、彰師附工、嘉義高工、臺南高工、高雄高工、花蓮高工。</strong><br>
+                            這8所學校為臺灣的精密機械、重工業與電子製造奠定了堅實的人力脊梁。
+                        </p>
+                    </div>
+                </div>
+                <div class="col-half">
+                    <div style="background: rgba(168, 85, 247, 0.03); border: 1px solid rgba(168, 85, 247, 0.08); padding: 1.5rem; border-radius: 16px;">
+                        <h4 style="color: var(--accent-purple); font-weight: 700; margin-bottom: 0.5rem; font-size: 1.35rem;"><span class="color-emoji">💼</span> 商業服務的搖籃：八大省商 (8 Provincial Business)</h4>
+                        <p style="font-size: 1.2rem; color: var(--text-secondary); line-height: 1.5;">
+                            與八大省工齊名，為臺灣培育無數商貿、會計與文創人才的8所高商：<br>
+                            <strong>士林高商、松山家商、新竹高商、臺中家商、彰化高商、嘉義高商、臺南高商、高雄高商。</strong><br><br>
+                            <span class="color-emoji">💡</span> <strong>體育與運動行銷產業連結：</strong> 許多知名運動鞋代理商、健身房品牌創始人，皆出身自這些高商。他們將精湛的會計與行銷能力，完美運用於體育無煙囪產業的發展中。
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 7: Senior High School Act of 2014 -->
+        <section class="slide" id="slide-7">
+            <div class="slide-header">
+                <span class="chapter-tag">01 / 第一節</span>
+                <h2 class="slide-title">十二年國教巨輪：《高級中等教育法》的四大學校類型</h2>
+                <p class="slide-subtitle">2014 年 8 月 1 日施行，整合《職業學校法》與《高級中學法》以健全分流。</p>
+            </div>
+            <div class="slide-body">
+                <div class="concept-grid" style="grid-template-columns: repeat(4, 1fr); gap: 1rem;">
+                    <div class="concept-card" style="--accent-color: var(--accent-indigo); padding: 1.25rem;">
+                        <div class="concept-icon"><span class="color-emoji">🏫</span></div>
+                        <h3 class="concept-name" style="font-size: 1.25rem;">普通型高中 (普高)</h3>
+                        <p class="concept-desc" style="font-size: 1.1rem;">以提供<strong>基本學科為主</strong>的課程。旨在強化學生的通識與博雅學術預備能力，培育未來大學研究型學術人才。</p>
+                    </div>
+                    <div class="concept-card" style="--accent-color: var(--accent-rose); padding: 1.25rem;">
+                        <div class="concept-icon"><span class="color-emoji">🛠</span>️</div>
+                        <h3 class="concept-name" style="font-size: 1.25rem;">技術型高中 (技高)</h3>
+                        <p class="concept-desc" style="font-size: 1.1rem;">即社會通稱的「高職」。以提供<strong>專業及實習學科</strong>為主（含實用技能及建教合作），強化學生專門職業與務實致用能力。</p>
+                    </div>
+                    <div class="concept-card" style="--accent-color: var(--accent-emerald); padding: 1.25rem;">
+                        <div class="concept-icon"><span class="color-emoji">⚖</span>️</div>
+                        <h3 class="concept-name" style="font-size: 1.25rem;">綜合型高中 (綜高)</h3>
+                        <p class="concept-desc" style="font-size: 1.1rem;">在同一所學校內提供<strong>基本學科與專業群科課程</strong>。高一不分分流，透過試探，高二起輔導學生適性選修學術或專門學程。</p>
+                    </div>
+                    <div class="concept-card" style="--accent-color: var(--accent-cyan); padding: 1.25rem;">
+                        <div class="concept-icon"><span class="color-emoji">🎯</span></div>
+                        <h3 class="concept-name" style="font-size: 1.25rem;">單科型高中</h3>
+                        <p class="concept-desc" style="font-size: 1.1rem;">採取<strong>特定學科領域為核心課程</strong>。提供給學習性向與天賦非常明顯的學生，使其繼續發展其獨特潛能之學校（如體育單科高中）。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 8: Technical High School's 15 Professional Clusters -->
+        <section class="slide" id="slide-8">
+            <div class="slide-header">
+                <span class="chapter-tag">01 / 第一節</span>
+                <h2 class="slide-title">技術型高級中等學校之「15大專業群科」體系</h2>
+                <p class="slide-subtitle">群綱規定依類分群、群下設科，各校依經濟與產業現況分類設立。</p>
+            </div>
+            <div class="slide-body">
+                <div class="col-half">
+                    <div style="background: rgba(15, 23, 42, 0.02); border: 1px solid rgba(15,23,42,0.06); padding: 1.5rem; border-radius: 16px; height: 100%; display: flex; flex-direction: column; justify-content: center;">
+                        <h4 style="color: var(--accent-indigo); font-weight: 700; margin-bottom: 0.5rem; font-size: 1.35rem;"><span class="color-emoji">📊</span> 15大專業群科大類一覽</h4>
+                        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 0.4rem; font-size: 1.1rem;">
+                            <span><span class="color-emoji">🔩</span> 機械群 (機械、鑄造、機電)</span>
+                            <span><span class="color-emoji">🚗</span> 動力機械群 (汽車、飛機修護)</span>
+                            <span><span class="color-emoji">⚡</span> 電機與電子群 (控制、冷凍空調)</span>
+                            <span><span class="color-emoji">🧪</span> 化工群 (化工、紡織、染整)</span>
+                            <span><span class="color-emoji">🧱</span> 土木與建築群 (建築、消防工程)</span>
+                            <span><span class="color-emoji">💼</span> 商業與管理群 (商經、電子商務)</span>
+                            <span><span class="color-emoji">🗣</span>️ 外語群 (應用英語、日語)</span>
+                            <span><span class="color-emoji">🌱</span> 農業群 (農場經營、畜產保健)</span>
+                            <span><span class="color-emoji">🍞</span> 食品群 (食品加工、烘焙)</span>
+                            <span><span class="color-emoji">🏠</span> 家政群 (幼保、美容時尚造型)</span>
+                            <span><span class="color-emoji">🍽</span>️ 餐旅群 (觀光事業、餐飲管理)</span>
+                            <span><span class="color-emoji">⚓</span> 海事群 & <span class="color-emoji">🐟</span> 水產群 (航海、養殖)</span>
+                            <span><span class="color-emoji">🎭</span> 藝術群 & <span class="color-emoji">🎨</span> 設計群 (室內設計、廣告)</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-half">
+                    <h3 style="font-size: 1.35rem; font-weight: 700; color: var(--accent-cyan); margin-bottom: 0.5rem;"><span class="color-emoji">🎯</span> 技術型高中人才培育比率 (教育部2018統計)</h3>
+                    <p style="font-size: 1.2rem; color: var(--text-secondary); line-height: 1.6; margin-bottom: 0.5rem;">
+                        在全體高職生中，各群科所占的比率，呈現了鮮明的產業冷熱現象：
+                    </p>
+                    <ul class="point-list" style="gap: 0.25rem;">
+                        <li><strong>餐旅群 (21.3%)：</strong> 占全台高職生人數最多，反映出服務業與休閒觀光長期以來的熱潮。</li>
+                        <li><strong>商業管理群 (17.3%)：</strong> 次之，奠定商業運營基本能力。</li>
+                        <li><strong>電機與電子群 (15.0%)：</strong> 科技島核心，為資通訊產業提供龐大基層技術人員。</li>
+                        <li><strong>工業基礎大群 (機械7.6%、動機7.3%)：</strong> 雖然占比不高，但對傳統重工業精密組裝至關重要。</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 9: Candidate Cliff & Demographic Crisis -->
+        <section class="slide" id="slide-9">
+            <div class="slide-header">
+                <span class="chapter-tag">01 / 第一節</span>
+                <h2 class="slide-title"><span class="color-emoji">⚠</span>️ 少子化海嘯衝擊：四技二專統測報考人數斷崖</h2>
+                <p class="slide-subtitle">最新數據揭示技職生源的生死存亡關頭，對大學與高職招生的重大警訊。</p>
+            </div>
+            <div class="slide-body">
+                <div class="col-half">
+                    <div style="background: rgba(239, 68, 68, 0.04); border: 1px dashed rgba(239, 68, 68, 0.2); padding: 1.5rem; border-radius: 16px;">
+                        <h4 style="color: var(--accent-rose); font-weight: 700; margin-bottom: 0.5rem; font-size: 1.35rem;"><span class="color-emoji">🚨</span> 統測報考人數歷史新低 (114學年度最新數據補強)</h4>
+                        <p style="font-size: 1.2rem; color: var(--text-secondary); line-height: 1.6; text-align: left;">
+                            - <strong class="highlight-yellow">114學年度統測四技二專報考人數</strong>：僅剩 <strong class="highlight-red-bg">66,311 人</strong>！<br>
+                            - <strong class="highlight-yellow">113學年度四技二專報考人數</strong>：為 <strong class="highlight-yellow">75,666 人</strong>。<br><br>
+                            而在課本撰寫的 102 學年度，僅<strong class="highlight-yellow">餐旅群 (27,011人)</strong>與<strong class="highlight-yellow">商管群 (34,145人)</strong>兩大類群的考生總和就高達 <strong class="highlight-yellow">61,156 人</strong>！<br>
+                            如今，全國 15 大群科的考生總人數相加，竟然已經與十年前的兩個熱門群科相當。少子化斷崖對高職及科技大學的招生帶來了毀滅性的衝擊。
+                        </p>
+                    </div>
+                </div>
+                <div class="col-half">
+                    <h3 style="font-size: 1.35rem; font-weight: 700; color: var(--accent-indigo); margin-bottom: 0.5rem;"><span class="color-emoji">🏃</span> 國立體大師培生的危機意識</h3>
+                    <p style="font-size: 1.2rem; color: var(--text-secondary); line-height: 1.6;">
+                        當高職學校面臨生源枯竭，體育班與專長生的招生同樣受到海嘯衝擊。未來體育教師必須理解，單純靠專長術科已不足以確保高職體育班永續，必須協助學生走向<strong class="highlight-yellow">「跨領域多元學習」</strong>（如健康管理、智慧健身評測），在有限的生源中凸顯獨特就業優勢。
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 10: Special Admission Path 1 - 特色招生 -->
+        <section class="slide" id="slide-10">
+            <div class="slide-header">
+                <span class="chapter-tag">01 / 第一節</span>
+                <h2 class="slide-title">招生新思維：特色招生專業群科甄選入學</h2>
+                <p class="slide-subtitle">「實務選才」為核心，打破傳統會考紙筆測驗的全新免試管道。</p>
+            </div>
+            <div class="slide-body">
+                <div class="col-half">
+                    <div style="background: rgba(15, 23, 42, 0.02); border: 1px solid rgba(15,23,42,0.06); padding: 1.5rem; border-radius: 16px;">
+                        <h4 style="color: var(--accent-indigo); font-weight: 700; margin-bottom: 0.5rem; font-size: 1.35rem;"><span class="color-emoji">🎨</span> 特色招生的實務選才特色</h4>
+                        <p style="font-size: 1.2rem; color: var(--text-secondary); line-height: 1.6;">
+                            - <strong class="highlight-yellow">免學區限制</strong>：國中畢業生可跨區選報，不受戶籍所在地免試就學區之限制。<br>
+                            - <strong class="highlight-yellow">術科甄選為主</strong>：以實驗、面試、實作、表演為評量核心，<strong class="highlight-yellow">不得加考任何學科紙筆測驗</strong>。高達 80% 以上校科完全不參採會考成績，只看實作表現！<br>
+                            - <strong class="highlight-yellow">考試內容多元</strong>：包含烘焙、空間設計、機器人組裝、程式設計、肢體創意表演等。
+                        </p>
+                    </div>
+                </div>
+                <div class="col-half">
+                    <div style="background: rgba(16, 185, 129, 0.04); border: 1px solid rgba(16, 185, 129, 0.15); padding: 1.5rem; border-radius: 16px;">
+                        <h4 style="color: var(--accent-emerald); font-weight: 700; margin-bottom: 0.5rem; font-size: 1.35rem;"><span class="color-emoji">🏋</span>️ 運動健康特色群科的招生應用</h4>
+                        <p style="font-size: 1.25rem; color: var(--text-secondary); line-height: 1.6;">
+                            許多高職運動防護或健康休閒相關學程，紛紛申辦「特色招生」。國中具有體育天賦、反應敏捷，但不善於會考筆試的學生，能透過術科測驗（如敏捷性測試、肌耐力實作、體能活動帶領演練）脫穎而出，直接錄取理想志願，彰顯適性揚才！
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 11: Main Admission Path 2 - 統測 -->
+        <section class="slide" id="slide-11">
+            <div class="slide-header">
+                <span class="chapter-tag">01 / 第一節</span>
+                <h2 class="slide-title">四技二專統一入學測驗 (統測) 權重機制</h2>
+                <p class="slide-subtitle">技術高中畢業生升學科技大學的黃金主動考試管道。</p>
+            </div>
+            <div class="slide-body">
+                <div class="col-half">
+                    <div style="background: rgba(15, 23, 42, 0.02); border: 1px solid rgba(15,23,42,0.06); padding: 1.5rem; border-radius: 16px;">
+                        <h4 style="color: var(--accent-indigo); font-weight: 700; margin-bottom: 0.5rem; font-size: 1.35rem;"><span class="color-emoji">📐</span> 統測五科考試科目與加權</h4>
+                        <p style="font-size: 1.2rem; color: var(--text-secondary); line-height: 1.6;">
+                            統測考試總分為 500 分，分共同科目與專業科目：<br>
+                            - <strong class="highlight-yellow">共同科目 (3科)</strong>：國文、英文、數學。<br>
+                            - <strong class="highlight-yellow">專業科目 (2科)</strong>：專業科目(一)、專業科目(二)。<br><br>
+                            在登記分發與甄選入學聯合招生中，各科系可自訂科目權重：<br>
+                            - <strong class="highlight-yellow">共同科目加權</strong>：權重為 <strong class="highlight-yellow">1.0 至 2.0 倍</strong>。<br>
+                            - <strong class="highlight-yellow">專業科目加權</strong>：權重達 <strong class="highlight-yellow">2.0 至 3.0 倍</strong> (級距為 0.25)！
+                        </p>
+                    </div>
+                </div>
+                <div class="col-half">
+                    <h3 style="font-size: 1.35rem; font-weight: 700; color: var(--accent-cyan); margin-bottom: 0.5rem;"><span class="color-emoji">💡</span> 體育生的加權奪分戰略</h3>
+                    <p style="font-size: 1.25rem; color: var(--text-secondary); line-height: 1.6; margin-bottom: 0.5rem;">
+                        <strong>體育教師生涯輔導祕訣：</strong><br>
+                        體育班高職生若欲升學科技大學運動健康管理學系，其統測的專業科目（例如人體解剖生理學、運動休閒概論）加權往往高達 <strong class="highlight-yellow">3.0 倍</strong>！<br><br>
+                        輔導學生時，應告誡他們：雖然共同科目要顧，但在統測加權機制下，<strong class="highlight-yellow">專業實習科目的 1 分，相當於共同科目的 1.5 到 3 分</strong>！集中火力攻克專業科目是技職生升學的核心捷徑。
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 12: Admission Path 3 - 多元管道 -->
+        <section class="slide" id="slide-12">
+            <div class="slide-header">
+                <span class="chapter-tag">01 / 第一節</span>
+                <h2 class="slide-title">四技二專多元升學進路解碼</h2>
+                <p class="slide-subtitle">登記分發、甄選入學與技優甄審三大升學管道之核心差異。</p>
+            </div>
+            <div class="slide-body">
+                <div class="holland-container">
+                    <div class="holland-tabs">
+                        <button class="pathway-tab active" data-type="distribute" style="--accent-active: var(--accent-indigo);">
+                            <span class="holland-tab-abbr">1</span>
+                            <span class="holland-tab-name">聯合登記分發</span>
+                        </button>
+                        <button class="pathway-tab" data-type="select" style="--accent-active: var(--accent-purple);">
+                            <span class="holland-tab-abbr">2</span>
+                            <span class="holland-tab-name">甄選入學</span>
+                        </button>
+                        <button class="pathway-tab" data-type="tech" style="--accent-active: var(--accent-emerald);">
+                            <span class="holland-tab-abbr">3</span>
+                            <span class="holland-tab-name">技優甄審入學</span>
+                        </button>
+                    </div>
+
+                    <!-- Pathway Contents -->
+                    <div class="pathway-content active" id="pathway-distribute">
+                        <h3 class="holland-content-title" style="color: var(--accent-indigo);"><span class="color-emoji">🎯</span> 登記分發：純統測成績的公平對決</h3>
+                        <div class="holland-content-grid">
+                            <div class="holland-meta-box">
+                                <div class="holland-meta-title">管道規則與特徵</div>
+                                <div class="holland-meta-text">完全採計當學年度四技二專統測各科成績，依學校科系自訂的科目加權合計總分進行填志願分發。無面試、無證照加分，高中應屆生不可報考日間部登記分發。</div>
+                            </div>
+                            <div class="holland-meta-box">
+                                <div class="holland-meta-title">體育班應用情境</div>
+                                <div class="holland-meta-text">適合高職學科實力堅強、不喜歡製作學習歷程檔案，或專長術科受傷無法參與高難度術科甄試的體育專長學生，提供純筆試的公平升學保障。</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="pathway-content" id="pathway-select">
+                        <h3 class="holland-content-title" style="color: var(--accent-purple);"><span class="color-emoji">💼</span> 甄選入學：規模最大、最重視歷程檔案</h3>
+                        <div class="holland-content-grid">
+                            <div class="holland-meta-box">
+                                <div class="holland-meta-title">管道規則與特徵</div>
+                                <div class="holland-meta-text">規模最大管道，每人至多填3個志願。分兩階段：第一階段依統測篩選；第二階段進行學習歷程檔案審查、面試或實作。青年儲蓄帳戶完成2-3年者亦可經此管道升學。</div>
+                            </div>
+                            <div class="holland-meta-box">
+                                <div class="holland-meta-title">體育班應用情境</div>
+                                <div class="holland-meta-text">體育生在學期間累積的<strong class="highlight-yellow">賽事防護協助經歷、運動訓練專題實作、健身俱樂部見習心得</strong>等，可完美包裝在學習歷程檔案中，在二階甄試中獲得極高評分。</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="pathway-content" id="pathway-tech">
+                        <h3 class="holland-content-title" style="color: var(--accent-emerald);"><span class="color-emoji">🏆</span> 技優甄審：運動選手與技能達人的直通車</h3>
+                        <div class="holland-content-grid">
+                            <div class="holland-meta-box">
+                                <div class="holland-meta-title">管道規則與特徵</div>
+                                <div class="holland-meta-text">凡取得認可之競賽獲獎者（如全國技能競賽、身心障礙技能競賽、中等學校技藝競賽前三名）或持有<strong class="highlight-yellow">乙級以上技術士證</strong>者皆可報名，可選5個志願，<strong class="highlight-yellow">完全不採計統測成績</strong>，二階依競賽名次或證照優待加分！</div>
+                            </div>
+                            <div class="holland-meta-box">
+                                <div class="holland-meta-title">體育班應用情境</div>
+                                <div class="holland-meta-text"><strong>體育生的超級福利：</strong> 凡在高職期間代表學校獲得全國中等學校運動會（全中運）或教育部認可賽事獲獎的學生，可免統測，直接憑獎牌與乙級證照甄審進入頂尖科大運動相關科系！</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 13: Section 1 Summary -->
+        <section class="slide" id="slide-13">
+            <div class="slide-header">
+                <span class="chapter-tag">第一節小結</span>
+                <h2 class="slide-title">第一節小結：健全分流與適性生涯的技職新頁</h2>
+                <p class="slide-subtitle">技術高中已從終結就業轉型為與普高並列，體育師資的引路重任。</p>
+            </div>
+            <div class="slide-body">
+                <table class="psycho-table">
+                    <thead>
+                        <tr>
+                            <th>維度</th>
+                            <th>核心策略與政策精髓</th>
+                            <th>體育班與運動專長生的生涯實踐</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td style="color: var(--accent-indigo); font-weight: bold;">一、學校定位</td>
+                            <td>依《高級中等教育法》正名為技術型高中。廢止終結教育定位，暢通四技二專升學第二條國道，發揚實務致用精神。</td>
+                            <td>體育教師應打破「體育班只能讀普通體大」的窄門觀念，鼓勵學生進入科技大學，取得「技術加值」的運動行銷與大健康學位。</td>
+                        </tr>
+                        <tr>
+                            <td style="color: var(--accent-emerald); font-weight: bold;">二、專業分流</td>
+                            <td>15大專業群科歸屬（以餐旅、商管、電機占比最高），部定實習與技能領域精緻化，結合統測加權機制。</td>
+                            <td>引導學生妥善規劃選修「同科跨班」或「同群跨科」專精實習學分，在統測專業科目中取得 3 倍加權的絕對高分優勢。</td>
+                        </tr>
+                        <tr>
+                            <td style="color: var(--accent-cyan); font-weight: bold;">三、招生進路</td>
+                            <td>特色招生專業群科免筆試甄選入學、統一入學測驗、技優甄審免統測（乙級證照及競賽得獎優待加分）。</td>
+                            <td>輔導有專長的基層選手學生積極參與運動檢定，在高職期間取得運動指導、防護或商業相關證照，鎖定<strong class="highlight-yellow">技優甄審免統測</strong>黃金管道。</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Slide 14: Section 2 - Co-op Theory -->
+        <section class="slide" id="slide-14">
+            <div class="slide-header">
+                <span class="chapter-tag">02 / 第二節</span>
+                <h2 class="slide-title">第二節：建教合作教育的理論基石與起源</h2>
+                <p class="slide-subtitle">杜威實務教育哲學：在學校模擬，亦或在真實工作世界中學習？</p>
+            </div>
+            <div class="slide-body">
+                <div class="col-half">
+                    <div style="background: rgba(15, 23, 42, 0.02); border: 1px solid rgba(15,23,42,0.06); padding: 1.5rem; border-radius: 16px;">
+                        <h4 style="color: var(--accent-indigo); font-weight: 700; margin-bottom: 0.5rem; font-size: 1.35rem;"><span class="color-emoji">🧠</span> 康自立：職業教育的兩大傳遞系統</h4>
+                        <p style="font-size: 1.2rem; color: var(--text-secondary); line-height: 1.6;">
+                            - <strong class="highlight-yellow">模擬系統 (Simulation System)</strong>：<br>
+                            將學校教學內容仿效社會需求而定。符應杜威的<strong class="highlight-yellow">「學校即社會，教育即生活」</strong>理念。但學校模擬總與真實職場有段差距。<br><br>
+                            - <strong class="highlight-yellow">在職訓練系統 (On-the-job Training)</strong>：<br>
+                            利用「工作世界」作為學生學習場所。符應杜威的<strong class="highlight-yellow">「學習職業最適當的途徑，就是在職業中的訓練」</strong>。能徹底消弭學校與職業的差距！
+                        </p>
+                    </div>
+                </div>
+                <div class="col-half">
+                    <h3 style="font-size: 1.35rem; font-weight: 700; color: var(--accent-cyan); margin-bottom: 0.5rem;"><span class="color-emoji">🌎</span> 西方合作教育之緣起</h3>
+                    <p style="font-size: 1.2rem; color: var(--text-secondary); line-height: 1.5; margin-bottom: 0.5rem;">
+                        建教合作思想深受實利主義教育學家史賓賽「生活預備說」影響：
+                    </p>
+                    <ul class="point-list" style="gap: 0.4rem;">
+                        <li><strong>英國三明治課程 (1880s)：</strong> 學生半年在工廠實習，半年在校上課，循環進行（Sandwich Courses）。</li>
+                        <li><strong>美國合作教育 (1906)：</strong> 辛辛那提大學施奈德教授倡議。他指出業界擁有最新、最昂貴的設備，學校不應花鉅資購買很快就過時的設備，應直接讓學生去業界培訓，符合雇主即戰力需求。</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 15: Five Critical Values of Co-op -->
+        <section class="slide" id="slide-15">
+            <div class="slide-header">
+                <span class="chapter-tag">02 / 第二節</span>
+                <h2 class="slide-title">建教合作教育的五大核心價值剖析</h2>
+                <p class="slide-subtitle">康自立指出，利用工作世界作為實習場所，應發揮以下五大價值。</p>
+            </div>
+            <div class="slide-body">
+                <div class="concept-grid" style="grid-template-columns: repeat(5, 1fr); gap: 0.75rem;">
+                    <div class="concept-card" style="--accent-color: var(--accent-indigo); padding: 1.1rem;">
+                        <h3 class="concept-name" style="font-size: 1.2rem; color: var(--accent-indigo);">1. 學術性價值</h3>
+                        <p class="concept-desc" style="font-size: 1.05rem;">學生在工廠印證校內所學的理論；同時在職場發現新技術，激發返回學校繼續求知的動機。</p>
+                    </div>
+                    <div class="concept-card" style="--accent-color: var(--accent-purple); padding: 1.1rem;">
+                        <h3 class="concept-name" style="font-size: 1.2rem; color: var(--accent-purple);">2. 生涯發展價值</h3>
+                        <p class="concept-desc" style="font-size: 1.05rem;">幫助學生進行早期生涯探索，確立興趣，降低畢業後的盲目就業摸索與學用摩擦。</p>
+                    </div>
+                    <div class="concept-card" style="--accent-color: var(--accent-emerald); padding: 1.1rem;">
+                        <h3 class="concept-name" style="font-size: 1.2rem; color: var(--accent-emerald);">3. 經濟性價值</h3>
+                        <p class="concept-desc" style="font-size: 1.05rem;">提供建教生生活津貼與勞動報酬，協助弱勢家庭子弟「邊讀書、邊自立」，促進社會流動。</p>
+                    </div>
+                    <div class="concept-card" style="--accent-color: var(--accent-cyan); padding: 1.1rem;">
+                        <h3 class="concept-name" style="font-size: 1.2rem; color: var(--accent-cyan);">4. 個體成熟價值</h3>
+                        <p class="concept-desc" style="font-size: 1.05rem;">提早踏入真實社會，學習人際關係、抗壓性、團隊紀律與工作倫理，促進心智成熟。</p>
+                    </div>
+                    <div class="concept-card" style="--accent-color: var(--accent-rose); padding: 1.1rem;">
+                        <h3 class="concept-name" style="font-size: 1.2rem; color: var(--accent-rose);">5. 社會認識價值</h3>
+                        <p class="concept-desc" style="font-size: 1.05rem;">讓學生了解勞動法規、工作環境安全，學習如何保護自己的勞工權利與身心健康。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 16: Historical Evolution of Co-op in Taiwan -->
+        <section class="slide" id="slide-16">
+            <div class="slide-header">
+                <span class="chapter-tag">02 / 第二節</span>
+                <h2 class="slide-title">臺灣建教合作教育的沿革發展階段</h2>
+                <p class="slide-subtitle">從政府遷臺前的萌芽，到精省後的調整，見證產學合作的法制化。</p>
+            </div>
+            <div class="slide-body">
+                <div class="col-half">
+                    <div style="background: rgba(15, 23, 42, 0.02); border: 1px solid rgba(15,23,42,0.06); padding: 1.25rem; border-radius: 16px; margin-bottom: 0.75rem;">
+                        <h4 style="color: var(--accent-indigo); font-weight: 700; margin-bottom: 0.25rem; font-size: 1.2rem;"><span class="color-emoji">🌱</span> 萌芽與奠基期 (1930s - 1967)</h4>
+                        <p style="font-size: 1.15rem; color: var(--text-secondary); line-height: 1.5;">
+                            - <strong class="highlight-yellow">建教不合作</strong>：1932年蔣公視察農業試驗場，指責「農業學校找不到農場，農場卻無人管理，乃是建教不合作」，開啟政策反思。<br>
+                            - <strong class="highlight-yellow">正式冠名</strong>：1954年訂頒「建教合作實施方案」，建教合作一詞正式入法。大甲高工、臺中高工首與電信局、電力公司開辦獎學金及委訓式專班，奠定基石。
+                        </p>
+                    </div>
+                </div>
+                <div class="col-half">
+                    <div style="background: rgba(16, 185, 129, 0.04); border: 1px solid rgba(16, 185, 129, 0.15); padding: 1.25rem; border-radius: 16px;">
+                        <h4 style="color: var(--accent-emerald); font-weight: 700; margin-bottom: 0.25rem; font-size: 1.2rem;"><span class="color-emoji">📈</span> 發展與調整期 (1968 - 2004)</h4>
+                        <p style="font-size: 1.15rem; color: var(--text-secondary); line-height: 1.5;">
+                            - <strong class="highlight-yellow">輪調式起飛</strong>：1969年指定<strong class="highlight-yellow">沙鹿高工</strong>與三光電機等廠商首創「輪調式建教合作班」，開啟工業建教熱潮。<br>
+                            - <strong class="highlight-yellow">多部會共育</strong>：1983年公布《職業訓練法》，將建教生技能培訓部分交由內政部職業訓練局主管。<br>
+                            - <strong class="highlight-yellow">勞基法衝擊</strong>：1984年《勞動基準法》實施，將建教生列為「準用技術生」，保障其工時與基本勞動環境。
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 17: Co-op Timeline & Milestones -->
+        <section class="slide" id="slide-17">
+            <div class="slide-header">
+                <span class="chapter-tag">02 / 第二節</span>
+                <h2 class="slide-title">配合產業轉型：建教合作的二次變革</h2>
+                <p class="slide-subtitle">從傳統製造重工業，大步跨入第三產業服務業之歷史關鍵點。</p>
+            </div>
+            <div class="slide-body">
+                <div class="col-half">
+                    <div style="background: rgba(15, 23, 42, 0.02); border: 1px solid rgba(15,23,42,0.06); padding: 1.5rem; border-radius: 16px; height: 100%; display: flex; flex-direction: column; justify-content: center;">
+                        <h4 style="color: var(--accent-indigo); font-weight: 700; margin-bottom: 0.5rem; font-size: 1.35rem;"><span class="color-emoji">💇</span> 變革一：美容服務業建教班試辦 (1985)</h4>
+                        <p style="font-size: 1.2rem; color: var(--text-secondary); line-height: 1.6;">
+                            為配合美髮美容產業對基層技術力與精緻服務的需求，1985年由<strong class="highlight-yellow">高鳳工家</strong>率先進行美容科輪調式建教班試辦，1986年正式核定。<br><br>
+                            這打破了建教合作「只限於工業製造業」的限制，開啟了服務業參與建教的新紀元，為美容美髮產業輸送了數以萬計的店經理與設計師。
+                        </p>
+                    </div>
+                </div>
+                <div class="col-half">
+                    <div style="background: rgba(245, 158, 11, 0.04); border: 1px solid rgba(245, 158, 11, 0.15); padding: 1.5rem; border-radius: 16px; height: 100%; display: flex; flex-direction: column; justify-content: center;">
+                        <h4 style="color: var(--accent-amber); font-weight: 700; margin-bottom: 0.5rem; font-size: 1.35rem;"><span class="color-emoji">🏪</span> 變革二：商業流通建教班創辦 (1996)</h4>
+                        <p style="font-size: 1.2rem; color: var(--text-secondary); line-height: 1.6;">
+                            1990年代臺灣便利商店（C-Store）如雨後春筍般興起。1996年教育部核准<strong class="highlight-yellow">高雄中山工商</strong>與<strong class="highlight-yellow">統一超商 (7-Eleven)</strong> 合作，首創商業經營科建教合作班。<br><br>
+                            然而，高一建教生年僅 15、16 歲，屬《勞基法》規定的童工，晚間八點後不得工作。因此，這對超商的排班管理帶來挑戰，僅允許於日間進行職場實習，促使產學管理不斷精進。
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 18: Co-op Demographic Cliff -->
+        <section class="slide" id="slide-18">
+            <div class="slide-header">
+                <span class="chapter-tag">02 / 第二節</span>
+                <h2 class="slide-title"><span class="color-emoji">⚠</span>️ 建教生總人數大崩盤與生源危機</h2>
+                <p class="slide-subtitle">最新統計揭示基層建教勞動力急劇收縮，面臨生源蒸發挑戰。</p>
+            </div>
+            <div class="slide-body">
+                <div class="col-half">
+                    <div style="background: rgba(239, 68, 68, 0.04); border: 1px dashed rgba(239, 68, 68, 0.2); padding: 1.5rem; border-radius: 16px;">
+                        <h4 style="color: var(--accent-rose); font-weight: 700; margin-bottom: 0.5rem; font-size: 1.35rem;"><span class="color-emoji">🚨</span> 建教生總人數大跌 55% (111學年度最新報告)</h4>
+                        <p style="font-size: 1.25rem; color: var(--text-secondary); line-height: 1.6; text-align: left;">
+                            - <strong class="highlight-yellow">111學年度全國建教合作班學生數</strong>：驟降至僅剩 <strong class="highlight-red-bg">7,411 人</strong> (含僑生專班)！<br>
+                            - <strong class="highlight-yellow">107學年度全國建教生總人數</strong>：高達 <strong class="highlight-yellow">16,610 人</strong>。<br><br>
+                            短短數年內，在學建教合作生總人數<strong class="highlight-yellow">腰斬暴跌超過 55%</strong>！<br>
+                            扣除專為東南亞招募的「僑生建教專班」人數（人數逐年增加），本國籍青少年選擇就讀高職建教班的人數收縮更為驚人。這反映出少子化、建教生權益保障法規趨嚴、廠商招募熱度退卻等多重挑戰。
+                        </p>
+                    </div>
+                </div>
+                <div class="col-half">
+                    <h3 style="font-size: 1.35rem; font-weight: 700; color: var(--accent-indigo); margin-bottom: 0.5rem;"><span class="color-emoji">🏃</span> 師培生的政策敏銳度</h3>
+                    <p style="font-size: 1.25rem; color: var(--text-secondary); line-height: 1.6;">
+                        建教生是許多傳統產業與服務業最仰賴的基層人力。當建教生人數崩盤，產業鏈面臨人力斷供。<br><br>
+                        未來體育教師在高中職輔導學生時，應積極評估新型的<strong class="highlight-yellow">「產學攜手 3合1 專班」</strong>或輔導學生了解<strong class="highlight-yellow">「實用技能學程」</strong>，尋找建教班之外兼顧生活扶助與技能養成的多元進路。
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 19: Landmark Legislation -->
+        <section class="slide" id="slide-19">
+            <div class="slide-header">
+                <span class="chapter-tag">02 / 第二節</span>
+                <h2 class="slide-title">歷史新頁：2017《建教生權益保障法》</h2>
+                <p class="slide-subtitle">專法保護青少女勞工，廢止「技術生」舊稱，正名為「建教生」。</p>
+            </div>
+            <div class="slide-body">
+                <div class="col-half">
+                    <div style="background: rgba(15, 23, 42, 0.02); border: 1px solid rgba(15,23,42,0.06); padding: 1.5rem; border-radius: 16px; height: 100%; display: flex; flex-direction: column; justify-content: center;">
+                        <h4 style="color: var(--accent-indigo); font-weight: 700; margin-bottom: 0.5rem; font-size: 1.35rem;"><span class="color-emoji">📜</span> 建教生權益保障專法之誕生</h4>
+                        <p style="font-size: 1.2rem; color: var(--text-secondary); line-height: 1.6;">
+                            為徹底破除過去部分不肖廠商將建教生當作「廉價勞工」、「童工剝削」的黑暗史，立法院於 2012 年底通過，並於 2017 年全面落實<strong class="highlight-yellow">《高級中等學校建教合作實施及建教生權益保障法》</strong>。<br><br>
+                            專法將財務金融大專產學案劃分開，<strong class="highlight-yellow">「建教合作」一詞自此專指高級中等學校階段</strong>。大學部的產學專案，不得再以此法規魚目混珠。
+                        </p>
+                    </div>
+                </div>
+                <div class="col-half">
+                    <div style="background: rgba(16, 185, 129, 0.04); border: 1px solid rgba(16, 185, 129, 0.15); padding: 1.5rem; border-radius: 16px; height: 100%; display: flex; flex-direction: column; justify-content: center;">
+                        <h4 style="color: var(--accent-emerald); font-weight: 700; margin-bottom: 0.5rem; font-size: 1.35rem;"><span class="color-emoji">📝</span> 核心名詞定義精準界定</h4>
+                        <p style="font-size: 1.2rem; color: var(--text-secondary); line-height: 1.5; text-align: left;">
+                            - <strong class="highlight-yellow">建教生</strong>：於學校就讀，參加建教合作計畫，在一定期間內於合作機構接受職業技能訓練，領取一定生活津貼之<strong class="highlight-yellow">在學學生</strong>。<br>
+                            - <strong class="highlight-yellow">建教合作機構</strong>：與學校簽訂建教合作契約，傳授建教生職業技能之事業機構。<br>
+                            * <strong class="highlight-yellow">政策亮點</strong>：建教生具有「學生」與「培訓勞動者」之雙重身分，不再是技術生！
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 20: Safeguarding Co-op Students -->
+        <section class="slide" id="slide-20">
+            <div class="slide-header">
+                <span class="chapter-tag">02 / 第二節</span>
+                <h2 class="slide-title">守護學生防禦線：《建教保障法》三大權益保障</h2>
+                <p class="slide-subtitle">法規明定津貼、工時上限與禁止加班，為青年勞權建構最硬底線。</p>
+            </div>
+            <div class="slide-body">
+                <div class="concept-grid" style="grid-template-columns: repeat(3, 1fr);">
+                    <div class="concept-card" style="--accent-color: var(--accent-rose);">
+                        <h3 class="concept-name" style="color: var(--accent-rose);"><span class="color-emoji">💰</span> 1. 生活津貼保障 (Wage Protection)</h3>
+                        <p class="concept-desc">
+                            - 規定建教生在合作機構受訓期間，領取之生活津貼<strong class="highlight-yellow">不得低於勞基法基本工資</strong>。<br>
+                            - 必須簽訂 tripartite (三方) 契約，廠商必須為學生投保勞工保險，不得以任何名義剋扣生活費。
+                        </p>
+                    </div>
+                    <div class="concept-card" style="--accent-color: var(--accent-amber);">
+                        <h3 class="concept-name" style="color: var(--accent-amber);">⏱️ 2. 工時與加班限制 (Hours Restriction)</h3>
+                        <p class="concept-desc">
+                            - 每日訓練工時不得超過 <strong class="highlight-yellow">8 小時</strong>，每週不得超過 <strong class="highlight-yellow">40 小時</strong>。<br>
+                            - <strong class="highlight-yellow">絕對禁止深夜訓練</strong> (晚間十點至翌日清晨六點之間不得在職場受訓)。<br>
+                            - 嚴格限制加班，保障學生充分休息與睡眠。
+                        </p>
+                    </div>
+                    <div class="concept-card" style="--accent-color: var(--accent-cyan);">
+                        <h3 class="concept-name" style="color: var(--accent-cyan);"><span class="color-emoji">🔍</span> 3. 學校與部會定期訪視 (Inspection)</h3>
+                        <p style="font-size: 1.1rem; color: var(--text-secondary); line-height: 1.5;">
+                            - 主管教育機關與勞檢單位必須定期/不定期進行職場安全訪視。<br>
+                            - 教師必須定期赴實習廠商探視學生，撰寫訪視報告。若發現廠商違反工時或剝削，學校有權立即片面終止建教契約，協助學生撤回學校。
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 21: Cooperative Education Mode 1 - 輪調式 -->
+        <section class="slide" id="slide-21">
+            <div class="slide-header">
+                <span class="chapter-tag">02 / 第二節</span>
+                <h2 class="slide-title">建教合作三大模式深解析</h2>
+                <p class="slide-subtitle">輪調式、階梯式與實習式之定義、對比與運動產業實踐。</p>
+            </div>
+            <div class="slide-body">
+                <div class="holland-container">
+                    <div class="holland-tabs" style="justify-content: center; gap: 2rem;">
+                        <button class="nav-btn" style="width: auto; height: auto; padding: 0.75rem 1.5rem; border-radius: 12px; font-size: 1.2rem;" onclick="selectCoopMode('rotation')"><span class="color-emoji">🔄</span> 1. 輪調式建教 (最主力)</button>
+                        <button class="nav-btn" style="width: auto; height: auto; padding: 0.75rem 1.5rem; border-radius: 12px; font-size: 1.2rem; border-color: var(--accent-emerald); color: var(--accent-emerald);" onclick="selectCoopMode('ladder')">🪜 2. 階梯式建教 (最推薦)</button>
+                        <button class="nav-btn" style="width: auto; height: auto; padding: 0.75rem 1.5rem; border-radius: 12px; font-size: 1.2rem; border-color: var(--accent-purple); color: var(--accent-purple);" onclick="selectCoopMode('internship')"><span class="color-emoji">💼</span> 3. 實習式建教 (最彈性)</button>
+                    </div>
+
+                    <div style="background: rgba(15, 23, 42, 0.02); border: 2px solid var(--accent-indigo); border-radius: 16px; padding: 2rem; min-height: 280px; transition: var(--transition-smooth);" id="coop-details-box">
+                        <h3 id="coop-title" style="font-size: 1.65rem; font-weight: 700; color: var(--accent-indigo); margin-bottom: 1rem;"><span class="color-emoji">🔄</span> 1. 輪調式建教合作 (Rotational Mode)</h3>
+                        <p id="coop-desc" style="font-size: 1.25rem; color: var(--text-secondary); line-height: 1.6;">
+                            *點擊上方三個按鈕，動態查閱三種建教合作模式之核心運作機制與體育實務案例！*<br><br>
+                            <strong>運作核心：</strong>以兩班為單位實施輪調，一班在校上課，另一班在建教合作機構實習。教育部規定以<strong>「三三輪調」 (每3個月輪替)</strong> 為原則，占建教生總數高達 <strong>79.1%</strong>，為最主力模式。<br><br>
+                            <strong>體育實務案例：</strong> 連鎖運動俱樂部、兒童體能中心與技術型高中合作。學生每三個月輪替，三個月在校學習解剖、運動心理，另三個月到健身中心擔任助理教練。實務上能有效平衡學生學習與企業基層勞務需求。
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 22: Slide 22 - Coop Mode 2 Deep Dive -->
+        <section class="slide" id="slide-22">
+            <div class="slide-header">
+                <span class="chapter-tag">02 / 第二節</span>
+                <h2 class="slide-title">建教模式二：階梯式建教之學術與專業成熟度</h2>
+                <p class="slide-subtitle">高一高二奠定紮實專業，高三全年赴職場進行綜合性實務訓練。</p>
+            </div>
+            <div class="slide-body">
+                <div class="col-half">
+                    <div style="background: rgba(16, 185, 129, 0.04); border: 1px solid rgba(16, 185, 129, 0.15); padding: 1.5rem; border-radius: 16px;">
+                        <h4 style="color: var(--accent-emerald); font-weight: 700; margin-bottom: 0.5rem; font-size: 1.35rem;"><span class="color-emoji">🏆</span> 階梯式 (Ladder Mode) 的優勢</h4>
+                        <p style="font-size: 1.2rem; color: var(--text-secondary); line-height: 1.6;">
+                            - <strong class="highlight-yellow">技能成熟度高</strong>：學生進入職場時已滿 17 歲，且經過校內 2 年完整的理論及基礎實作訓練，不再是白紙一張，能勝任更具技術性的工作。<br>
+                            - <strong class="highlight-yellow">身心發展健全</strong>：高三階段心理素質與抗壓性較佳，能快速適應職場氛圍與人際應對，深受高品質廠商青睞。
+                        </p>
+                    </div>
+                </div>
+                <div class="col-half">
+                    <h3 style="font-size: 1.35rem; font-weight: 700; color: var(--accent-indigo); margin-bottom: 0.5rem;"><span class="color-emoji">🏋</span>️ 運動醫學與健康指導的「階梯」實踐</h3>
+                    <p style="font-size: 1.25rem; color: var(--text-secondary); line-height: 1.6; margin-bottom: 0.5rem;">
+                        <strong>體育實務連結：</strong><br>
+                        體育高職與專業連鎖運動物理治療/防護中心合辦階梯式建教班。<br><br>
+                        - <strong class="highlight-yellow">高一高二</strong>：在校內「運動防護類產線基地」學習貼紮、軟組織鬆動理論與智慧評測儀器。<br>
+                        - <strong class="highlight-yellow">高三整年</strong>：進入運動防護中心，協助防護師進行高齡者復健指導、校隊疲勞消除包紮。<br>
+                        這為選手提供極高層次的專業技術累積，徹底擺脫「流水線工廠」的廉價代工宿命！
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 23: Slide 23 - Coop Mode 3 Deep Dive -->
+        <section class="slide" id="slide-23">
+            <div class="slide-header">
+                <span class="chapter-tag">02 / 第二節</span>
+                <h2 class="slide-title">建教模式三：實習式建教與產學攜手專班銜接</h2>
+                <p class="slide-subtitle">利用寒暑假或學期末彈性抽離 6 至 8 週，靈活調整課程架構。</p>
+            </div>
+            <div class="slide-body">
+                <div class="col-half">
+                    <div style="background: rgba(15, 23, 42, 0.02); border: 1px solid rgba(15,23,42,0.06); padding: 1.5rem; border-radius: 16px; height: 100%; display: flex; flex-direction: column; justify-content: center;">
+                        <h4 style="color: var(--accent-purple); font-weight: 700; margin-bottom: 0.5rem; font-size: 1.35rem;"><span class="color-emoji">⚡</span> 實習式 (Internship Mode) 政策定位</h4>
+                        <p style="font-size: 1.2rem; color: var(--text-secondary); line-height: 1.6;">
+                            實習式建教不調整高職的一般課程計畫。通常在高三下學期，由學校進行廠商媒合，以抽離式方式讓學生赴建教合作機構實習 6-8 週。<br><br>
+                            主要配合教育部與經濟部推動的<strong class="highlight-yellow">「產學攜手合作計畫」</strong>專班，作為高職銜接四技二專、提早鎖定合作廠商的「適應期」媒合手段。
+                        </p>
+                    </div>
+                </div>
+                <div class="col-half">
+                    <h3 style="font-size: 1.35rem; font-weight: 700; color: var(--accent-cyan); margin-bottom: 0.5rem;"><span class="color-emoji">🏄</span> 體育與休閒探險營隊的暑期媒合</h3>
+                    <p style="font-size: 1.25rem; color: var(--text-secondary); line-height: 1.6; margin-bottom: 0.5rem;">
+                        <strong>體育實務連結：</strong><br>
+                        體育高職與連鎖水上運動俱樂部、暑期青少年戶外探索營隊進行「實習式建教」合作。<br><br>
+                        利用高二、高三暑假期間，整班抽出至基地實習 8 週，擔任救生員助教、露營引導員、獨木舟教練助理。<br>
+                        學生在暑期尖峰獲取優渥生活津貼，廠商亦解決了旺季人力缺口，是互利共贏的彈性典型。
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 24: High School Sports & Athletic Co-op -->
+        <section class="slide" id="slide-24">
+            <div class="slide-header">
+                <span class="chapter-tag">02 / 第二節</span>
+                <h2 class="slide-title">體育建教合作新展望：打破傳統象牙塔體制</h2>
+                <p class="slide-subtitle">運動班選手如何藉由《建教生權益保障法》開創多元生涯退軌機制？</p>
+            </div>
+            <div class="slide-body">
+                <div class="col-half">
+                    <div style="background: rgba(15, 23, 42, 0.02); border: 1px solid rgba(15,23,42,0.06); padding: 1.5rem; border-radius: 16px;">
+                        <h4 style="color: var(--accent-indigo); font-weight: 700; margin-bottom: 0.5rem; font-size: 1.35rem;"><span class="color-emoji">🔒</span> 昔日體育選手的「單軌升學困境」</h4>
+                        <p style="font-size: 1.2rem; color: var(--text-secondary); line-height: 1.6;">
+                            許多中學基層選手，過度將精力投入專項運動術科。一旦遭遇運動傷害、競技巔峰已過或家庭突逢變故，往往面臨升學與就業兩頭空的殘酷現實。<br><br>
+                            「建教合作班」提供了一條安全的生涯「變軌」道路。
+                        </p>
+                    </div>
+                </div>
+                <div class="col-half">
+                    <div style="background: rgba(16, 185, 129, 0.04); border: 1px solid rgba(16, 185, 129, 0.15); padding: 1.5rem; border-radius: 16px;">
+                        <h4 style="color: var(--accent-emerald); font-weight: 700; margin-bottom: 0.5rem; font-size: 1.35rem;"><span class="color-emoji">🔓</span> 當代「體育建教專班」之開創構想</h4>
+                        <p style="font-size: 1.2rem; color: var(--text-secondary); line-height: 1.6; text-align: left;">
+                            - <strong class="highlight-yellow">合作廠家對接</strong>：高職體育學群與喬山健康科技 (Johnson)、巨大集團 (Giant) 等運動器材製造龍頭辦理建教班。<br>
+                            - <strong class="highlight-yellow">技能養成</strong>：學生在校學習健身器材組裝與維修、電子互聯介面、可穿戴式心率研發。<br>
+                            - <strong class="highlight-yellow">生活與學位雙保障</strong>：獲得基本工資以上生活津貼，畢業後直升科技大學，兼顧運動訓練與職涯技術保障！
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 25: Section 2 Summary -->
+        <section class="slide" id="slide-25">
+            <div class="slide-header">
+                <span class="chapter-tag">第二節小結</span>
+                <h2 class="slide-title">第二節小結：以生為本的產學合作共榮地圖</h2>
+                <p class="slide-subtitle">建教合作教育的最終精神：維護勞動尊嚴，落實務實共育。</p>
+            </div>
+            <div class="slide-body">
+                <table class="psycho-table">
+                    <thead>
+                        <tr>
+                            <th>維度</th>
+                            <th>核心策略與政策精髓</th>
+                            <th>健康體育師培生的具體教學與責任</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td style="color: var(--accent-indigo); font-weight: bold;">一、理論與價值</td>
+                            <td>結合在職訓練系統（杜威「在職業中訓練」）。體現學術、生涯、經濟、成熟與社會認識之五大核心價值。</td>
+                            <td>輔導選手時，釐清「實務學習」並非放棄學業，而是透過在職體驗，加速個體心智成熟與生涯定向。</td>
+                        </tr>
+                        <tr>
+                            <td style="color: var(--accent-emerald); font-weight: bold;">二、專法與權益</td>
+                            <td>依《建教保障法》全面實施三方契約。嚴格規範基本薪資生活津貼、工時上限（8小時）與禁止深夜加班。</td>
+                            <td>體育教師在擔任建教訪視教師時，必須熟稔此專法，主動監督合作廠商排班，確保學生的勞權與健康安全。</td>
+                        </tr>
+                        <tr>
+                            <td style="color: var(--accent-cyan); font-weight: bold;">三、模式對比</td>
+                            <td>輪調式（3-3輪調，占79%為大宗）、階梯式（一二年級在校、三年級實習，最推薦）、實習式（配合產攜彈性媒合）。</td>
+                            <td>依學生家庭經濟與天賦成熟度，彈性輔導選讀。對於清寒選手，<strong class="highlight-yellow">輪調式建教</strong>是極佳的邊讀書邊賺錢之避風港。</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Slide 26: Junior High School Arts & Crafts Education -->
+        <section class="slide" id="slide-26">
+            <div class="slide-header">
+                <span class="chapter-tag">03 / 第三節</span>
+                <h2 class="slide-title">第三節：國中技藝教育之適性試探與法令</h2>
+                <p class="slide-subtitle">國民中學實施已近五十年，落實多元智慧，多實作、少理論的啟蒙教育。</p>
+            </div>
+            <div class="slide-body">
+                <div class="col-half">
+                    <div style="background: rgba(15, 23, 42, 0.02); border: 1px solid rgba(15,23,42,0.06); padding: 1.5rem; border-radius: 16px;">
+                        <h4 style="color: var(--accent-indigo); font-weight: 700; margin-bottom: 0.5rem; font-size: 1.35rem;"><span class="color-emoji">📜</span> 2015年《國民中學技藝教育實施辦法》</h4>
+                        <p style="font-size: 1.2rem; color: var(--text-secondary); line-height: 1.6;">
+                            依據《技術及職業教育法》第10條訂定。針對國民中學三年級有技藝傾向或學習興趣之學生，實施適性職業試探。<br><br>
+                            - <strong class="highlight-yellow">核心精神</strong>：<strong class="highlight-yellow">實作多於理論，多一些實務學習</strong>。<br>
+                            - <strong class="highlight-yellow">課程目標</strong>：協助學生適應個人興趣，加深對職業生涯的認識，並提早建立工作倫理與職業道德。
+                        </p>
+                    </div>
+                </div>
+                <div class="col-half">
+                    <h3 style="font-size: 1.35rem; font-weight: 700; color: var(--accent-cyan); margin-bottom: 0.5rem;"><span class="color-emoji">🏄</span> 體育教師在國中技藝的發掘責任</h3>
+                    <p style="font-size: 1.25rem; color: var(--text-secondary); line-height: 1.6; margin-bottom: 0.5rem;">
+                        <strong>體育教師生涯輔導祕訣：</strong><br>
+                        在國中三年級，體育教師可主動推薦班上活潑好動、手眼協調度高、但不適應教室學科筆試的學生參與「國中技藝課程」。<br><br>
+                        透過親手實作的職群課程（如餐旅、家政、電機電子），激發學生的適性潛能，並鎖定高職的「實用技能學程」升學路徑。
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 27: Junior High Arts & Crafts Implementation -->
+        <section class="slide" id="slide-27">
+            <div class="slide-header">
+                <span class="chapter-tag">03 / 第三節</span>
+                <h2 class="slide-title">國中技藝教育之自辦式、合作式與 14 大職群</h2>
+                <p class="slide-subtitle">彈性彈性的學習方式，提供國三學生多元試探的黃金機會。</p>
+            </div>
+            <div class="slide-body">
+                <div class="col-half">
+                    <div style="background: rgba(15, 23, 42, 0.02); border: 1px solid rgba(15,23,42,0.06); padding: 1.5rem; border-radius: 16px;">
+                        <h4 style="color: var(--accent-indigo); font-weight: 700; margin-bottom: 0.5rem; font-size: 1.35rem;"><span class="color-emoji">🚂</span> 兩大實施辦理方式</h4>
+                        <p style="font-size: 1.15rem; color: var(--text-secondary); line-height: 1.5; text-align: left;">
+                            1. <strong class="highlight-yellow">自辦式</strong>：由國民中學獨立辦理，利用校內師資與既有設備，上課地點在國中校內。<br>
+                            2. <strong class="highlight-yellow">合作式</strong>：由國中與鄰近國中、高職、科大、職業訓練機構或民間法人合作辦理。學生每週固定時間至合作學校（如高職實習工場）接受專業指導。軟硬體資源互補。
+                        </p>
+                    </div>
+                    <div style="background: rgba(158, 11, 15, 0.02); border: 1px solid rgba(158, 11, 15, 0.05); padding: 1rem; border-radius: 12px; font-size: 1.15rem; color: var(--text-secondary); margin-top: 0.5rem;">
+                        <span class="color-emoji">💡</span> <strong>14大職群分類</strong>：機械、動力機械、電機電子、土木建築、商業、家政、餐旅、食品、藝術、設計、農業、化工、海事、水產（另有<strong class="highlight-yellow">醫護職群試辦中</strong>）。
+                    </div>
+                </div>
+                <div class="col-half">
+                    <div style="background: rgba(168, 85, 247, 0.04); border: 1px solid rgba(168, 85, 247, 0.15); padding: 1.5rem; border-radius: 16px; height: 100%; display: flex; flex-direction: column; justify-content: center;">
+                        <h4 style="color: var(--accent-purple); font-weight: 700; margin-bottom: 0.5rem; font-size: 1.35rem;"><span class="color-emoji">🕒</span> 抽離與專班彈性授課</h4>
+                        <p style="font-size: 1.2rem; color: var(--text-secondary); line-height: 1.5; text-align: left;">
+                            - <strong class="highlight-yellow">抽離式</strong>：學生每週於固定課程時間（每週 3 至 12 節）單獨抽出至技藝教室或高職上課，原班級依課表授課。每班 15 至 35 人。<br>
+                            - <strong class="highlight-yellow">專案編班 (專班)</strong>：將全校對技藝有興趣的學生單獨編成一個完整班級（每週選修 7 至 14 節技藝課程），進行全方位技能扎根。
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 28: Label Elimination in Arts & Crafts -->
+        <section class="slide" id="slide-28">
+            <div class="slide-header">
+                <span class="chapter-tag">03 / 第三節</span>
+                <h2 class="slide-title">消除「不愛讀書」的標籤：技藝教育的人本輔導設計</h2>
+                <p class="slide-subtitle">反思早期專班制度帶來的社會刻板標籤，建立多元智慧適性評價。</p>
+            </div>
+            <div class="slide-body">
+                <div class="col-half">
+                    <div style="background: rgba(15, 23, 42, 0.02); border: 1px solid rgba(15,23,42,0.06); padding: 1.5rem; border-radius: 16px;">
+                        <h4 style="color: var(--accent-indigo); font-weight: 700; margin-bottom: 0.5rem; font-size: 1.35rem;"><span class="color-emoji">⚠</span>️ 早期「專案編班」的標籤化創傷</h4>
+                        <p style="font-size: 1.2rem; color: var(--text-secondary); line-height: 1.6;">
+                            早期國中技藝班採取「整班集中編班」，在升學主義高漲的校園氛圍下，容易被全校師生貼上「不喜歡讀書」、「放牛班」的負面標籤，損害學生的自信心與人格健全成長。
+                        </p>
+                    </div>
+                </div>
+                <div class="col-half">
+                    <div style="background: rgba(16, 185, 129, 0.04); border: 1px solid rgba(16, 185, 129, 0.15); padding: 1.5rem; border-radius: 16px;">
+                        <h4 style="color: var(--accent-emerald); font-weight: 700; margin-bottom: 0.5rem; font-size: 1.35rem;"><span class="color-emoji">🛡</span>️ 當代「人本抽離式」的輔導機制</h4>
+                        <p style="font-size: 1.25rem; color: var(--text-secondary); line-height: 1.6; text-align: left;">
+                            - <strong class="highlight-yellow">打破標籤</strong>：現行多採「抽離式上課」，學生平常依然在原普通班級上課、考試，僅在技藝課時抽出。這確保了同儕社交完整，消除標籤效應。<br>
+                            - <strong class="highlight-yellow">體育教師輔導觀</strong>：運動專長學生同樣容易被貼上「四肢發達、頭腦簡單」的標籤。教師應積極引導孩子建立「動手操作實作」也是一種卓越智能的觀念，重建其學習信心。
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 29: Practical Skills Program -->
+        <section class="slide" id="slide-29">
+            <div class="slide-header">
+                <span class="chapter-tag">03 / 第三節</span>
+                <h2 class="slide-title">實用技能學程：免納學雜費的就學避風港</h2>
+                <p class="slide-subtitle">國教署補助政策，旨在強化實務技能，培育基礎產業實用技術人才。</p>
+            </div>
+            <div class="slide-body">
+                <div class="col-half">
+                    <div style="background: rgba(15, 23, 42, 0.02); border: 1px solid rgba(15,23,42,0.06); padding: 1.5rem; border-radius: 16px; height: 100%; display: flex; flex-direction: column; justify-content: center;">
+                        <h4 style="color: var(--accent-indigo); font-weight: 700; margin-bottom: 0.5rem; font-size: 1.35rem;"><span class="color-emoji">💰</span> 實用技能學程「免學雜費」福利</h4>
+                        <p style="font-size: 1.2rem; color: var(--text-secondary); line-height: 1.6;">
+                            依據國教署作業要點規定，凡具中華民國國籍、就讀公私立實用技能學程之學生：<br>
+                            - <strong class="highlight-yellow">全面免納學費</strong>！<br>
+                            - <strong class="highlight-yellow">免納雜費</strong> (由政府依公告數額補助學校)！<br><br>
+                            這為家境經濟困難、清寒弱勢的國中畢業生提供了一條幾乎零負擔的求學與技術扎根出路，且招生名額不受「免試就學區」之限制！
+                        </p>
+                    </div>
+                </div>
+                <div class="col-half">
+                    <div style="background: rgba(245, 158, 11, 0.04); border: 1px solid rgba(245, 158, 11, 0.15); padding: 1.5rem; border-radius: 16px; height: 100%; display: flex; flex-direction: column; justify-content: center;">
+                        <h4 style="color: var(--accent-amber); font-weight: 700; margin-bottom: 0.5rem; font-size: 1.35rem;"><span class="color-emoji">🛠</span>️ 實用技能 14 群 58 科別架構</h4>
+                        <p style="font-size: 1.15rem; color: var(--text-secondary); line-height: 1.5; text-align: left;">
+                            涵蓋機械板金、汽車修護、水電技術、文書處理、廣告技術、寵物經營、美容造型、餐飲技術等 58 個高度實用科別。<br><br>
+                            <span class="color-emoji">💡</span> <strong>體育清寒弱勢生輔導案例：</strong> 體育班中家庭清寒的基層選手，高職升學時若輔導其選讀「實用技能學程—餐飲技術科」或「休閒農業科」，既免學雜費，又能利用課餘時間進行運動訓練，完美解決了家境困難與生涯發展之摩擦！
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 30: Career Experience in Practical Skills -->
+        <section class="slide" id="slide-30">
+            <div class="slide-header">
+                <span class="chapter-tag">03 / 第三節</span>
+                <h2 class="slide-title">實用技能學程之「職涯體驗」與「業界協同」</h2>
+                <p class="slide-subtitle">強調務實致用，規定在學期間必須辦理實地職場探索與抵免學分。</p>
+            </div>
+            <div class="slide-body">
+                <div class="col-half">
+                    <div style="background: rgba(15, 23, 42, 0.02); border: 1px solid rgba(15,23,42,0.06); padding: 1.5rem; border-radius: 16px;">
+                        <h4 style="color: var(--accent-indigo); font-weight: 700; margin-bottom: 0.5rem; font-size: 1.35rem;"><span class="color-emoji">🚗</span> 兩大職涯體驗實施管道</h4>
+                        <p style="font-size: 1.2rem; color: var(--text-secondary); line-height: 1.6; text-align: left;">
+                            - <strong class="highlight-yellow">校外職場參觀</strong>：於上課期間辦理。半日活動採計為 4 節，全日活動採計為 7 節。帶學生親自走入生產第一線。<br>
+                            - <strong class="highlight-yellow">業界專家授課</strong>：邀請業界專業人士至校協同授課。日間上課班級業界授課時數不得超過該學期應上課節數 <strong class="highlight-yellow">1/3</strong> (且每位業師總節數不得超過 6 節)；夜間班級則不得超過 <strong class="highlight-yellow">2/3</strong>！
+                        </p>
+                    </div>
+                </div>
+                <div class="col-half">
+                    <div style="background: rgba(16, 185, 129, 0.04); border: 1px solid rgba(16, 185, 129, 0.15); padding: 1.5rem; border-radius: 16px;">
+                        <h4 style="color: var(--accent-emerald); font-weight: 700; margin-bottom: 0.5rem; font-size: 1.35rem;"><span class="color-emoji">📝</span> 在職夜間部學分抵免機制</h4>
+                        <p style="font-size: 1.25rem; color: var(--text-secondary); line-height: 1.6;">
+                            針對實用技能學程夜間上課班級（實習進修部）的在職員工學生，大會提供<strong class="highlight-yellow">「在學期間職場經驗抵免學分」</strong>之彈性福利！<br><br>
+                            只要學生目前的工作與所讀科別密切相關，即可於每學期初提出申請，抵免實習學分。此政策極具人性關懷，大大減輕了半工半讀技術青年的修業負擔。
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 31: Section 3 Summary -->
+        <section class="slide" id="slide-31">
+            <div class="slide-header">
+                <span class="chapter-tag">第三節小結</span>
+                <h2 class="slide-title">第三節小結：國中試探與高職技能銜接地圖</h2>
+                <p class="slide-subtitle">幫助有動手實作興趣的學子適性發揮，成就人人有技術的永續社會。</p>
+            </div>
+            <div class="slide-body">
+                <table class="psycho-table">
+                    <thead>
+                        <tr>
+                            <th>維度</th>
+                            <th>核心策略與政策精髓</th>
+                            <th>健康體育師培生的具體教學與責任</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td style="color: var(--accent-indigo); font-weight: bold;">一、國中技藝</td>
+                            <td>依《國中技藝教育實施辦法》進行試探教育（自辦與合作式，14大職群），消除專班標籤化，落實多元智慧。</td>
+                            <td>未來教師在擔任中學導師時，應積極輔導有專長偏向的孩子參與技藝試探，破除單一升學直達車觀念。</td>
+                        </tr>
+                        <tr>
+                            <td style="color: var(--accent-emerald); font-weight: bold;">二、實用技能</td>
+                            <td>國教署作業要點：14群58科別。對象享有免學費、免雜費之就學扶助，招生名額不受免試學區規範。</td>
+                            <td>為班級中家庭經濟弱勢、清寒的運動員學生，主動對接並輔導選讀此學程，既能免學費負擔，又能習得一技之長自立。</td>
+                        </tr>
+                        <tr>
+                            <td style="color: var(--accent-cyan); font-weight: bold;">三、職涯體驗</td>
+                            <td>規定實施校外職場參觀與業界專家協同授課（最高1/3時數），夜間班級在職職場經驗得抵免學分。</td>
+                            <td>引導學生在職涯體驗中寫下實務日誌，與運動科學、健身行銷等真實職位對接，累積即戰力就業經驗。</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Slide 32: Sports Pedagogy & Case Study Lesson Plan -->
+        <section class="slide" id="slide-32">
+            <div class="slide-header">
+                <span class="chapter-tag">師培生教案指引</span>
+                <h2 class="slide-title">「中學技職進路與生涯變軌」中等學校教案設計</h2>
+                <p class="slide-subtitle">未來體育教師如何帶領中學生理解技高分流、建教保障與多元升學？</p>
+            </div>
+            <div class="slide-body">
+                <div class="col-half">
+                    <div style="background: rgba(16, 185, 129, 0.04); border: 1px dashed rgba(16, 185, 129, 0.2); padding: 1.5rem; border-radius: 16px;">
+                        <h4 style="color: var(--accent-emerald); font-weight: 700; margin-bottom: 0.5rem; font-size: 1.35rem;"><span class="color-emoji">📋</span> 高中/高職生涯規劃科課堂三節課設計</h4>
+                        <p style="font-size: 1.2rem; color: var(--text-secondary); line-height: 1.5; text-align: left;">
+                            - <strong class="highlight-yellow">第一節課：我的15大群科特搜任務</strong><br>
+                            解讀技術型高中的專業群科大類，引導學生查閱「特色招生甄選入學」簡章，進行適性職群模擬選配。<br>
+                            - <strong class="highlight-yellow">第二節課：建教生保護者聯盟！</strong><br>
+                            研讀《建教生權益保障法》三大權益。分組角色扮演：當建教生遭遇深夜加班或剋扣津貼，我們如何依法保護自己？<br>
+                            - <strong class="highlight-yellow">第三節課：國中技藝與免學費避風港</strong><br>
+                            認識「國中技藝教育」之自辦與合作式試探。探索「實用技能學程」免學雜費與職涯體驗，為弱勢選手規劃生涯安全網。
+                        </p>
+                    </div>
+                </div>
+                <div class="col-half">
+                    <h3 style="font-size: 1.35rem; font-weight: 700; color: var(--text-primary); margin-bottom: 0.5rem;"><span class="color-emoji">💡</span> 體育教師的實踐叮嚀</h3>
+                    <ul class="point-list" style="gap: 0.5rem;">
+                        <li><strong>破除普通大學通膨迷思：</strong> 引導班上基層選手明白，高職與科技大學的「技優甄審」加分或特色招生，是極佳的避開學科弱勢、以專長術科加值的黃金進路。</li>
+                        <li><strong>做弱勢選手最硬的靠山：</strong> 對於遭逢傷退或家庭經濟劇變的選手，教師應如數家珍般運用「輪調式建教班」或「免學雜費實用技能學程」等法規工具，為他撐起生涯安全網。</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 33: Conclusion -->
+        <section class="slide" id="slide-33">
+            <div class="slide-header">
+                <span class="chapter-tag">09 / 結語與反思</span>
+                <h2 class="slide-title">落實務實致用，共育技高運動少子化衝擊</h2>
+                <p class="slide-subtitle">技術高中與建教合作的靈魂：務實致用為骨，人本關懷為肉，適性發展為魂！</p>
+            </div>
+            <div class="slide-body">
+                <div class="col-half">
+                    <div class="quote-card" style="border-left-color: var(--accent-purple);">
+                        <p class="quote-text">「我們唯有釐清技職教育的本質為何、技職學生的真實需求為何，方能找回技職教育的家，找回健全發展的道路。」</p>
+                        <p class="quote-author">— 施信華 等《當代職業教育與訓練》</p>
+                    </div>
+                    <div style="background: rgba(15, 23, 42, 0.02); border: 1px solid rgba(15,23,42,0.06); padding: 1.25rem; border-radius: 16px;">
+                        <h4 style="font-size: 1.2rem; color: var(--text-primary); margin-bottom: 0.5rem;"><span class="color-emoji">📌</span> 本章三大核心 takeaway：</h4>
+                        <ul class="point-list" style="gap: 0.25rem; font-size: 1.15rem;">
+                            <li><strong>1. 面對人口斷崖積極適性分流：</strong> 高職面臨統測考生暴跌海嘯，必須精實辦理特色招生，以實務即戰力與特色課程吸睛。</li>
+                            <li><strong>2. 堅守建教勞權守護弱勢學子：</strong> 熟稔《建教生權益保障法》，提供基本工資、安全環境與身心保護，維護學生的勞動尊嚴。</li>
+                            <li><strong>3. 落實實務探索與終身技術回流：</strong> 健全國中技藝與實用學程，在職涯體驗與專家授課中，開創真正的務實致用生涯。</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-half" style="justify-content: space-around;">
+                    <div style="background: rgba(30, 64, 175, 0.04); border: 1px dashed rgba(30, 64, 175, 0.2); padding: 1.5rem; border-radius: 16px; text-align: center;">
+                        <h3 style="font-size: 1.35rem; color: var(--accent-indigo); margin-bottom: 0.5rem; font-weight: 700;"><span class="color-emoji">🏫</span> 國立體大師培生終極思辨</h3>
+                        <p style="font-size: 1.2rem; color: var(--text-secondary); line-height: 1.5; text-align: left;">
+                            1. 面對最新統計中技術型高中與普通高中學生比例的<strong class="highlight-yellow">50.7% : 38.2% 大翻轉</strong>，以及統測報考人數<strong class="highlight-yellow">大崩盤至 66,311 人</strong>，身為未來的體育教師，您會如何利用「特色招生」及「技優甄審」，協助班上不善學科的國中選手，找到高職與頂尖科大的升學坦途？<br><br>
+                            2. 當您班上的基層選手學生受傷面臨競技轉型，且面臨家庭清寒困境時，您會如何規劃「階梯式建教」與「免學雜費實用技能學程」的職涯體驗，為他的人生開闢第二條技術加值坦途？
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <!-- Presentation Footer & Controls -->
+    <footer class="presentation-footer">
+        <div class="keyboard-help">
+            <span class="keyboard-key">←</span>
+            <span class="keyboard-key">→</span>
+            <span>或</span>
+            <span class="keyboard-key">空白鍵</span>
+            <span>鍵盤控制</span>
+        </div>
+        
+        <div class="progress-container">
+            <div class="progress-bar" id="progress-bar"></div>
+        </div>
+        
+        <div class="navigation-controls">
+            <span class="slide-counter" id="slide-counter">01 / 33</span>
+            <button class="nav-btn" id="prev-btn" disabled aria-label="上一頁">
+                <svg viewBox="0 0 24 24"><path d="M15.41 7.41L14 6l-6 6 6 6 1.41-1.41L10.83 12z"/></svg>
+            </button>
+            <button class="nav-btn" id="next-btn" aria-label="下一頁">
+                <svg viewBox="0 0 24 24"><path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z"/></svg>
+            </button>
+        </div>
+    </footer>
+
+    <script src="script_ch4.js?v=1.0.2"></script>
+</body>
+</html>

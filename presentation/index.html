@@ -1,0 +1,1008 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>第一章 當代技術及職業教育 - 當代職業教育與訓練簡報 (國立體育大學師培中心專用)</title>
+    <link rel="stylesheet" href="style.css?v=1.0.2">
+</head>
+<body>
+    <!-- Background Glows -->
+    <div class="glow-orb orb-1"></div>
+    <div class="glow-orb orb-2"></div>
+    <div class="glow-orb orb-3"></div>
+
+    <!-- Section Navigation Bar (快速分頁與節切換導覽) -->
+    <header class="section-nav">
+        <!-- Chapter Switcher -->
+        <div class="chapter-switch">
+            <a href="index.html" class="chapter-switch-btn active"><span class="color-emoji">📕</span> 第一章：技職導論</a>
+            <a href="chapter2.html" class="chapter-switch-btn"><span class="color-emoji">📙</span> 第二章：技術訓練</a>
+            <a href="chapter3.html" class="chapter-switch-btn"><span class="color-emoji">📘</span> 第三章：產業人資</a>
+            <a href="chapter4.html" class="chapter-switch-btn"><span class="color-emoji">📗</span> 第四章：技術高中</a>
+            <a href="chapter5.html" class="chapter-switch-btn"><span class="color-emoji">📔</span> 第五章：課程與變革</a>
+        </div>
+        <button class="section-nav-btn active" data-target-slide="0"><span class="color-emoji">📌</span> 第一節：技職哲學</button>
+        <button class="section-nav-btn" data-target-slide="13"><span class="color-emoji">📊</span> 第二節：技職政策</button>
+        <button class="section-nav-btn" data-target-slide="25"><span class="color-emoji">⚖</span>️ 第三節：技職法令</button>
+        <button class="section-nav-btn" data-target-slide="31"><span class="color-emoji">🏫</span> 教學與總結</button>
+    </header>
+
+    <!-- Dynamic Secondary Slide Paging Navigation (依照節快速分頁) -->
+    <div class="sub-nav-container" id="sub-nav-container"></div>
+
+    <div class="presentation-container">
+        
+        <!-- Slide 1: Cover -->
+        <section class="slide active" id="slide-1">
+            <div class="cover-layout">
+                <div class="cover-badge">國立體育大學 師資培育中心</div>
+                <h1 class="cover-title" style="font-size: 3.1rem;">當代職業教育與訓練<br><span style="font-size: 2.1rem; color: var(--accent-indigo);">第一章：臺灣當代技術及職業教育</span></h1>
+                <p class="cover-desc">專為健康與體育領域教師、專任運動教練及體育班生涯導師設計的技職哲學、政策與法令全景簡報</p>
+                <div class="cover-meta">
+                    <div class="cover-meta-item">授課學科：<strong>生涯規劃及職業教育與訓練</strong></div>
+                    <div class="cover-meta-item">簡報規格：<strong>33 頁全新教科書實踐導向版</strong></div>
+                    <div class="cover-meta-item">核心關懷：<strong>教育哲學流派、政策五大演化與技職專法結構</strong></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 2: Educational Context & NTSU Pedagogy -->
+        <section class="slide" id="slide-2">
+            <div class="slide-header">
+                <span class="chapter-tag">師培專題導論</span>
+                <h2 class="slide-title">技職基本哲學、法令與中學體育生涯輔導</h2>
+                <p class="slide-subtitle">為什麼國立體大師培生必須深刻掌握「技職教育哲學、政策與法令」？</p>
+            </div>
+            <div class="slide-body">
+                <div class="col-half">
+                    <div style="background: rgba(15, 23, 42, 0.02); border: 1px solid rgba(15,23,42,0.05); padding: 1.5rem; border-radius: 16px;">
+                        <h4 style="color: var(--accent-indigo); font-weight: 700; margin-bottom: 0.5rem;"><span class="color-emoji">🏫</span> 生涯規劃與適性分流的起跑點</h4>
+                        <p style="font-size: 1.25rem; color: var(--text-secondary); line-height: 1.6;">
+                            作為未來中等體育教師，您所帶領的學生中，有很大一部分會進入<strong class="highlight-yellow">技術型高中（高職）</strong>就讀。若對臺灣技職教育的<strong class="highlight-yellow">政策演進脈絡</strong>、<strong class="highlight-yellow">哲學流派思維</strong>與<strong class="highlight-yellow">《技術及職業教育法》</strong>一無所知，將難以在生涯規劃科中給予選手適性輔導，更無法合法地為學生爭取與運動產業對接的實習保障。
+                        </p>
+                    </div>
+                </div>
+                <div class="col-half">
+                    <ul class="point-list" style="gap: 0.5rem;">
+                        <li><strong>建立宏觀適性育才思維：</strong> 洞悉精華主義與進步主義哲學，引導術科與學科偏廢的體育選手「做中學」，重建尊嚴與自信。</li>
+                        <li><strong>掌握技職法令的紅利防線：</strong> 熟知《技職法》的實習課程評量與協同教學法規，依法爭取業界教練協同教學，並嚴密守護學生安全。</li>
+                        <li><strong>破除重學術輕技術之盲點：</strong> 以政策綱領之三大目標，協助家長破除盲目追求升學普高的通膨迷思，開闢運動學子多元出路。</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 3: Chapter Roadmap -->
+        <section class="slide" id="slide-3">
+            <div class="slide-header">
+                <span class="chapter-tag">章節架構地圖</span>
+                <h2 class="slide-title">第一章 核心知識地圖與導讀說明</h2>
+                <p class="slide-subtitle">本章依據教科書脈絡，分為三大核心板塊：哲學、政策與法令。</p>
+            </div>
+            <div class="slide-body">
+                <div class="concept-grid" style="grid-template-columns: repeat(3, 1fr);">
+                    <div class="concept-card" style="--accent-color: var(--accent-indigo);">
+                        <div class="concept-icon"><span class="color-emoji">📌</span></div>
+                        <h3 class="concept-name">第一節：技術及職業教育哲學</h3>
+                        <p class="concept-desc">從哲學與教育的廣義狹義定義出發，剖析永恆、精華、進步、重建、存在與行為主義六大哲學對接，透視AI科技時代的當代哲學觀。</p>
+                    </div>
+                    <div class="concept-card" style="--accent-color: var(--accent-emerald);">
+                        <div class="concept-icon"><span class="color-emoji">📊</span></div>
+                        <h3 class="concept-name">第二節：技術及職業教育政策</h3>
+                        <p class="concept-desc">梳理光復後臺灣政策的「建構、成長、興盛、解構、重構」五大演進階段，剖析少子化校數失衡問題，提出務實致用之策略。</p>
+                    </div>
+                    <div class="concept-card" style="--accent-color: var(--accent-purple);">
+                        <div class="concept-icon"><span class="color-emoji">⚖</span>️</div>
+                        <h3 class="concept-name">第三節：技術及職業教育法令</h3>
+                        <p class="concept-desc">追溯近三十年之立法歷程，深入解讀2015年《技術及職業教育法》29條母法核心條款，及實習評量、業界專家等相關子法。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 4: Defining Philosophy, Education, and Philosophy of Ed -->
+        <section class="slide" id="slide-4">
+            <div class="slide-header">
+                <span class="chapter-tag">01 / 第一節</span>
+                <h2 class="slide-title">哲學、教育與教育哲學的根本定義</h2>
+                <p class="slide-subtitle">理清基礎概念，是建立技術型中學教育世界觀的必經之路。</p>
+            </div>
+            <div class="slide-body">
+                <div class="col-half">
+                    <div class="quote-card" style="border-left-color: var(--accent-indigo); margin-bottom: 1rem;">
+                        <p class="quote-text">「哲學是應用思考和合情理的方法研究萬物現象的原理。而教育，則是漸進求好、追求個人與社群生活不懈改善的歷程。」</p>
+                        <p class="quote-author">— 施信華 等《當代職業教育與訓練》</p>
+                    </div>
+                    <div style="background: rgba(15, 23, 42, 0.02); border: 1px solid rgba(15,23,42,0.05); padding: 1.25rem; border-radius: 12px; font-size: 1.2rem; line-height: 1.5; color: var(--text-secondary);">
+                        <span class="color-emoji">💡</span> <strong>教育哲學 (Philosophy of Education)：</strong> 並非空洞的理論，而是應用哲學思考澄清教育的語言、基本概念與預設，進行價值批判與選擇。它是引導教學方法與教育政策背後最深沉的「大腦指揮官」。
+                    </div>
+                </div>
+                <div class="col-half">
+                    <ul class="point-list">
+                        <li><strong>應用的思考方法：</strong> 哲學意指探討生命或生活的智慧，窮究萬象根本原理。</li>
+                        <li><strong>價值批判與選擇：</strong> 學習教育哲學不只是學思想，更是對教育的目的與手段進行明智的價值批判。</li>
+                        <li><strong>體育教學的靈魂：</strong> 每位體育教師都有自己的教學哲學（如「技術第一」或「全人發展」），這將直接決定您如何對待後進球員與清寒選手。</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 5: Broad Education - Life and Informal Ed -->
+        <section class="slide" id="slide-5">
+            <div class="slide-header">
+                <span class="chapter-tag">01 / 第一節</span>
+                <h2 class="slide-title">廣義的教育：無形的日常生活與社會潛移默化</h2>
+                <p class="slide-subtitle">教育無所不在，自然環境與社會環境對個人生命施予的各種無形影響。</p>
+            </div>
+            <div class="slide-body">
+                <div class="col-half">
+                    <div style="background: rgba(15, 23, 42, 0.02); border: 1px solid rgba(15,23,42,0.06); padding: 1.5rem; border-radius: 16px; height: 100%; display: flex; flex-direction: column; justify-content: center;">
+                        <h4 style="color: var(--accent-indigo); font-weight: 700; margin-bottom: 0.5rem; font-size: 1.35rem;"><span class="color-emoji">🌀</span> 廣義教育的核心特徵</h4>
+                        <p style="font-size: 1.2rem; color: var(--text-secondary); line-height: 1.6;">
+                            - <strong>本質為生活教育：</strong> 涵蓋家庭教育、學校教育及社會教育。長輩言行、風俗習慣與日常生活息息相關。<br>
+                            - <strong>特徵為無形教育：</strong> 無固定組織、無縝密計畫、無一定教材形式，但對人一生人格之形塑影響既深且遠。<br>
+                            - <strong>耳濡目染的文化熏陶：</strong> 藉由社會輿論、社群同儕與運動俱樂部氛圍，潛移默化內化為行為準則。
+                        </p>
+                    </div>
+                </div>
+                <div class="col-half" style="display: flex; flex-direction: column; justify-content: center;">
+                    <div style="background: rgba(16, 185, 129, 0.03); border: 1px solid rgba(16, 185, 129, 0.1); padding: 1.5rem; border-radius: 16px;">
+                        <h4 style="color: var(--accent-emerald); font-weight: 700; margin-bottom: 0.5rem; font-size: 1.35rem;"><span class="color-emoji">🏋</span>️ 運動代表隊的無形生活教育</h4>
+                        <p style="font-size: 1.25rem; color: var(--text-secondary); line-height: 1.6;">
+                            體育班的宿舍生活、學長弟制的倫理傳承，即是典型「廣義教育」。教練的日常一言一行、球隊內部的紀律風氣，在無形中深深地形塑了隊員的「運動家紀律」與「抗挫折能力」，其效果往往超越黑板上的學科傳授！
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 6: Narrow Education - Structured Schooling -->
+        <section class="slide" id="slide-6">
+            <div class="slide-header">
+                <span class="chapter-tag">01 / 第一節</span>
+                <h2 class="slide-title">狹義的教育：有目的、有計畫的正規學校教育</h2>
+                <p class="slide-subtitle">指有意設施的銜接制度，著重於德、智、體、群、美五育均衡發展。</p>
+            </div>
+            <div class="slide-body">
+                <div class="col-half">
+                    <div style="background: rgba(15, 23, 42, 0.02); border: 1px solid rgba(15,23,42,0.06); padding: 1.5rem; border-radius: 16px; height: 100%; display: flex; flex-direction: column; justify-content: center;">
+                        <h4 style="color: var(--accent-indigo); font-weight: 700; margin-bottom: 0.5rem; font-size: 1.35rem;"><span class="color-emoji">🏫</span> 狹義教育的七大必備要素</h4>
+                        <div style="display: grid; grid-template-columns: 1fr; gap: 0.35rem; font-size: 1.15rem; color: var(--text-secondary);">
+                            <span><span class="color-emoji">📍</span> 1. 固定的地點 (如美化的校園設施)。</span>
+                            <span><span class="color-emoji">📖</span> 2. 固定的教材與系統化的進度表。</span>
+                            <span>⏱️ 3. 明確且具約束力的教學時數。</span>
+                            <span><span class="color-emoji">👩</span>‍<span class="color-emoji">🏫</span> 4. 具備法定合格證書的專業教師。</span>
+                            <span><span class="color-emoji">⚙</span>️ 5. 完善的學校行政組織體系。</span>
+                            <span><span class="color-emoji">🎯</span> 6. 具備教育目標的系統化學習內容。</span>
+                            <span><span class="color-emoji">⚖</span>️ 7. 上下銜接的學制（如高職銜接科技大學）。</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-half">
+                    <h3 style="font-size: 1.35rem; font-weight: 700; color: var(--accent-cyan); margin-bottom: 0.5rem;"><span class="color-emoji">⚖</span>️ 體育班回歸正規教育的主流思維</h3>
+                    <p style="font-size: 1.25rem; color: var(--text-secondary); line-height: 1.6;">
+                        早期體育訓練偏向「廣義」的教練經驗傳授，缺乏學術邏輯。當代技職與體育教育強調將代表隊訓練納入「狹義正規教育」：必須有系統化教案、科學化週期監測、以及符合<strong class="highlight-yellow">十二年國教健體領綱</strong>的學習目標評量，確保選手受訓的科學性與教育完整性。
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 7: Form & Substance Relations of Phil & Ed -->
+        <section class="slide" id="slide-7">
+            <div class="slide-header">
+                <span class="chapter-tag">01 / 第一節</span>
+                <h2 class="slide-title">哲學與教育的實質內涵與互動關係</h2>
+                <p class="slide-subtitle">打破宰制關係。好的教育應是哲學與實踐的有機互動、互補校正。</p>
+            </div>
+            <div class="slide-body">
+                <table class="psycho-table" style="font-size: 1.25rem;">
+                    <thead>
+                        <tr>
+                            <th>關係維度</th>
+                            <th>形式關係與傳統迷思</th>
+                            <th>實質（內涵）關係之主題導向</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td style="color: var(--accent-indigo); font-weight: bold;">形式關係<br>(Formal)</td>
+                            <td>
+                                1. 全體或部分的關係（教育非全體演繹）<br>
+                                2. 實然與應然的關係（有什麼思潮，就有什麼教育）<br>
+                                3. <strong class="highlight-yellow">主從宰制關係的破除</strong>：傳統視「哲學為主人、教育為奴隸」，好的現代關係應是<strong>「有機互動、校正互補」</strong>。
+                            </td>
+                            <td>
+                                哲學是教育的理論導航；教育是哲學思潮的實踐試驗場。
+                            </td>
+                        </tr>
+                        <tr>
+                            <td style="color: var(--accent-purple); font-weight: bold;">實質關係<br>(Substantive)</td>
+                            <td>
+                                <strong>哲學主題導向之核心概念：</strong><br>
+                                - <strong>形上學</strong>：探究人的本質與生命的真實定位。<br>
+                                - <strong>心靈論</strong>：人是靈性的動物，有其心靈感受。<br>
+                                - <strong>知識論</strong>：探究人的認知過程、知識規準。<br>
+                                - <strong>價值論</strong>：道德哲學與美學的研究，決定教育目的。
+                            </td>
+                            <td>
+                                <strong>教育主題導向之大框架：</strong><br>
+                                包含教育本質論（教育本義是漸進求好）、教育目的論、教育內容與方法、師生關係論等。
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Slide 8: Educational Philosophies Part 1 (Interactive) -->
+        <section class="slide" id="slide-8">
+            <div class="slide-header">
+                <span class="chapter-tag">01 / 第一節</span>
+                <h2 class="slide-title">西方六大教育哲學與技職教育的關聯 (上)</h2>
+                <p class="slide-subtitle">參酌 Lerwick 六大哲學觀點，點選不同流派，解碼其對技職與體育教育的啟示。</p>
+            </div>
+            <div class="slide-body">
+                <div class="holland-container">
+                    <div class="holland-tabs">
+                        <button class="holland-tab active" onclick="selectPhilosophy('perennialism'); this.parentNode.querySelectorAll('.holland-tab').forEach(b => b.classList.remove('active')); this.classList.add('active');" style="--accent-active: var(--accent-indigo);">
+                            <span class="holland-tab-abbr">永</span>
+                            <span class="holland-tab-name">永恆主義</span>
+                        </button>
+                        <button class="holland-tab" onclick="selectPhilosophy('essentialism'); this.parentNode.querySelectorAll('.holland-tab').forEach(b => b.classList.remove('active')); this.classList.add('active');" style="--accent-active: var(--accent-purple);">
+                            <span class="holland-tab-abbr">精</span>
+                            <span class="holland-tab-name">精華主義</span>
+                        </button>
+                        <button class="holland-tab" onclick="selectPhilosophy('progressivism'); this.parentNode.querySelectorAll('.holland-tab').forEach(b => b.classList.remove('active')); this.classList.add('active');" style="--accent-active: var(--accent-emerald);">
+                            <span class="holland-tab-abbr">進</span>
+                            <span class="holland-tab-name">進步主義</span>
+                        </button>
+                    </div>
+
+                    <!-- Details Box -->
+                    <div class="holland-content active" id="phil-details-box" style="display: block; border-left: 5px solid var(--accent-indigo);">
+                        <h3 id="phil-title" style="font-size: 1.8rem; font-weight: 700; margin-bottom: 1rem; color: var(--accent-indigo);"><span class="color-emoji">🏛</span>️ 永恆主義 (Perennialism) 教育哲學</h3>
+                        <p id="phil-desc" style="font-size: 1.35rem; line-height: 1.6; color: var(--text-secondary);">
+                            <strong>核心理念：</strong> 重視理性與絕對真理，認為人性是永恆不變的，應學習經典著作與偉大觀念。追求「追求卓越」的永恆性原則。<br><br>
+                            <strong>技職應用：</strong> 技職教育在此流派下，著重培養學生追求完美的手藝與卓越的工作倫理，將日常的技術磨練視為一種心靈的修行與工匠精神的極致追求。<br><br>
+                            <strong>體育教育連結：</strong> 體育的「奧林匹克精神」即是永恆主義的具體展現。要求學生反覆磨練基本動作、遵守賽場道德，將技術的修煉化為意志力與人性的永恆提升。
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 9: Educational Philosophies Part 2 -->
+        <section class="slide" id="slide-9">
+            <div class="slide-header">
+                <span class="chapter-tag">01 / 第一節</span>
+                <h2 class="slide-title">西方六大教育哲學與技職教育的關聯 (下)</h2>
+                <p class="slide-subtitle">深入理解重建主義、存在主義與行為主義，開展體育班輔導的學術思維。</p>
+            </div>
+            <div class="slide-body">
+                <div class="holland-container">
+                    <div class="holland-tabs">
+                        <button class="holland-tab active" onclick="selectPhilosophy('reconstructionism'); this.parentNode.querySelectorAll('.holland-tab').forEach(b => b.classList.remove('active')); this.classList.add('active');" style="--accent-active: var(--accent-rose);">
+                            <span class="holland-tab-abbr">重</span>
+                            <span class="holland-tab-name">重建主義</span>
+                        </button>
+                        <button class="holland-tab" onclick="selectPhilosophy('existentialism'); this.parentNode.querySelectorAll('.holland-tab').forEach(b => b.classList.remove('active')); this.classList.add('active');" style="--accent-active: var(--accent-cyan);">
+                            <span class="holland-tab-abbr">存</span>
+                            <span class="holland-tab-name">存在主義</span>
+                        </button>
+                        <button class="holland-tab" onclick="selectPhilosophy('behaviorism'); this.parentNode.querySelectorAll('.holland-tab').forEach(b => b.classList.remove('active')); this.classList.add('active');" style="--accent-active: var(--accent-amber);">
+                            <span class="holland-tab-abbr">行</span>
+                            <span class="holland-tab-name">行為主義</span>
+                        </button>
+                    </div>
+
+                    <!-- Details Box for Slide 9 -->
+                    <div class="holland-content active" id="phil-details-box-2" style="display: block; border-left: 5px solid var(--accent-rose); margin-top: 1.5rem;">
+                        <h3 id="phil-title-2" style="font-size: 1.8rem; font-weight: 700; margin-bottom: 1rem; color: var(--accent-rose);"><span class="color-emoji">🔧</span> 重建主義 (Reconstructionism) 教育哲學</h3>
+                        <p id="phil-desc-2" style="font-size: 1.35rem; line-height: 1.6; color: var(--text-secondary);">
+                            <strong>核心理念：</strong> 教育的最終目的是改革社會、重建世界秩序。倡導學生應主動面對社會不平等、氣候變遷等重大議題，發揮批判精神。<br><br>
+                            <strong>技職應用：</strong> 技職教育能夠運用適當的途徑，以改善工作的本質、改良就業的情況，進而提升技術工人的社會地位與基本勞權，消滅階級剝削。<br><br>
+                            <strong>體育教育連結：</strong> 在體育班教育中，重建主義體現於引導學生批判「唯金牌論」的扭曲文化，關注選手的心理健康、運動性平與身心障礙運動權利，以運動促進社會的融合與公平。
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 10: Contemporary Philosophy & Social Changes -->
+        <section class="slide" id="slide-10">
+            <div class="slide-header">
+                <span class="chapter-tag">01 / 第一節</span>
+                <h2 class="slide-title">當代技職教育哲學的社會變遷與多元文化</h2>
+                <p class="slide-subtitle">政治民主化、產業結構改變及地球村時代來臨，正重塑技職價值觀。</p>
+            </div>
+            <div class="slide-body">
+                <div class="col-half">
+                    <div style="background: rgba(15, 23, 42, 0.02); border: 1px solid rgba(15,23,42,0.06); padding: 1.5rem; border-radius: 16px; margin-bottom: 1rem;">
+                        <h4 style="color: var(--accent-indigo); font-weight: 700; margin-bottom: 0.5rem; font-size: 1.35rem;"><span class="color-emoji">🌀</span> 社會變遷與民主化的浪潮</h4>
+                        <p style="font-size: 1.25rem; color: var(--text-secondary); line-height: 1.6;">
+                            - <strong>價值觀大解構：</strong> 民主化運動帶來了人民價值觀的劇烈改變。傳統「行行出狀元」的論述在文憑主義衝擊下，必須藉由法治政策（如技職法）來重建尊嚴。<br>
+                            - <strong>地球村的無國界挑戰：</strong> 人力資源、技術標準與教育鏈結全面邁向國際化，技專生必須同時具備「國際移動力」與「跨國證照互認」的前瞻素養。
+                        </p>
+                    </div>
+                </div>
+                <div class="col-half">
+                    <div style="background: rgba(168, 85, 247, 0.03); border: 1px solid rgba(168, 85, 247, 0.08); padding: 1.5rem; border-radius: 16px;">
+                        <h4 style="color: var(--accent-purple); font-weight: 700; margin-bottom: 0.5rem; font-size: 1.35rem;"><span class="color-emoji">🤝</span> 多元文化相互包容的體育實踐</h4>
+                        <p style="font-size: 1.25rem; color: var(--text-secondary); line-height: 1.5;">
+                            - <strong>多元信念均等：</strong> 當代社會由不同背景、肤色、語言的群體組成。技高與體育班學生在面對多元文化時，必須學習互相包容、支持與關懷。<br><br>
+                            - <strong>體育競技的跨文化溝通：</strong> 運動是無國界的共同語言。體育教師應善用運動競賽，引導不同背景的弱勢及原住民選手融入社群，體現生命平等的最高價值。
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 11: Technology and AI Era (AGI Challenge) -->
+        <section class="slide" id="slide-11">
+            <div class="slide-header">
+                <span class="chapter-tag">01 / 第一節</span>
+                <h2 class="slide-title">科技化與 AI 時代對當代技職哲學的挑戰</h2>
+                <p class="slide-subtitle">科技是雙刃劍。在智慧數位化浪潮中，重建人性本質與實務技能價值。</p>
+            </div>
+            <div class="slide-body">
+                <div class="col-half">
+                    <div style="background: rgba(15, 23, 42, 0.02); border: 1px solid rgba(15,23,42,0.06); padding: 1.5rem; border-radius: 16px;">
+                        <h4 style="color: var(--accent-rose); font-weight: 700; margin-bottom: 0.5rem; font-size: 1.35rem;"><span class="color-emoji">📱</span> 科技便利與「科技病」的蔓延</h4>
+                        <p style="font-size: 1.2rem; color: var(--text-secondary); line-height: 1.6;">
+                            - <strong>數位依賴的代價：</strong> 科技進展帶來了極大的工作數位化便利，但同時也讓現代人患上了沉迷虛擬、缺乏實體互動的嚴重「科技病」。<br>
+                            - <strong>強人工智慧 (AGI) 的叩門：</strong> 電腦智能將在不久的未來與人類智能並駕齊驅，甚至超越人類。這強烈逼使技職教育省思：當知識能被 AI 輕易產出時，人性的「身體感知與動手實作技術」將是無法被替代的終極護城河。
+                        </p>
+                    </div>
+                </div>
+                <div class="col-half">
+                    <div style="background: rgba(16, 185, 129, 0.04); border: 1px solid rgba(16, 185, 129, 0.15); padding: 1.5rem; border-radius: 16px;">
+                        <h4 style="color: var(--accent-emerald); font-weight: 700; margin-bottom: 0.5rem; font-size: 1.35rem;"><span class="color-emoji">🏃</span> 運動健康領域的 AI 增能轉型</h4>
+                        <p style="font-size: 1.25rem; color: var(--text-secondary); line-height: 1.6;">
+                            <strong>師培生的科技反思：</strong><br>
+                            AI 可以寫出完美的運動訓練計畫，但唯有具備豐富實務經驗的體育教師或防護教練，才能在現場進行微秒級的「真人動作角度修正」與「心靈情緒激勵」。掌握 AI 作為增能輔助工具（例如用 AI 收集球員疲勞數據），讓真人教練專注於極具溫度的人際互動與高感性指導！
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 12: Section 1 Summary -->
+        <section class="slide" id="slide-12">
+            <div class="slide-header">
+                <span class="chapter-tag">第一節小結</span>
+                <h2 class="slide-title">第一節小結：以哲學思想為基石的技職宏觀思維</h2>
+                <p class="slide-subtitle">技術人才養成是社會繁榮的根本。行行出狀元，社會分工始顯完整。</p>
+            </div>
+            <div class="slide-body">
+                <div class="col-half">
+                    <div class="quote-card" style="border-left-color: var(--accent-indigo); margin-bottom: 1rem;">
+                        <p class="quote-text">「如果一味追求學術與學術化論文，而使技職教育本質變形，這絕非國家的福氣。技職教育的根本在於實務與技術人才的養成。」</p>
+                        <p class="quote-author">— 吳清基 等《技術與職業教育學術論叢》</p>
+                    </div>
+                </div>
+                <div class="col-half">
+                    <ul class="point-list">
+                        <li><strong>發揚工匠與卓越精神：</strong> 無論哲學如何演變，實務實作、解決問題始終是技職的靈魂，與運動員反覆練習的意志相通。</li>
+                        <li><strong>多元包容的師培態度：</strong> 體育教師應依據「存在主義」與「進步主義」，引導不同學習性向的孩子，在運動與技術中找到適性揚才的亮點。</li>
+                        <li><strong>引領學生積極迎向 AI 變局：</strong> 培養學生不被科技綁架，善用數位與 AI 工具擴增自身技能，成為無法被機器替代的當代產業達人。</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 13: Section 2 - Policy Evolution (Chen & Hsu) -->
+        <section class="slide" id="slide-13">
+            <div class="slide-header">
+                <span class="chapter-tag">02 / 第二節</span>
+                <h2 class="slide-title">第二節：臺灣技術及職業教育政策的演進歷史</h2>
+                <p class="slide-subtitle">光復後至今，配合國家經建與社會變遷，歷經建構、成長、興盛、解構與重構五大波段。</p>
+            </div>
+            <div class="slide-body">
+                <div class="col-full" style="display: flex; flex-direction: column; gap: 1rem;">
+                    <div style="background: rgba(15, 23, 42, 0.01); border: 1px solid rgba(15,23,42,0.06); padding: 1.25rem; border-radius: 16px; font-size: 1.25rem; line-height: 1.6; color: var(--text-secondary);">
+                        <span class="color-emoji">📊</span> <strong>陳恆鈞、許曼慧之政策變遷「建構-解構-重構」分析：</strong><br>
+                        臺灣的技職教育政策與國家經濟脈搏緊密相扣。從早期日治殖民制度的人為塑形，轉型到戰後配合工業化大量培育人力，再到教解嚴後的鬆綁聲浪，直至2003年後重新定位。點選下方交互組件，透視各階段特質。
+                    </div>
+                    <div style="display: grid; grid-template-columns: repeat(5, 1fr); gap: 0.5rem;">
+                        <button class="section-nav-btn" onclick="selectPolicyPeriod('p1')" style="font-size: 0.95rem; padding: 0.5rem;"><span class="color-emoji">📍</span> 1.建構期</button>
+                        <button class="section-nav-btn" onclick="selectPolicyPeriod('p2')" style="font-size: 0.95rem; padding: 0.5rem;"><span class="color-emoji">📈</span> 2.成長期</button>
+                        <button class="section-nav-btn" onclick="selectPolicyPeriod('p3')" style="font-size: 0.95rem; padding: 0.5rem;"><span class="color-emoji">👑</span> 3.興盛期</button>
+                        <button class="section-nav-btn" onclick="selectPolicyPeriod('p4')" style="font-size: 0.95rem; padding: 0.5rem;"><span class="color-emoji">🌀</span> 4.解構期</button>
+                        <button class="section-nav-btn" onclick="selectPolicyPeriod('p5')" style="font-size: 0.95rem; padding: 0.5rem;"><span class="color-emoji">⚙</span>️ 5.重構期</button>
+                    </div>
+                    <!-- Details Box -->
+                    <div class="holland-content active" id="policy-details-box" style="display: block; border-left: 5px solid var(--accent-indigo); min-height: 150px;">
+                        <h3 id="policy-title" style="font-size: 1.50rem; font-weight: 700; margin-bottom: 0.5rem; color: var(--accent-indigo);"><span class="color-emoji">📌</span> 1. 建構期 (1945 - 1967)</h3>
+                        <p id="policy-desc" style="font-size: 1.2rem; line-height: 1.5; color: var(--text-secondary);">
+                            <strong>特質背景：</strong> 臺灣职业學校基礎奠立於日治時期。戰後初期有系統地建置學制，後期中等教育就學人口呈緩慢穩定成長。<br><br>
+                            <strong>行政思維：</strong> 由國家政府高度主導的主政思維，深刻影響往後的教育結構發展。1951年頒布暫行標準，奠定後續工業類科分流框架。<br><br>
+                            <strong>體育對接：</strong> 早期為奠定基層生產人力之身體素質，軍事體育與基礎體能是職校核心，為初期的工業勞動提供健康的體力後盾。
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 14: Historical Period 1 & 2 -->
+        <section class="slide" id="slide-14">
+            <div class="slide-header">
+                <span class="chapter-tag">02 / 第二節</span>
+                <h2 class="slide-title">建構期與成長期：高中職比例的大黃金交叉</h2>
+                <p class="slide-subtitle">民國 50 至 60 年代配合工業迅速起飛，技職學生數比率攀升至歷史高峰。</p>
+            </div>
+            <div class="slide-body">
+                <div class="col-half">
+                    <div style="background: rgba(15, 23, 42, 0.02); border: 1px solid rgba(15,23,42,0.06); padding: 1.5rem; border-radius: 16px;">
+                        <h4 style="color: var(--accent-indigo); font-weight: 700; margin-bottom: 0.5rem; font-size: 1.35rem;"><span class="color-emoji">⚡</span> 配合九年國教的延伸學制</h4>
+                        <p style="font-size: 1.2rem; color: var(--text-secondary); line-height: 1.6;">
+                            - <strong>高職生的大爆發：</strong> 1968年實施九年國民義務教育。為快速提供基層技術力，政府壓低普通高中就學人數，高職生占總就學人口由 <strong class="highlight-yellow">3.21% 攀升至 8.68%</strong>，專科生則成長至 4.85%。<br>
+                            - <strong>高中職黃金交叉：</strong> 反觀高中生就學比率大降至 3.98%。技職體系以絕對的人口優勢（3:7），為臺灣加工出口區與中小企業奇蹟提供了源源不絕的「即戰力黑手」大軍。
+                        </p>
+                    </div>
+                </div>
+                <div class="col-half" style="display: flex; flex-direction: column; justify-content: center;">
+                    <div style="background: rgba(16, 185, 129, 0.03); border: 1px solid rgba(16, 185, 129, 0.1); padding: 1.5rem; border-radius: 16px;">
+                        <h4 style="color: var(--accent-emerald); font-weight: 700; margin-bottom: 0.5rem; font-size: 1.35rem;"><span class="color-emoji">🛠</span>️ 吳清基：奠定奇蹟的基石</h4>
+                        <p style="font-size: 1.25rem; color: var(--text-secondary); line-height: 1.6;">
+                            技職教育的發展與國家產業政策及人力供需密切配合。50至60年代工業高速發展，高職與專科大量培育基礎與中級技術人力，臺灣屢創舉世聞名的「經濟奇蹟」，高實作力的技職大軍功不可沒。
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 15: Historical Period 3 & 4 -->
+        <section class="slide" id="slide-15">
+            <div class="slide-header">
+                <span class="chapter-tag">02 / 第二節</span>
+                <h2 class="slide-title">興盛期到解構期：解除戒嚴與廣設大學的狂潮</h2>
+                <p class="slide-subtitle">1987 年解嚴後民間改革聲音主導政策，引起升學體制的解構海嘯。</p>
+            </div>
+            <div class="slide-body">
+                <div class="col-half">
+                    <div style="background: rgba(15, 23, 42, 0.02); border: 1px solid rgba(15,23,42,0.06); padding: 1.5rem; border-radius: 16px; margin-bottom: 1rem;">
+                        <h4 style="color: var(--accent-indigo); font-weight: 700; margin-bottom: 0.5rem; font-size: 1.35rem;"><span class="color-emoji">👑</span> 興盛期的歷史最高點 (1987-1995)</h4>
+                        <p style="font-size: 1.2rem; color: var(--text-secondary); line-height: 1.5;">
+                            高職與專科學生數占總就學人口合計高達 <strong class="highlight-yellow">17.57% 的歷史顛峰</strong>。然而解除戒嚴後，教改團體發動「410教改遊行」，痛斥專權的教育分流政策扼殺了學生的自由選擇權，升學競爭惡化，「教育鬆綁、全面大學化」的聲浪席捲全台。
+                        </p>
+                    </div>
+                </div>
+                <div class="col-half">
+                    <div style="background: rgba(220, 38, 38, 0.03); border: 1px solid rgba(220, 38, 38, 0.08); padding: 1.5rem; border-radius: 16px;">
+                        <h4 style="color: var(--accent-rose); font-weight: 700; margin-bottom: 0.5rem; font-size: 1.35rem;"><span class="color-emoji">🌀</span> 解構期學術合流的慘痛警訊 (1996-2002)</h4>
+                        <p style="font-size: 1.2rem; color: var(--text-secondary); line-height: 1.5;">
+                            為延遲分化年齡，教育部推動「綜合高中」，並將高中職比例調整為 5:5。然而在一味偏重學術知識的大環境下，學生集體湧入普通大學體系，導致專科學校遽減、技術學院林立，<strong class="highlight-yellow">技職定位與普通大學界線急劇模糊</strong>，產生嚴重的社會與學用失調。
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 16: Historical Period 5 - Reconstruct -->
+        <section class="slide" id="slide-16">
+            <div class="slide-header">
+                <span class="chapter-tag">02 / 第二節</span>
+                <h2 class="slide-title">重構期的復興方案與當今《政策綱領》</h2>
+                <p class="slide-subtitle">2003 年後，教育部強力糾偏「學術化」，找回技職「務實致用」的馱負靈魂。</p>
+            </div>
+            <div class="slide-body">
+                <div class="col-half">
+                    <div style="background: rgba(15, 23, 42, 0.02); border: 1px solid rgba(15,23,42,0.06); padding: 1.5rem; border-radius: 16px; height: 100%; display: flex; flex-direction: column; justify-content: center;">
+                        <h4 style="color: var(--accent-indigo); font-weight: 700; margin-bottom: 0.5rem; font-size: 1.35rem;"><span class="color-emoji">⚙</span>️ 重構期三大政策方案里程碑</h4>
+                        <p style="font-size: 1.15rem; color: var(--text-secondary); line-height: 1.6;">
+                            - <strong>2003年 全國技職研討會：</strong> 提出系科本位課程、終身學習平臺與產學一貫銜接。<br>
+                            - <strong>2009-2012年 技職教育再造方案：</strong> 大幅強化實務教學、改善設備、引進業界大師、推動實習與證能合一。<br>
+                            - <strong>2014年 十二年國教正名：</strong> 職業學校正名為「技術型高中」，與普通型高中分庭抗禮，強調多元適性。
+                        </p>
+                    </div>
+                </div>
+                <div class="col-half" style="display: flex; flex-direction: column; justify-content: center;">
+                    <div style="background: rgba(16, 185, 129, 0.03); border: 1px solid rgba(16, 185, 129, 0.1); padding: 1.5rem; border-radius: 16px;">
+                        <h4 style="color: var(--accent-emerald); font-weight: 700; margin-bottom: 0.5rem; font-size: 1.35rem;"><span class="color-emoji">🌱</span> 行政院《技術及職業教育政策綱領》</h4>
+                        <p style="font-size: 1.2rem; color: var(--text-secondary); line-height: 1.6;">
+                            2017年依據《技職法》首度頒布政策綱領（108年微調）：明定以<strong class="highlight-yellow">「做中學、學中做、務實致用」</strong>為核心定位，以「實務教學」及「實作、創新與終身學習能力培養」為核心價值，開創職業試探、職業準備與繼續教育三大面向。
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 17: Three Main Objectives of TVET Guidelines -->
+        <section class="slide" id="slide-17">
+            <div class="slide-header">
+                <span class="chapter-tag">02 / 第二節</span>
+                <h2 class="slide-title">技職教育政策綱領之「三大核心目標」</h2>
+                <p class="slide-subtitle">打造國家經濟發展、社會融合、技術傳承與產業創新的終極支柱。</p>
+            </div>
+            <div class="slide-body">
+                <div class="concept-grid" style="grid-template-columns: repeat(3, 1fr); gap: 1rem;">
+                    <div class="concept-card" style="--accent-color: var(--accent-indigo); padding: 1.25rem;">
+                        <div class="concept-icon"><span class="color-emoji">⚖</span>️</div>
+                        <h3 class="concept-name" style="font-size: 1.25rem;">目標一：彈性學制符應變遷</h3>
+                        <p class="concept-desc" style="font-size: 1.1rem;">建立<strong>彈性多元的技職教育體系</strong>，快速符應當代產業科技與經濟變遷的需要，彰顯並重建技術教育之社會價值。</p>
+                    </div>
+                    <div class="concept-card" style="--accent-color: var(--accent-rose); padding: 1.25rem;">
+                        <div class="concept-icon"><span class="color-emoji">🛠</span>️</div>
+                        <h3 class="concept-name" style="font-size: 1.25rem;">目標二：強化實作創新傳承</h3>
+                        <p class="concept-desc" style="font-size: 1.1rem;">強化課程大綱與師資實務結構，<strong>著重學生動手實作能力的養成</strong>，激發師生創新思考與創業精神，促進國家技術傳承。</p>
+                    </div>
+                    <div class="concept-card" style="--accent-color: var(--accent-emerald); padding: 1.25rem;">
+                        <div class="concept-icon"><span class="color-emoji">🤝</span></div>
+                        <h3 class="concept-name" style="font-size: 1.25rem;">目標三：產官學訓協力共育</h3>
+                        <p class="concept-desc" style="font-size: 1.1rem;">凝聚政府、企業、學界與職訓機構的力量，<strong>協力培育高素質技職人才</strong>，提升社會大眾對專業技術價值的重視，翻轉地位。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 18: Six Implementation Directions of Policy -->
+        <section class="slide" id="slide-18">
+            <div class="slide-header">
+                <span class="chapter-tag">02 / 第二節</span>
+                <h2 class="slide-title">國家技職政策之「六大推動方向」解析</h2>
+                <p class="slide-subtitle">行政院政策綱領指導各級主管機關推動之核心施政方針。</p>
+            </div>
+            <div class="slide-body">
+                <div class="col-half">
+                    <div style="background: rgba(15, 23, 42, 0.02); border: 1px solid rgba(15,23,42,0.06); padding: 1.5rem; border-radius: 16px; height: 100%; display: flex; flex-direction: column; justify-content: center;">
+                        <h4 style="color: var(--accent-indigo); font-weight: 700; margin-bottom: 0.5rem; font-size: 1.35rem;"><span class="color-emoji">📊</span> 六大推動方向一覽</h4>
+                        <div style="display: grid; grid-template-columns: 1fr; gap: 0.4rem; font-size: 1.1rem; color: var(--text-secondary);">
+                            <span>1. 建立彈性學制與招生管道，吸引大眾就讀職業繼續教育。</span>
+                            <span>2. 落實有效職涯規劃與職業試探，推動職場體驗與校外實習。</span>
+                            <span>3. 建立實作及問題導向學習型態，培養跨域合作及團隊力。</span>
+                            <span>4. 打造技職類產業環境，培育創新創業精神並接軌國際。</span>
+                            <span>5. 提升教師產業教學力與實務研究，落實技術傳承與創新。</span>
+                            <span>6. 依職能基準規劃課程，落實職場分級分等與證照合一。</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-half" style="display: flex; flex-direction: column; justify-content: center;">
+                    <div style="background: rgba(168, 85, 247, 0.03); border: 1px solid rgba(168, 85, 247, 0.08); padding: 1.5rem; border-radius: 16px;">
+                        <h4 style="color: var(--accent-purple); font-weight: 700; margin-bottom: 0.5rem; font-size: 1.35rem;"><span class="color-emoji">💡</span> 職能基準與運動檢定對接</h4>
+                        <p style="font-size: 1.2rem; color: var(--text-secondary); line-height: 1.5;">
+                            政策第6條特別強調<strong class="highlight-yellow">「職能基準與檢定」</strong>。未來體育師資輔導學生考取證照時，不應只為了升學加分盲目亂考，應鎖定符合教育部/體育署認可之「國民體體適能指導員」或「運動傷害防護員」，確保其就業力真實對接市場需求。
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 19: Current Issues - Higher TVET Academicism -->
+        <section class="slide" id="slide-19">
+            <div class="slide-header">
+                <span class="chapter-tag">02 / 第二節</span>
+                <h2 class="slide-title">大專校院急速擴增與私立校院之財務困境</h2>
+                <p class="slide-subtitle">黃健夫針對高等技職體系指出之根本經營問題與資源配置失衡。</p>
+            </div>
+            <div class="slide-body">
+                <div class="col-half">
+                    <div style="background: rgba(220, 38, 38, 0.03); border: 1px solid rgba(220, 38, 38, 0.08); padding: 1.5rem; border-radius: 16px;">
+                        <h4 style="color: var(--accent-rose); font-weight: 700; margin-bottom: 0.5rem; font-size: 1.35rem;"><span class="color-emoji">⚠</span>️ 私立科技校院之經營硬傷</h4>
+                        <p style="font-size: 1.2rem; color: var(--text-secondary); line-height: 1.6; text-align: left;">
+                            - <strong>校數超越人口成長：</strong> 近二十年科大與技術學院數量大量暴增，導致市場競爭激烈，資源嚴重稀釋。<br>
+                            - <strong>高度依賴學雜費與補助：</strong> 私立科大自身開源研發、產學變現能力孱弱，高度仰賴學生學費與政府補助支撐。<br>
+                            - <strong>公私立資源嚴重失衡：</strong> 補助經費重普大輕科大、重公立輕私立，導致弱勢學生比例最高的私立科大，其生均教學預算極度孱弱。
+                        </p>
+                    </div>
+                </div>
+                <div class="col-half">
+                    <h3 style="font-size: 1.35rem; font-weight: 700; color: var(--accent-indigo); margin-bottom: 0.5rem;"><span class="color-emoji">🏃</span> 國立體大師培生的招生啟示</h3>
+                    <p style="font-size: 1.2rem; color: var(--text-secondary); line-height: 1.6;">
+                        當私立科大經營陷入泥淖、部分學校規模過小、不符合經濟效益時，這對體育選手是一大警訊。未來體育教師在輔導學生升學時，應冷靜評估學校之辦學績效與財務安全度，嚴防學生一畢業即面臨學校退場停辦之重大危機。
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 20: Mismatches and Muddle Objectives -->
+        <section class="slide" id="slide-20">
+            <div class="slide-header">
+                <span class="chapter-tag">02 / 第二節</span>
+                <h2 class="slide-title">「供需失調」與「學用落差」的六大病灶</h2>
+                <p class="slide-subtitle">陳繁興與李建興指出，高等技職急速擴充後，培養出來的學生不獲業界認同之因。</p>
+            </div>
+            <div class="slide-body">
+                <div class="concept-grid" style="grid-template-columns: repeat(3, 1fr); gap: 1rem;">
+                    <div class="concept-card" style="--accent-color: var(--accent-rose); padding: 1.25rem;">
+                        <h3 class="concept-name" style="font-size: 1.25rem;">1. 教育與產業經濟脫節</h3>
+                        <p class="concept-desc" style="font-size: 1.1rem;">主管機關在規劃設科與調整系科時，<strong>缺乏長期的國家「人力規劃」與管控機制</strong>，導致部分系科過剩，而重點產業（如智慧機械、半導體）基層人才奇缺。</p>
+                    </div>
+                    <div class="concept-card" style="--accent-color: var(--accent-purple); padding: 1.25rem;">
+                        <h3 class="concept-name" style="font-size: 1.25rem;">2. 課綱基本功的流失</h3>
+                        <p class="concept-desc" style="font-size: 1.1rem;">一味倡導「學術合流」與「延後分流」，導致<strong>實習時數遭到嚴重砍除、學科基本功流失</strong>。學生畢業後既無動手操作技術，也無理論研發力，兩頭落空。</p>
+                    </div>
+                    <div class="concept-card" style="--accent-color: var(--accent-cyan); padding: 1.25rem;">
+                        <h3 class="concept-name" style="font-size: 1.25rem;">3. 教師實務經驗盲點</h3>
+                        <p class="concept-desc" style="font-size: 1.1rem;">學校盲目迷信博士學歷與 SCI/SSCI 論文升等，<strong>聘任大量完全無業界現場實作經驗的學術型教師</strong>，在黑板上「閉門造車」教授技術，教學品質難以確保。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 21: Secondary TVET and Enrollment Obsession -->
+        <section class="slide" id="slide-21">
+            <div class="slide-header">
+                <span class="chapter-tag">02 / 第二節</span>
+                <h2 class="slide-title">文憑主義作祟與中等技職的招生斷崖</h2>
+                <p class="slide-subtitle">少子化與唯有讀書高觀念，導致中等技高（高職）生源嚴重失血。</p>
+            </div>
+            <div class="slide-body">
+                <div class="col-half">
+                    <div style="background: rgba(239, 68, 68, 0.04); border: 1px dashed rgba(239, 68, 68, 0.2); padding: 1.5rem; border-radius: 16px;">
+                        <h4 style="color: var(--accent-rose); font-weight: 700; margin-bottom: 0.5rem; font-size: 1.35rem;"><span class="color-emoji">🚨</span> 生涯輔導機制的殘缺與扭曲</h4>
+                        <p style="font-size: 1.2rem; color: var(--text-secondary); line-height: 1.6; text-align: left;">
+                            - <strong>高職淪為「升學預備學校」：</strong> 高職本應以「畢業立即就業」為主要導向。但受家長升學主義驅使，全台高職95%以上均以「升學科大」為唯一指標，痛失務實就業特色。<br>
+                            - <strong>國中技藝教育的「邊緣化」：</strong> 國中端適性輔導机制未落實，常將技藝班定位為「不愛讀書學生的避風港」，貼上負面標籤，阻礙具天賦學生的適性選讀。<br>
+                            - <strong>生源人口極度萎縮：</strong> 面臨少子化大斷崖，高職生源嚴重崩塌，私立高職招生成為生死邊緣的割喉戰。
+                        </p>
+                    </div>
+                </div>
+                <div class="col-half">
+                    <h3 style="font-size: 1.35rem; font-weight: 700; color: var(--accent-indigo); margin-bottom: 0.5rem;"><span class="color-emoji">🏃</span> 師資培育生之去標籤化使命</h3>
+                    <p style="font-size: 1.25rem; color: var(--text-secondary); line-height: 1.6;">
+                        <strong>體育教師的中學生涯引導：</strong><br>
+                        未來您在中學任教時，必須主動打破「只有功課差的人才去讀技高、參加技藝班」的社會錯誤刻板印象！<br><br>
+                        引導國中選手了解：運動術科的協調性與技高實習實作（如餐飲烘焙、汽車修護、時尚造型）是高度同構的「身體智能表現」。鼓勵有體育與實作天賦的孩子，大膽選擇技高，開創雙核生涯！
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 22: Reform Strategies for TVET Problems -->
+        <section class="slide" id="slide-22">
+            <div class="slide-header">
+                <span class="chapter-tag">02 / 第二節</span>
+                <h2 class="slide-title">破除技職學術化之「十大政策改革策略」</h2>
+                <p class="slide-subtitle">徐昊杲與黃健夫等指出：必須重回「大學自主」、落實技職特色評鑑與多元升等。</p>
+            </div>
+            <div class="slide-body">
+                <div class="concept-grid" style="grid-template-columns: repeat(3, 1fr); gap: 1rem;">
+                    <div class="concept-card" style="--accent-color: var(--accent-indigo); padding: 1.25rem;">
+                        <h3 class="concept-name" style="font-size: 1.25rem;">1. 教師多元升等與雙師制</h3>
+                        <p class="concept-desc" style="font-size: 1.1rem;">大力推動<strong>以「技術報告、產學合作成果」替代 SCI 論文進行升等</strong>，進用具實務經歷的師資，落實業界專家協同教學之「雙師制度」。</p>
+                    </div>
+                    <div class="concept-card" style="--accent-color: var(--accent-emerald); padding: 1.25rem;">
+                        <h3 class="concept-name" style="font-size: 1.25rem;">2. 類產線環境與學訓合作</h3>
+                        <p class="concept-desc" style="font-size: 1.1rem;">積極鏈結職訓機構，推動「學、訓、產」三合一合作專班。<strong>配合職能基準 (iCAP) 規劃設計實習課程</strong>，引進業界資源，縮短學用差距。</p>
+                    </div>
+                    <div class="concept-card" style="--accent-color: var(--accent-purple); padding: 1.25rem;">
+                        <h3 class="concept-name" style="font-size: 1.25rem;">3. 政府補貼差距與校際整併</h3>
+                        <p class="concept-desc" style="font-size: 1.1rem;">教育部編足技職預算，<strong>平衡公私立大專與普大科大間之補助分配</strong>，縮小學雜費差距。主導並輔導體質孱弱私立校院改善或停辦退場。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 23: Target of Higher TVET and Employability -->
+        <section class="slide" id="slide-23">
+            <div class="slide-header">
+                <span class="chapter-tag">02 / 第二節</span>
+                <h2 class="slide-title">辦學宜「求精求實，勿以大取勝」的招生哲學</h2>
+                <p class="slide-subtitle">黃政傑呼籲：科技校院宜縮小招生規模，以學生就業與產業職能為唯一規準。</p>
+            </div>
+            <div class="slide-body">
+                <div class="col-half">
+                    <div style="background: rgba(15, 23, 42, 0.02); border: 1px solid rgba(15,23,42,0.06); padding: 1.5rem; border-radius: 16px;">
+                        <h4 style="color: var(--accent-indigo); font-weight: 700; margin-bottom: 0.5rem; font-size: 1.35rem;"><span class="color-emoji">📏</span> 招生規模與選才方法的革命</h4>
+                        <p style="font-size: 1.2rem; color: var(--text-secondary); line-height: 1.6;">
+                            - <strong>量力而為的招生精緻化：</strong> 科大不應盲目盲信招生人數，辦學應縮小規模、求精求實。招生數量應以「學校有能力充裕教導」及「學生畢業百分百找到工作」為唯一底線。<br>
+                            - <strong>技術實務能力為選才本位：</strong> 招生方法應有別於紙筆測驗，完全以實務操作、術科能力為選才本位，務必招收適合就讀的適量學生，做到<strong class="highlight-yellow">適才適所、適性育才</strong>。
+                        </p>
+                    </div>
+                </div>
+                <div class="col-half" style="display: flex; flex-direction: column; justify-content: center;">
+                    <div style="background: rgba(16, 185, 129, 0.03); border: 1px solid rgba(16, 185, 129, 0.1); padding: 1.5rem; border-radius: 16px;">
+                        <h4 style="color: var(--accent-emerald); font-weight: 700; margin-bottom: 0.5rem; font-size: 1.35rem;"><span class="color-emoji">🏅</span> 體優生升學甄審的精準保障</h4>
+                        <p style="font-size: 1.25rem; color: var(--text-secondary); line-height: 1.6;">
+                            黃政傑的「技術實務本位選才」呼籲，高度契合體育班的甄審制度！未來運動員選手可免考傳統學術筆試，直接以全國賽事名次（實作能力）甄審或保送進入頂尖科技大學運動健康管理學系，這正是技職「適才適所」的最佳施政成果！
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 24: Section 2 Summary -->
+        <section class="slide" id="slide-24">
+            <div class="slide-header">
+                <span class="chapter-tag">第二節小結</span>
+                <h2 class="slide-title">第二節小結：找回技職教育務實致用的政策根本</h2>
+                <p class="slide-subtitle">十二年國教引導轉型，建置彈性技職學制，強調務實特色。</p>
+            </div>
+            <div class="slide-body">
+                <div class="col-full">
+                    <table class="psycho-table" style="font-size: 1.25rem; margin: 0.5rem 0;">
+                        <thead>
+                            <tr>
+                                <th>政策課題</th>
+                                <th>現存核心痛點與病灶</th>
+                                <th>教育部與行政院之重構改革核心</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td style="color: var(--accent-indigo); font-weight: bold;">一、學校定位</td>
+                                <td>技專校院與高中盲目升格，定位模糊日趨「學術化」，丟失實務技能靈魂。</td>
+                                <td>落實《技職法》，重新定位科大為就業導向，重視產學實務結合與證能合一。</td>
+                            </tr>
+                            <tr>
+                                <td style="color: var(--accent-rose); font-weight: bold;">二、師資結構</td>
+                                <td>聘用無產業實務經驗之高學歷博士，以學術期刊升等，在教室裡「空談實習」。</td>
+                                <td>強制推動<strong>「技術報告與產學成果升等」</strong>，進用具實務經歷之師資，建立雙師協同教學。</td>
+                            </tr>
+                            <tr>
+                                <td style="color: var(--accent-emerald); font-weight: bold;">三、生源與財務</td>
+                                <td>少子化生源人口嚴重減少，私校高度依賴補助，多所學校規模過小不符經濟效益。</td>
+                                <td>重新評估系科設置，核實招生規模，<strong>積極推動弱勢停辦退場或整併 (如台科大整併華夏)</strong>。</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 25: Section 3 - Tech Ed Act Evolution -->
+        <section class="slide" id="slide-25">
+            <div class="slide-header">
+                <span class="chapter-tag">03 / 第三節</span>
+                <h2 class="slide-title">第三節：臺灣《技術及職業教育法》立法沿革</h2>
+                <p class="slide-subtitle">歷經將近三十年、六個草案階段之漫長摸索，於 2015 年正式宣示法制化。</p>
+            </div>
+            <div class="slide-body">
+                <div class="col-half">
+                    <div style="background: rgba(15, 23, 42, 0.02); border: 1px solid rgba(15,23,42,0.06); padding: 1.5rem; border-radius: 16px; margin-bottom: 1rem;">
+                        <h4 style="color: var(--accent-indigo); font-weight: 700; margin-bottom: 0.5rem; font-size: 1.35rem;"><span class="color-emoji">📜</span> 三十年的立法苦旅</h4>
+                        <p style="font-size: 1.25rem; color: var(--text-secondary); line-height: 1.5;">
+                            - <strong>法源空白的歷史：</strong> 臺灣技職教育長期僅依循《專科學校法》與《職業學校法》，高等技術校院與科大一體適用《大學法》。然《大學法》中完全無「科技大學、技術學院」定義，凸顯另立專法之迫切。<br>
+                            - <strong>三十年六個階段：</strong> 自 1985 年啟動，歷經 1988年草案、1999年校院法、2001年校院法、2004年校院法、2009年校院法，至 2013 年草案。最終於 2014 年 12 月 30 日立法院三讀通過，<strong class="highlight-yellow">2015 年 1 月 14 日總統令正式公布全文 29 條</strong>！
+                        </p>
+                    </div>
+                </div>
+                <div class="col-half">
+                    <div style="background: rgba(168, 85, 247, 0.03); border: 1px solid rgba(168, 85, 247, 0.08); padding: 1.5rem; border-radius: 16px; height: 100%; display: flex; flex-direction: column; justify-content: center;">
+                        <h4 style="color: var(--accent-purple); font-weight: 700; margin-bottom: 0.5rem; font-size: 1.35rem;"><span class="color-emoji">⚖</span>️ 翻轉社會觀念的法律武器</h4>
+                        <p style="font-size: 1.2rem; color: var(--text-secondary); line-height: 1.5;">
+                            教育部與立法院希望透過此法律，徹底翻轉國人「萬般皆下品、唯有讀書高」的文憑價值觀，引導技職向下扎根、導正扭曲的「學術化現象」，使技高、科大與職訓在法治軌道上並駕齊驅。<br><br>
+                            * <strong>2019年修正：</strong> 因應師資培育與營運衝擊，於 2019 年 12 月 31 日由總統令修正第 25、26 條條文，調整一年業界經歷之過渡規範。
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 26: Five Chapters structure of TVET Act -->
+        <section class="slide" id="slide-26">
+            <div class="slide-header">
+                <span class="chapter-tag">03 / 第三節</span>
+                <h2 class="slide-title">技術及職業教育法之五大章節架構</h2>
+                <p class="slide-subtitle">明定本法主管機關在中央為教育部；在直轄市為教育局；在縣市為教育處。</p>
+            </div>
+            <div class="slide-body">
+                <div class="concept-grid" style="grid-template-columns: repeat(5, 1fr); gap: 0.65rem;">
+                    <div class="concept-card" style="--accent-color: var(--accent-indigo); padding: 1rem;">
+                        <h3 class="concept-name" style="font-size: 1.15rem; color: var(--accent-indigo);">第一章：總則</h3>
+                        <p class="concept-desc" style="font-size: 1rem;">第1-5條。明定立法宗旨、主管機關，及<strong class="highlight-yellow">行政院定期召開審議會與公告《政策綱領》之義務</strong>。</p>
+                    </div>
+                    <div class="concept-card" style="--accent-color: var(--accent-purple); padding: 1rem;">
+                        <h3 class="concept-name" style="font-size: 1.15rem; color: var(--accent-purple);">第二章：規劃與管理</h3>
+                        <p class="concept-desc" style="font-size: 1rem;">第6-9條。規範主管機關辦理獎勵、提撥經費、設立<strong class="highlight-yellow">「技職教育諮詢會」</strong>及與企業共同規劃人才基準。</p>
+                    </div>
+                    <div class="concept-card" style="--accent-color: var(--accent-emerald); padding: 1rem;">
+                        <h3 class="concept-name" style="font-size: 1.15rem; color: var(--accent-emerald);">第三章：實施</h3>
+                        <p class="concept-desc" style="font-size: 1rem;">第10-21條。本法核心！規範職業試探、實習課程評量、業界專家協同、證照與技藝競賽獎勵、<strong class="highlight-yellow">科大銜接與職業繼續教育</strong>。</p>
+                    </div>
+                    <div class="concept-card" style="--accent-color: var(--accent-rose); padding: 1rem;">
+                        <h3 class="concept-name" style="font-size: 1.15rem; color: var(--accent-rose);">第四章：師資</h3>
+                        <p class="concept-desc" style="font-size: 1rem;">第22-26條。規範教師具備一年以上業界實務經歷；及<strong class="highlight-yellow">專業教師每六年應至產業研習至少半年</strong>之重磅義務。</p>
+                    </div>
+                    <div class="concept-card" style="--accent-color: var(--accent-cyan); padding: 1rem;">
+                        <h3 class="concept-name" style="font-size: 1.15rem; color: var(--accent-cyan);">第五章：附則</h3>
+                        <p class="concept-desc" style="font-size: 1rem;">第27-29條。包含私校過渡調整年限、施行細則訂定與施行日期規定。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 27: Executive Advisory and Steering -->
+        <section class="slide" id="slide-27">
+            <div class="slide-header">
+                <span class="chapter-tag">03 / 第三節</span>
+                <h2 class="slide-title">行政院技職審議會與《政策綱領》之法治規範</h2>
+                <p class="slide-subtitle">本法第 4 條之重磅法規：每兩年檢討政策綱領，落實國家宏觀人力規劃。</p>
+            </div>
+            <div class="slide-body">
+                <div class="col-half">
+                    <div style="background: rgba(15, 23, 42, 0.02); border: 1px solid rgba(15,23,42,0.06); padding: 1.5rem; border-radius: 16px;">
+                        <h4 style="color: var(--accent-indigo); font-weight: 700; margin-bottom: 0.5rem; font-size: 1.35rem;"><span class="color-emoji">🏛</span>️ 行政院技職教育審議會之功能</h4>
+                        <p style="font-size: 1.2rem; color: var(--text-secondary); line-height: 1.6;">
+                            - <strong>跨部會的決策平臺：</strong> 由行政院定期召集，邀集教育部、勞動部、經濟部、國家發展委員會及其他相關部會首長召開。從國家經濟總體目標、產業人才需求與教育制度，進行宏觀審議。<br>
+                            - <strong>政策綱領通盤檢討：</strong> 依法規範，<strong class="highlight-yellow">《技術及職業教育政策綱領》必須每二年通盤檢討並公告一次</strong>。這確保了國家政策能隨全球科技（如 AI）與少子化危機，進行彈性與即時的修正。
+                        </p>
+                    </div>
+                </div>
+                <div class="col-half" style="display: flex; flex-direction: column; justify-content: center;">
+                    <div style="background: rgba(16, 185, 129, 0.03); border: 1px solid rgba(16, 185, 129, 0.1); padding: 1.5rem; border-radius: 16px;">
+                        <h4 style="color: var(--accent-emerald); font-weight: 700; margin-bottom: 0.5rem; font-size: 1.35rem;"><span class="color-emoji">🌱</span> 地方政府的橫向施政對接</h4>
+                        <p style="font-size: 1.25rem; color: var(--text-secondary); line-height: 1.6;">
+                            依據本法第7條規定，直轄市與縣（市）主管機關應衡酌區域產業及個人就業需求，規劃轄內高職實施技職教育。地方政府辦理成效顯著者，教育部將提撥大額經費予以獎勵。這促使地方教育行政長官（如新北市教育局）全力拼出具備地方特色的技職施政。
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 28: Sub-laws and Practice Rules (Interactive) -->
+        <section class="slide" id="slide-28">
+            <div class="slide-header">
+                <span class="chapter-tag">03 / 第三節</span>
+                <h2 class="slide-title">技術及職業教育法施行細則與相關重要子法</h2>
+                <p class="slide-subtitle">母法通過後，教育部陸續發布了11項重要子法。點選按鈕，解鎖實習與業界專家協同教學之法規精髓。</p>
+            </div>
+            <div class="slide-body">
+                <div class="holland-container">
+                    <div class="holland-tabs">
+                        <button class="holland-tab active" onclick="selectSubLaw('l1')" style="--accent-active: var(--accent-indigo);">
+                            <span class="holland-tab-abbr">獎</span>
+                            <span class="holland-tab-name">地方獎勵辦法</span>
+                        </button>
+                        <button class="holland-tab" onclick="selectSubLaw('l2')" style="--accent-active: var(--accent-emerald);">
+                            <span class="holland-tab-abbr">評</span>
+                            <span class="holland-tab-name">實習課程績效評量</span>
+                        </button>
+                        <button class="holland-tab" onclick="selectSubLaw('l3')" style="--accent-active: var(--accent-purple);">
+                            <span class="holland-tab-abbr">專</span>
+                            <span class="holland-tab-name">業界專家協同</span>
+                        </button>
+                        <button class="holland-tab" onclick="selectSubLaw('l4')" style="--accent-active: var(--accent-rose);">
+                            <span class="holland-tab-abbr">證</span>
+                            <span class="holland-tab-name">取得證照與競賽</span>
+                        </button>
+                    </div>
+
+                    <!-- Details Box -->
+                    <div class="holland-content active" id="sublaw-details-box" style="display: block; border-left: 5px solid var(--accent-indigo);">
+                        <h3 id="sublaw-title" style="font-size: 1.7rem; font-weight: 700; margin-bottom: 1rem; color: var(--accent-indigo);"><span class="color-emoji">📜</span> 《直轄市及縣（市）主管機關辦理技術及職業教育獎勵辦法》</h3>
+                        <p id="sublaw-desc" style="font-size: 1.35rem; line-height: 1.6; color: var(--text-secondary);">
+                            <strong>法條精神：</strong> 依據本法第7條第二項訂定。中央主管機關衡酌直轄市、縣（市）主管機關辦理技職教育之實施成效，提撥專款經費予以獎勵。<br><br>
+                            <strong>師培實務對接：</strong> 激勵地方政府（如新北市設立專責技職科、台南市設立功能課程發展組）更積極推動區域國中技藝教育及高職適性分流，體育班與休閒防護特色課程能藉此獲得地方政府直接的政策紅包與專案經費注資。
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 29: Course Articulation and Admission Priority -->
+        <section class="slide" id="slide-29">
+            <div class="slide-header">
+                <span class="chapter-tag">03 / 第三節</span>
+                <h2 class="slide-title">課程銜接與技專校院「優先招收實務經驗者」法規</h2>
+                <p class="slide-subtitle">本法第 18、19 條法規，杜絕科大與高職課程脫節，強力導向實務升學。</p>
+            </div>
+            <div class="slide-body">
+                <div class="col-half">
+                    <div style="background: rgba(15, 23, 42, 0.02); border: 1px solid rgba(15,23,42,0.06); padding: 1.5rem; border-radius: 16px;">
+                        <h4 style="color: var(--accent-indigo); font-weight: 700; margin-bottom: 0.5rem; font-size: 1.35rem;"><span class="color-emoji">⚙</span>️ 課程銜接與職能導向</h4>
+                        <p style="font-size: 1.2rem; color: var(--text-secondary); line-height: 1.6;">
+                            - <strong>銜接機制的法律責任：</strong> 第18條明定，技專校院（科大、專科）必須積極強化職能導向課程，並應與技術型高中（高職）、綜高專門學程共同建立「課程銜接機制」，嚴防課程脫節與重複學習。<br>
+                            - <strong>優先招收實務工作者：</strong> 第19條重磅規定，科大得<strong class="highlight-yellow">優先招收具備一定實務工作經驗之學生</strong>，並於招生章則中增列「實務工作經驗採認及優惠加分規定」。這以法律位階暢通了實務達人的升學直通車。
+                        </p>
+                    </div>
+                </div>
+                <div class="col-half" style="display: flex; flex-direction: column; justify-content: center;">
+                    <div style="background: rgba(16, 185, 129, 0.03); border: 1px solid rgba(16, 185, 129, 0.1); padding: 1.5rem; border-radius: 16px;">
+                        <h4 style="color: var(--accent-emerald); font-weight: 700; margin-bottom: 0.5rem; font-size: 1.35rem;"><span class="color-emoji">🏅</span> 體育班選手學生技優入學的法治屏障</h4>
+                        <p style="font-size: 1.25rem; color: var(--text-secondary); line-height: 1.6;">
+                            體育班選手學生的「訓練與賽事獎牌」即是法律明定的「實務工作經驗」！依據本法第18-19條，科大運動相關科系在招生時，必須對擁有全國賽獎牌、乙級裁判指導證照的體育選手給予大幅加分與優先錄取，保障體育生的技優升學權益，免除與一般生拼紙筆考試的劣勢。
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 30: Six-year Teacher Practice Requirement -->
+        <section class="slide" id="slide-30">
+            <div class="slide-header">
+                <span class="chapter-tag">03 / 第三節</span>
+                <h2 class="slide-title">教師每六年需至產業研習至少半年的法治震撼</h2>
+                <p class="slide-subtitle">本法第 26 條之重磅法規：強制專業科目教師與產業無縫接軌，消滅學用落差。</p>
+            </div>
+            <div class="slide-body">
+                <div class="col-half">
+                    <div style="background: rgba(15, 23, 42, 0.02); border: 1px solid rgba(15,23,42,0.06); padding: 1.5rem; border-radius: 16px; height: 100%; display: flex; flex-direction: column; justify-content: center;">
+                        <h4 style="color: var(--accent-rose); font-weight: 700; margin-bottom: 0.5rem; font-size: 1.35rem;"><span class="color-emoji">🚨</span> 條文第 26 條的強制規定</h4>
+                        <p style="font-size: 1.2rem; color: var(--text-secondary); line-height: 1.6;">
+                            技專校院及技術型高中之專業科目或技術科目教師，<strong class="highlight-yellow">每任教滿六年，應至與任教領域相關之產業或合作機構，進行與專業或技術有關之研習或研究，期間應至少半年</strong>。<br><br>
+                            此法條為教育界帶來了巨大衝擊，旨在強迫長期脫離業界一線的教師「重回現場」，掌握最新市場技術與生產程序，以教學回饋學生，徹底消滅學用落差。
+                        </p>
+                    </div>
+                </div>
+                <div class="col-half" style="display: flex; flex-direction: column; justify-content: center;">
+                    <div style="background: rgba(139, 92, 246, 0.04); border: 1px solid rgba(139, 92, 246, 0.15); padding: 1.5rem; border-radius: 16px;">
+                        <h4 style="color: var(--accent-purple); font-weight: 700; margin-bottom: 0.5rem; font-size: 1.35rem;"><span class="color-emoji">🏟</span>️ 體育班教練與教師的自我修煉</h4>
+                        <p style="font-size: 1.2rem; color: var(--text-secondary); line-height: 1.6;">
+                            <strong>體育師資的研習思維：</strong><br>
+                            體育教師或專任運動教練，同樣適用本法研習條款！每六年也應主動申請赴「大型健身產業集團、職業球隊或前瞻智慧運動器材廠」進行實務研習至少半年。學習最新 AI 動作偵測常模、運動傷害防護白貼包紮的最新材料應用，將最硬核的產業現況帶回中學，護航選手！
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 31: Subject Integration and PE Lesson Plan -->
+        <section class="slide" id="slide-31">
+            <div class="slide-header">
+                <span class="chapter-tag">04 / 第四節</span>
+                <h2 class="slide-title">體育教學實踐：「認識技高與生涯適性分流」教案</h2>
+                <p class="slide-subtitle">專為國中健康與體育領域「生涯規劃科」設計的素養導向教案。</p>
+            </div>
+            <div class="slide-body">
+                <div class="col-full" style="display: flex; flex-direction: column; gap: 0.75rem;">
+                    <div style="background: rgba(15, 23, 42, 0.02); border: 1px solid rgba(15,23,42,0.06); padding: 1.25rem; border-radius: 16px; font-size: 1.25rem; line-height: 1.6; color: var(--text-secondary);">
+                        <span class="color-emoji">📋</span> <strong>「開啟生涯區間車—技職與體育適性分流」教案大綱：</strong><br>
+                        - <strong>授課對象：</strong> 國中三年級學生（特別針對體育代表隊與具備運動專長學子）。<br>
+                        - <strong>學習目標：</strong> 融合進步主義與存在主義，引導學生透過 Holland 興趣測驗，破除盲目追求普通高中的文憑迷思，認識技術型高中（高職）15大專業群科及體育技優甄審入學管道。<br>
+                        - <strong>活動進程：</strong><br>
+                        1. <strong>第一階段 (生涯反省 - 我的天賦是什麼)：</strong> 引導選手自我覺察：如果我的競技體育不是唯一終點，我的「手腦協調天賦」能在哪些技高群科中發光發熱？（如餐飲管理、汽車技術）。<br>
+                        2. <strong>第二階段 (政策導讀 - 技職專法的福利)：</strong> 教師導讀《技職法》的實習保障，並以紅色網底展示最新少子化大數據，告誡學生應避開財務預警科大，選擇具有產學合作實力的學校。<br>
+                        3. <strong>第三階段 (模擬規劃 - 我的職涯 DIY)：</strong> 學生自選一個心儀的高職科別，上網查詢其 108 技能領域課程，並模擬試寫一份「我的高中三年實習與考照規劃地圖」。<br>
+                        - <strong>評量指標：</strong> 能具體說出 2 個適合自己手腦天賦的技高群科；規劃地圖的合理性與自我探索反思深度。
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 32: Conclusion and Grand Challenge -->
+        <section class="slide" id="slide-32">
+            <div class="slide-header">
+                <span class="chapter-tag">04 / 第四節</span>
+                <h2 class="slide-title">結語與終極思辨：當代技職教育與體育生涯之新里程</h2>
+                <p class="slide-subtitle">擁抱 108 課綱多元彈性，成為新時代「懂哲學、熟法治、精行政」的體育教育家。</p>
+            </div>
+            <div class="slide-body">
+                <div class="col-half">
+                    <div class="quote-card" style="border-left-color: var(--accent-indigo); margin-bottom: 1rem;">
+                        <p class="quote-text">「教育的本質在於求好。當我們將最硬核的技職法規、政策與行政大腦融入健體教學時，我們便擁有了守護每一位運動學子適性揚才的無比力量。」</p>
+                        <p class="quote-author">— 國立體育大學師培中心 專題總結</p>
+                    </div>
+                    <div style="background: rgba(15, 23, 42, 0.02); border: 1px solid rgba(15,23,42,0.06); padding: 1.25rem; border-radius: 12px; font-size: 1.2rem; line-height: 1.5; color: var(--text-secondary);">
+                        <span class="color-emoji">💡</span> <strong>體育師培生的終極思辨：</strong> 學校行政不只是繁瑣的公文，而是保護學生的法律防線；新課綱哲學不只是黑板上的考試，而是引導學生人生分流的明燈。做一位有溫度的健體生涯引路人！
+                    </div>
+                </div>
+                <div class="col-half">
+                    <ul class="point-list">
+                        <li><strong>打通體育與技職的哲學圍牆：</strong> 善用進步主義，將運動訓練的程序化「肌肉記憶」與高職實習實作深度融合，發揮天賦。</li>
+                        <li><strong>嚴密護航學生的實習勞權：</strong> 熟知《技術及職業教育法》各項實習評量與協同子法，依法捍衛代表隊選手權益。</li>
+                        <li><strong>精準引導學生適性生涯：</strong> 面對高職與科大招生少子化斷崖，以精準的大數據為學生把關，引導他們踏入優良學府，翻轉生涯！</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <!-- Presentation Footer & Controls -->
+    <footer class="presentation-footer">
+        <div class="keyboard-help">
+            <span class="keyboard-key">←</span>
+            <span class="keyboard-key">→</span>
+            <span>或</span>
+            <span class="keyboard-key">空白鍵</span>
+            <span>控制簡報切換</span>
+        </div>
+        <div class="progress-container">
+            <div class="progress-bar" id="progress-bar"></div>
+        </div>
+        <div class="navigation-controls">
+            <button class="nav-btn" id="prev-btn" aria-label="Previous slide">
+                <svg viewBox="0 0 24 24"><path d="M15.41 7.41L14 6l-6 6 6 6 1.41-1.41L10.83 12z"/></svg>
+            </button>
+            <span class="slide-counter" id="slide-counter">01 / 33</span>
+            <button class="nav-btn" id="next-btn" aria-label="Next slide">
+                <svg viewBox="0 0 24 24"><path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z"/></svg>
+            </button>
+        </div>
+    </footer>
+
+    <script src="script.js?v=1.0.2"></script>
+</body>
+</html>
